@@ -31,7 +31,15 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "1 L": 163,
+        "5 L": 800
+      },
+      "discountBySize": {
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "toilet-cleaner",
@@ -50,7 +58,19 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "250 ml": 79,
+        "500 ml": 113,
+        "1 L": 187,
+        "5 L": 713
+      },
+      "discountBySize": {
+        "250 ml": 0,
+        "500 ml": 0,
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "white-phenyl",
@@ -67,7 +87,15 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "1 L": 68,
+        "5 L": 280
+      },
+      "discountBySize": {
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "dishwash",
@@ -86,7 +114,19 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "250 ml": 113,
+        "500 ml": 164,
+        "1 L": 252,
+        "5 L": 1157
+      },
+      "discountBySize": {
+        "250 ml": 0,
+        "500 ml": 0,
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "handwash",
@@ -105,7 +145,19 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "250 ml": 158,
+        "500 ml": 209,
+        "1 L": 332,
+        "5 L": 1157
+      },
+      "discountBySize": {
+        "250 ml": 0,
+        "500 ml": 0,
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "glass-cleaner",
@@ -123,7 +175,17 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "250 ml": 77,
+        "500 ml": 106,
+        "5 L": 329
+      },
+      "discountBySize": {
+        "250 ml": 0,
+        "500 ml": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "multi-cleaner",
@@ -142,7 +204,19 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "500 ml": 173,
+        "800 ml": 230,
+        "1 L": 278,
+        "5 L": 1000
+      },
+      "discountBySize": {
+        "500 ml": 0,
+        "800 ml": 0,
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "car-shampoo",
@@ -160,7 +234,17 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "500 ml": 165,
+        "1 L": 255,
+        "5 L": 1175
+      },
+      "discountBySize": {
+        "500 ml": 0,
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "black-phenyl",
@@ -178,7 +262,17 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "450 ml": 91,
+        "1 L": 140,
+        "5 L": 600
+      },
+      "discountBySize": {
+        "450 ml": 0,
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "bathroom-cleaner",
@@ -196,7 +290,17 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "500 ml": 156,
+        "1 L": 245,
+        "5 L": 834
+      },
+      "discountBySize": {
+        "500 ml": 0,
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "kitchen-cleaner",
@@ -214,7 +318,17 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "500 ml": 148,
+        "1 L": 228,
+        "5 L": 750
+      },
+      "discountBySize": {
+        "500 ml": 0,
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "cotton-detergent",
@@ -231,7 +345,15 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "1 L": 215,
+        "5 L": 975
+      },
+      "discountBySize": {
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "wool-detergent",
@@ -249,7 +371,17 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "500 ml": 145,
+        "1 L": 215,
+        "5 L": 975
+      },
+      "discountBySize": {
+        "500 ml": 0,
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "baby-laundry",
@@ -266,7 +398,15 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "500 ml": 148,
+        "1 L": 220
+      },
+      "discountBySize": {
+        "500 ml": 0,
+        "1 L": 0
+      }
     },
     {
       "id": "fabric-whitener",
@@ -284,7 +424,17 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "250 ml": 84,
+        "500 ml": 105,
+        "1 L": 135
+      },
+      "discountBySize": {
+        "250 ml": 0,
+        "500 ml": 0,
+        "1 L": 0
+      }
     },
     {
       "id": "fabric-conditioner",
@@ -302,7 +452,17 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "500 ml": 205,
+        "1 L": 335,
+        "5 L": 1575
+      },
+      "discountBySize": {
+        "500 ml": 0,
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "metal-cleaner",
@@ -320,7 +480,17 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "500 ml": 179,
+        "1 L": 283,
+        "5 L": 1313
+      },
+      "discountBySize": {
+        "500 ml": 0,
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "windshield",
@@ -338,7 +508,17 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "500 ml": 107,
+        "1 L": 146,
+        "5 L": 341
+      },
+      "discountBySize": {
+        "500 ml": 0,
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "room-freshener",
@@ -355,7 +535,15 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "250 ml": 198,
+        "500 ml": 348
+      },
+      "discountBySize": {
+        "250 ml": 0,
+        "500 ml": 0
+      }
     },
     {
       "id": "premium-freshener",
@@ -372,7 +560,15 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "250 ml": 229,
+        "500 ml": 410
+      },
+      "discountBySize": {
+        "250 ml": 0,
+        "500 ml": 0
+      }
     },
     {
       "id": "industrial-cleaner",
@@ -389,7 +585,15 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "5 L": 750,
+        "20 L": 2810
+      },
+      "discountBySize": {
+        "5 L": 0,
+        "20 L": 0
+      }
     },
     {
       "id": "hotel-bodywash",
@@ -406,7 +610,15 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "500 ml": 212,
+        "5 L": 1188
+      },
+      "discountBySize": {
+        "500 ml": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "hotel-shampoo",
@@ -423,7 +635,15 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Supplier-listed base — finished product validation required"
+      "development": "Supplier-listed base — finished product validation required",
+      "mrpBySize": {
+        "500 ml": 212,
+        "5 L": 1188
+      },
+      "discountBySize": {
+        "500 ml": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "urinal-cleaner",
@@ -440,7 +660,15 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Proposed extension — formulation validation required"
+      "development": "Proposed extension — formulation validation required",
+      "mrpBySize": {
+        "1 L": 211,
+        "5 L": 834
+      },
+      "discountBySize": {
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "degreaser",
@@ -458,7 +686,17 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Proposed extension — formulation validation required"
+      "development": "Proposed extension — formulation validation required",
+      "mrpBySize": {
+        "1 L": 170,
+        "5 L": 750,
+        "20 L": 2810
+      },
+      "discountBySize": {
+        "1 L": 0,
+        "5 L": 0,
+        "20 L": 0
+      }
     },
     {
       "id": "steel-cleaner",
@@ -476,7 +714,17 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Proposed extension — formulation validation required"
+      "development": "Proposed extension — formulation validation required",
+      "mrpBySize": {
+        "500 ml": 204,
+        "1 L": 340,
+        "5 L": 1313
+      },
+      "discountBySize": {
+        "500 ml": 0,
+        "1 L": 0,
+        "5 L": 0
+      }
     },
     {
       "id": "foam-wash",
@@ -494,7 +742,17 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Proposed extension — formulation validation required"
+      "development": "Proposed extension — formulation validation required",
+      "mrpBySize": {
+        "1 L": 255,
+        "5 L": 1175,
+        "20 L": 4510
+      },
+      "discountBySize": {
+        "1 L": 0,
+        "5 L": 0,
+        "20 L": 0
+      }
     },
     {
       "id": "auto-interior",
@@ -512,7 +770,18 @@ window.SHINEXTRA = {
       "status": "Coming soon",
       "price": null,
       "image": "",
-      "development": "Proposed extension — formulation validation required"
+      "development": "Proposed extension — formulation validation required",
+      "mrpBySize": {
+        "500 ml": 173,
+        "1 L": 278,
+        "5 L": 1000
+      },
+      "discountBySize": {
+        "500 ml": 0,
+        "1 L": 0,
+        "5 L": 0
+      }
     }
-  ]
+  ],
+  "pricingNote": "Proposed MRP by pack size, subject to approval and applicable taxes. Products are pre-launch; no order or payment is accepted. Discounts will be set after approval."
 };
