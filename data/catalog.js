@@ -30,7 +30,7 @@ window.SHINEXTRA = {
       "color": "#168c6b",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/floor-cleaner.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "1 L": 163,
@@ -57,7 +57,7 @@ window.SHINEXTRA = {
       "color": "#245ca9",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/toilet-cleaner.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "250 ml": 79,
@@ -113,7 +113,7 @@ window.SHINEXTRA = {
       "color": "#b5a226",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/dishwash.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "250 ml": 113,
@@ -144,7 +144,7 @@ window.SHINEXTRA = {
       "color": "#ba7193",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/handwash.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "250 ml": 158,
@@ -174,7 +174,7 @@ window.SHINEXTRA = {
       "color": "#239ec9",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/glass-cleaner.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "250 ml": 77,
@@ -203,7 +203,7 @@ window.SHINEXTRA = {
       "color": "#558e48",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/multi-cleaner.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "500 ml": 173,
@@ -233,7 +233,7 @@ window.SHINEXTRA = {
       "color": "#426cc0",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/car-shampoo.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "500 ml": 165,
@@ -289,7 +289,7 @@ window.SHINEXTRA = {
       "color": "#7566b5",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/bathroom-cleaner.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "500 ml": 156,

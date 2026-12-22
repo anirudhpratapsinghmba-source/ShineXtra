@@ -23,3 +23,6 @@ Basket quantities are saved locally. Forms prepare text and offer copy/download.
 
 ## Test
 Open Home, About, Products, product detail, Institutional, Dealership, Contact, Basket, FAQ, Policies and Admin. Filter by category/phase/search, select a product and pack, change quantity, remove item, prepare enquiry and download, edit a draft and export, reset preview, test mobile menu. Verify Pages deployment separately.
+
+## Brand image assets
+Upload these files directly into the assets directory: brand-logo.webp, brand-range.webp, multi-cleaner.webp, toilet-cleaner.webp, floor-cleaner.webp, handwash.webp, glass-cleaner.webp, car-shampoo.webp, bathroom-cleaner.webp, dishwash.webp. The site uses an SVG fallback if image files have not been uploaded. All artwork is a packaging concept; efficacy claims and labels require approval. The remaining 20 product families retain individual vector packaging concepts until their own packshots are ready.
