@@ -1,0 +1,518 @@
+window.SHINEXTRA = {
+  "brand": "ShineXtra",
+  "tagline": "Har Safai Mein Extra Shine",
+  "location": "Haridwar, Uttarakhand, India",
+  "email": "",
+  "whatsapp": "",
+  "phone": "",
+  "heroTitle": "A little extra shine. Every day.",
+  "heroText": "Thoughtfully planned cleaning essentials for homes, workplaces and vehicles. Discover our upcoming range and enquire about retail or bulk supply.",
+  "aboutTitle": "Everyday cleaning, with an extra touch.",
+  "aboutText": "ShineXtra is a developing cleaning-products brand based in Haridwar, Uttarakhand. Our vision is to make dependable cleaning essentials accessible to homes, businesses and professional cleaning teams. We are building our range in phases, with product testing and clear packaging information as priorities.",
+  "mission": "Build a practical range of cleaning essentials with transparent product information and reliable service.",
+  "vision": "Grow from Haridwar into a trusted cleaning-products brand serving customers across India.",
+  "institutionalText": "Planning cleaning supply for hotels, schools, hospitals, offices, factories, ashrams or car-care businesses? Tell us your requirements. Suitability and availability will be confirmed before supply.",
+  "dealerText": "We welcome expressions of interest from retailers, wholesalers and distributors. Territory, pricing, minimum order, payment and supply terms will be agreed separately.",
+  "contactText": "We are preparing our launch. You can prepare and download an enquiry here; direct delivery becomes available after our business contact details are configured.",
+  "footerText": "A developing cleaning-products brand from Haridwar.",
+  "products": [
+    {
+      "id": "floor-cleaner",
+      "name": "Fresh Floor Cleaner",
+      "category": "Home & surfaces",
+      "pack": "floor",
+      "sizes": [
+        "1 L",
+        "5 L"
+      ],
+      "description": "Daily cleaning for suitable washable hard floors.",
+      "phase": 1,
+      "color": "#168c6b",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "toilet-cleaner",
+      "name": "Toilet Bowl Cleaner",
+      "category": "Home & surfaces",
+      "pack": "toilet",
+      "sizes": [
+        "250 ml",
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "description": "For routine cleaning of compatible toilet bowls.",
+      "phase": 1,
+      "color": "#245ca9",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "white-phenyl",
+      "name": "White Phenyl Floor Cleaner",
+      "category": "Home & surfaces",
+      "pack": "bottle",
+      "sizes": [
+        "1 L",
+        "5 L"
+      ],
+      "description": "A traditional white floor-cleaning liquid for suitable washable surfaces.",
+      "phase": 1,
+      "color": "#52a39a",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "dishwash",
+      "name": "Lemon Dishwash Liquid",
+      "category": "Kitchen",
+      "pack": "bottle",
+      "sizes": [
+        "250 ml",
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "description": "For everyday washing of dishes and utensils; proposed lemon fragrance.",
+      "phase": 1,
+      "color": "#b5a226",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "handwash",
+      "name": "Gentle Liquid Handwash",
+      "category": "Personal care",
+      "pack": "pump",
+      "sizes": [
+        "250 ml",
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "description": "A proposed rinse-off hand-cleansing product for daily use.",
+      "phase": 1,
+      "color": "#ba7193",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "glass-cleaner",
+      "name": "Crystal Glass Cleaner",
+      "category": "Home & surfaces",
+      "pack": "spray",
+      "sizes": [
+        "250 ml",
+        "500 ml",
+        "5 L"
+      ],
+      "description": "For cleaning compatible glass and mirrors.",
+      "phase": 1,
+      "color": "#239ec9",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "multi-cleaner",
+      "name": "All-Purpose Cleaner",
+      "category": "Home & surfaces",
+      "pack": "spray",
+      "sizes": [
+        "500 ml",
+        "800 ml",
+        "1 L",
+        "5 L"
+      ],
+      "description": "For routine cleaning of compatible washable surfaces.",
+      "phase": 1,
+      "color": "#558e48",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "car-shampoo",
+      "name": "Auto Shine Car Shampoo",
+      "category": "Automobile",
+      "pack": "bottle",
+      "sizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "description": "For routine exterior washing of compatible automotive finishes.",
+      "phase": 1,
+      "color": "#426cc0",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "black-phenyl",
+      "name": "Black Phenyl Floor Cleaner",
+      "category": "Home & surfaces",
+      "pack": "bottle",
+      "sizes": [
+        "450 ml",
+        "1 L",
+        "5 L"
+      ],
+      "description": "Traditional black phenyl cleaner; compatibility and precautions to be established.",
+      "phase": 2,
+      "color": "#62554d",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "bathroom-cleaner",
+      "name": "Bathroom & Tile Cleaner",
+      "category": "Home & surfaces",
+      "pack": "spray",
+      "sizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "description": "For compatible bathroom surfaces and tiles.",
+      "phase": 2,
+      "color": "#7566b5",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "kitchen-cleaner",
+      "name": "Kitchen Surface Cleaner",
+      "category": "Kitchen",
+      "pack": "spray",
+      "sizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "description": "For routine cleaning of compatible kitchen surfaces.",
+      "phase": 2,
+      "color": "#e09836",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "cotton-detergent",
+      "name": "Everyday Liquid Laundry Detergent",
+      "category": "Laundry",
+      "pack": "bottle",
+      "sizes": [
+        "1 L",
+        "5 L"
+      ],
+      "description": "For compatible cotton and polyester laundry.",
+      "phase": 2,
+      "color": "#4c78cb",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "wool-detergent",
+      "name": "Delicate & Wool Wash",
+      "category": "Laundry",
+      "pack": "bottle",
+      "sizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "description": "For compatible wool and delicate fabrics; follow garment care labels.",
+      "phase": 2,
+      "color": "#9f76b6",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "baby-laundry",
+      "name": "Baby Laundry Wash",
+      "category": "Laundry",
+      "pack": "bottle",
+      "sizes": [
+        "500 ml",
+        "1 L"
+      ],
+      "description": "A proposed laundry product for baby garments; no skin-safety claims made.",
+      "phase": 3,
+      "color": "#dc9c9d",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "fabric-whitener",
+      "name": "Fabric Whitener",
+      "category": "Laundry",
+      "pack": "bottle",
+      "sizes": [
+        "250 ml",
+        "500 ml",
+        "1 L"
+      ],
+      "description": "A proposed whitening laundry aid for suitable fabrics.",
+      "phase": 2,
+      "color": "#80a0bc",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "fabric-conditioner",
+      "name": "Fabric Conditioner",
+      "category": "Laundry",
+      "pack": "bottle",
+      "sizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "description": "A proposed rinse-cycle fabric care product.",
+      "phase": 2,
+      "color": "#a57cb5",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "metal-cleaner",
+      "name": "Metal Surface Cleaner",
+      "category": "Industrial & institutional",
+      "pack": "bottle",
+      "sizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "description": "For selected compatible metal surfaces; verify finish before use.",
+      "phase": 2,
+      "color": "#7d8991",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "windshield",
+      "name": "Windshield Cleaner",
+      "category": "Automobile",
+      "pack": "spray",
+      "sizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "description": "For compatible automotive glass; reservoir suitability not assumed.",
+      "phase": 2,
+      "color": "#388db6",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "room-freshener",
+      "name": "Room Freshener",
+      "category": "Home & surfaces",
+      "pack": "spray",
+      "sizes": [
+        "250 ml",
+        "500 ml"
+      ],
+      "description": "A proposed fragrance product for indoor spaces.",
+      "phase": 2,
+      "color": "#9f78bf",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "premium-freshener",
+      "name": "Premium Room Freshener",
+      "category": "Home & surfaces",
+      "pack": "spray",
+      "sizes": [
+        "250 ml",
+        "500 ml"
+      ],
+      "description": "A proposed premium room-fragrance range.",
+      "phase": 3,
+      "color": "#b48c45",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "industrial-cleaner",
+      "name": "Industrial Master Cleaner",
+      "category": "Industrial & institutional",
+      "pack": "can",
+      "sizes": [
+        "5 L",
+        "20 L"
+      ],
+      "description": "For evaluated commercial cleaning applications; professional use only after validation.",
+      "phase": 2,
+      "color": "#3d6269",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "hotel-bodywash",
+      "name": "Hotel Body Wash",
+      "category": "Personal care",
+      "pack": "pump",
+      "sizes": [
+        "500 ml",
+        "5 L"
+      ],
+      "description": "Proposed hospitality body-cleansing range; subject to applicable cosmetic approvals.",
+      "phase": 3,
+      "color": "#81a68e",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "hotel-shampoo",
+      "name": "Hotel Hair Shampoo",
+      "category": "Personal care",
+      "pack": "pump",
+      "sizes": [
+        "500 ml",
+        "5 L"
+      ],
+      "description": "Proposed hospitality hair-cleansing range; subject to applicable cosmetic approvals.",
+      "phase": 3,
+      "color": "#82a6bd",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Supplier-listed base — finished product validation required"
+    },
+    {
+      "id": "urinal-cleaner",
+      "name": "Professional Urinal Cleaner",
+      "category": "Industrial & institutional",
+      "pack": "toilet",
+      "sizes": [
+        "1 L",
+        "5 L"
+      ],
+      "description": "Proposed urinal-specific cleaner; material compatibility to be validated.",
+      "phase": 3,
+      "color": "#426898",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Proposed extension — formulation validation required"
+    },
+    {
+      "id": "degreaser",
+      "name": "Heavy-Duty Degreaser",
+      "category": "Industrial & institutional",
+      "pack": "can",
+      "sizes": [
+        "1 L",
+        "5 L",
+        "20 L"
+      ],
+      "description": "Proposed cleaner for evaluated greasy industrial surfaces.",
+      "phase": 3,
+      "color": "#b8753e",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Proposed extension — formulation validation required"
+    },
+    {
+      "id": "steel-cleaner",
+      "name": "Stainless Steel Cleaner",
+      "category": "Industrial & institutional",
+      "pack": "spray",
+      "sizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "description": "Proposed cleaner for selected stainless-steel finishes.",
+      "phase": 3,
+      "color": "#8798a5",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Proposed extension — formulation validation required"
+    },
+    {
+      "id": "foam-wash",
+      "name": "High-Foam Auto Wash",
+      "category": "Automobile",
+      "pack": "can",
+      "sizes": [
+        "1 L",
+        "5 L",
+        "20 L"
+      ],
+      "description": "Proposed professional vehicle wash; foam and paint compatibility require testing.",
+      "phase": 3,
+      "color": "#3e91a0",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Proposed extension — formulation validation required"
+    },
+    {
+      "id": "auto-interior",
+      "name": "Auto Interior Cleaner",
+      "category": "Automobile",
+      "pack": "spray",
+      "sizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "description": "Proposed cleaner for selected vehicle interior surfaces; not universal.",
+      "phase": 3,
+      "color": "#667c61",
+      "status": "Coming soon",
+      "price": null,
+      "image": "",
+      "development": "Proposed extension — formulation validation required"
+    }
+  ]
+};
