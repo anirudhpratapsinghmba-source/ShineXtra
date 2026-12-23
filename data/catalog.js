@@ -18,23 +18,25 @@ window.SHINEXTRA = {
   "products": [
     {
       "id": "floor-cleaner",
-      "name": "Fresh Floor Cleaner",
+      "name": "Hard Surface Cleaner (floor suitability to verify)",
       "category": "Home & surfaces",
       "pack": "floor",
       "sizes": [
+        "250 ml",
+        "500 ml",
         "1 L",
         "5 L"
       ],
-      "description": "Daily cleaning for suitable washable hard floors.",
+      "description": "Hard-surface cleaner concentrate family; verify compatibility with the intended floor or material.",
       "phase": 1,
       "color": "#168c6b",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/floor-cleaner.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "1 L": 163,
-        "5 L": 800
+        "1 L": null,
+        "5 L": null
       },
       "discountBySize": {
         "1 L": 0,
@@ -42,10 +44,10 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "floor-cleaner",
-        "name": "Fresh Floor Cleaner",
+        "name": "Hard Surface Cleaner (floor suitability to verify)",
         "category": "Home & surfaces",
-        "status": "Existing planned range — enquiry only",
-        "description": "Daily cleaning for suitable washable hard floors.",
+        "status": "Supplier-listed product family – quotation only",
+        "description": "Hard-surface cleaner concentrate family; verify compatibility with the intended floor or material.",
         "planned_sizes": [
           "1 L",
           "5 L"
@@ -54,7 +56,7 @@ window.SHINEXTRA = {
         "asset": "assets/floor-cleaner.webp",
         "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -62,6 +64,22 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed close match",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "1 L",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/floor-cleaner/250ml.webp",
+        "500 ml": "assets/packs/floor-cleaner/500ml.webp",
+        "1 L": "assets/packs/floor-cleaner/1l.webp",
+        "5 L": "assets/packs/floor-cleaner/5l.webp",
+        "50 L": "assets/packs/floor-cleaner/50l.webp"
       }
     },
     {
@@ -78,15 +96,15 @@ window.SHINEXTRA = {
       "description": "For routine cleaning of compatible toilet bowls.",
       "phase": 1,
       "color": "#245ca9",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/toilet-cleaner.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "250 ml": 79,
-        "500 ml": 113,
-        "1 L": 187,
-        "5 L": 713
+        "250 ml": null,
+        "500 ml": null,
+        "1 L": null,
+        "5 L": null
       },
       "discountBySize": {
         "250 ml": 0,
@@ -98,7 +116,7 @@ window.SHINEXTRA = {
         "id": "toilet-cleaner",
         "name": "Toilet Bowl Cleaner",
         "category": "Home & surfaces",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "For routine cleaning of compatible toilet bowls.",
         "planned_sizes": [
           "250 ml",
@@ -110,7 +128,7 @@ window.SHINEXTRA = {
         "asset": "assets/toilet-cleaner.webp",
         "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -118,6 +136,24 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "250 ml",
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/toilet-cleaner/250ml.webp",
+        "500 ml": "assets/packs/toilet-cleaner/500ml.webp",
+        "1 L": "assets/packs/toilet-cleaner/1l.webp",
+        "5 L": "assets/packs/toilet-cleaner/5l.webp",
+        "50 L": "assets/packs/toilet-cleaner/50l.webp"
       }
     },
     {
@@ -126,19 +162,21 @@ window.SHINEXTRA = {
       "category": "Home & surfaces",
       "pack": "bottle",
       "sizes": [
+        "250 ml",
+        "500 ml",
         "1 L",
         "5 L"
       ],
       "description": "A traditional white floor-cleaning liquid for suitable washable surfaces.",
       "phase": 1,
       "color": "#52a39a",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/white-phenyl.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "1 L": 68,
-        "5 L": 280
+        "1 L": null,
+        "5 L": null
       },
       "discountBySize": {
         "1 L": 0,
@@ -148,7 +186,7 @@ window.SHINEXTRA = {
         "id": "white-phenyl",
         "name": "White Phenyl Floor Cleaner",
         "category": "Home & surfaces",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "A traditional white floor-cleaning liquid for suitable washable surfaces.",
         "planned_sizes": [
           "1 L",
@@ -158,7 +196,7 @@ window.SHINEXTRA = {
         "asset": "assets/white-phenyl.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -166,11 +204,27 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "1 L",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/white-phenyl/250ml.webp",
+        "500 ml": "assets/packs/white-phenyl/500ml.webp",
+        "1 L": "assets/packs/white-phenyl/1l.webp",
+        "5 L": "assets/packs/white-phenyl/5l.webp",
+        "50 L": "assets/packs/white-phenyl/50l.webp"
       }
     },
     {
       "id": "dishwash",
-      "name": "Lemon Dishwash Liquid",
+      "name": "Dishwash Gel (fragrance subject to confirmation)",
       "category": "Kitchen",
       "pack": "bottle",
       "sizes": [
@@ -179,18 +233,18 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "For everyday washing of dishes and utensils; proposed lemon fragrance.",
+      "description": "Dishwash gel family for relevant kitchen cleaning enquiries; fragrance and specifications subject to confirmation.",
       "phase": 1,
       "color": "#b5a226",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/dishwash.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "250 ml": 113,
-        "500 ml": 164,
-        "1 L": 252,
-        "5 L": 1157
+        "250 ml": null,
+        "500 ml": null,
+        "1 L": null,
+        "5 L": null
       },
       "discountBySize": {
         "250 ml": 0,
@@ -200,10 +254,10 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "dishwash",
-        "name": "Lemon Dishwash Liquid",
+        "name": "Dishwash Gel (fragrance subject to confirmation)",
         "category": "Kitchen",
-        "status": "Existing planned range — enquiry only",
-        "description": "For everyday washing of dishes and utensils; proposed lemon fragrance.",
+        "status": "Supplier-listed product family – quotation only",
+        "description": "Dishwash gel family for relevant kitchen cleaning enquiries; fragrance and specifications subject to confirmation.",
         "planned_sizes": [
           "250 ml",
           "500 ml",
@@ -214,7 +268,7 @@ window.SHINEXTRA = {
         "asset": "assets/dishwash.webp",
         "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -222,11 +276,29 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "250 ml",
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/dishwash/250ml.webp",
+        "500 ml": "assets/packs/dishwash/500ml.webp",
+        "1 L": "assets/packs/dishwash/1l.webp",
+        "5 L": "assets/packs/dishwash/5l.webp",
+        "50 L": "assets/packs/dishwash/50l.webp"
       }
     },
     {
       "id": "handwash",
-      "name": "Gentle Liquid Handwash",
+      "name": "Liquid Handwash",
       "category": "Personal care",
       "pack": "pump",
       "sizes": [
@@ -235,18 +307,18 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "A proposed rinse-off hand-cleansing product for daily use.",
+      "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
       "phase": 1,
       "color": "#ba7193",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/handwash.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "250 ml": 158,
-        "500 ml": 209,
-        "1 L": 332,
-        "5 L": 1157
+        "250 ml": null,
+        "500 ml": null,
+        "1 L": null,
+        "5 L": null
       },
       "discountBySize": {
         "250 ml": 0,
@@ -256,10 +328,10 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "handwash",
-        "name": "Gentle Liquid Handwash",
+        "name": "Liquid Handwash",
         "category": "Personal care",
-        "status": "Existing planned range — enquiry only",
-        "description": "A proposed rinse-off hand-cleansing product. Skin compatibility and formulation claims are not yet verified.",
+        "status": "Supplier-listed product family – quotation only",
+        "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
         "planned_sizes": [
           "250 ml",
           "500 ml",
@@ -270,7 +342,7 @@ window.SHINEXTRA = {
         "asset": "assets/handwash.webp",
         "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -278,6 +350,24 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to applicable manufacturing licence, testing and approved specification; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "250 ml",
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/handwash/250ml.webp",
+        "500 ml": "assets/packs/handwash/500ml.webp",
+        "1 L": "assets/packs/handwash/1l.webp",
+        "5 L": "assets/packs/handwash/5l.webp",
+        "50 L": "assets/packs/handwash/50l.webp"
       }
     },
     {
@@ -288,19 +378,20 @@ window.SHINEXTRA = {
       "sizes": [
         "250 ml",
         "500 ml",
+        "1 L",
         "5 L"
       ],
       "description": "For cleaning compatible glass and mirrors.",
       "phase": 1,
       "color": "#239ec9",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/glass-cleaner.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "250 ml": 77,
-        "500 ml": 106,
-        "5 L": 329
+        "250 ml": null,
+        "500 ml": null,
+        "5 L": null
       },
       "discountBySize": {
         "250 ml": 0,
@@ -311,7 +402,7 @@ window.SHINEXTRA = {
         "id": "glass-cleaner",
         "name": "Crystal Glass Cleaner",
         "category": "Home & surfaces",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "For cleaning compatible glass and mirrors.",
         "planned_sizes": [
           "250 ml",
@@ -322,7 +413,7 @@ window.SHINEXTRA = {
         "asset": "assets/glass-cleaner.webp",
         "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -330,31 +421,48 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "250 ml",
+        "500 ml",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/glass-cleaner/250ml.webp",
+        "500 ml": "assets/packs/glass-cleaner/500ml.webp",
+        "1 L": "assets/packs/glass-cleaner/1l.webp",
+        "5 L": "assets/packs/glass-cleaner/5l.webp",
+        "50 L": "assets/packs/glass-cleaner/50l.webp"
       }
     },
     {
       "id": "multi-cleaner",
-      "name": "All-Purpose Cleaner",
+      "name": "Non-Acidic Multipurpose Cleaner",
       "category": "Home & surfaces",
       "pack": "spray",
       "sizes": [
+        "250 ml",
         "500 ml",
-        "800 ml",
         "1 L",
         "5 L"
       ],
       "description": "For routine cleaning of compatible washable surfaces.",
       "phase": 1,
       "color": "#558e48",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/multi-cleaner.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "500 ml": 173,
-        "800 ml": 230,
-        "1 L": 278,
-        "5 L": 1000
+        "500 ml": null,
+        "800 ml": null,
+        "1 L": null,
+        "5 L": null
       },
       "discountBySize": {
         "500 ml": 0,
@@ -364,9 +472,9 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "multi-cleaner",
-        "name": "All-Purpose Cleaner",
+        "name": "Non-Acidic Multipurpose Cleaner",
         "category": "Home & surfaces",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "For routine cleaning of compatible washable surfaces.",
         "planned_sizes": [
           "500 ml",
@@ -378,7 +486,7 @@ window.SHINEXTRA = {
         "asset": "assets/multi-cleaner.webp",
         "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -386,6 +494,24 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "500 ml",
+        "800 ml",
+        "1 L",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/multi-cleaner/250ml.webp",
+        "500 ml": "assets/packs/multi-cleaner/500ml.webp",
+        "1 L": "assets/packs/multi-cleaner/1l.webp",
+        "5 L": "assets/packs/multi-cleaner/5l.webp",
+        "50 L": "assets/packs/multi-cleaner/50l.webp"
       }
     },
     {
@@ -394,6 +520,7 @@ window.SHINEXTRA = {
       "category": "Automobile",
       "pack": "bottle",
       "sizes": [
+        "250 ml",
         "500 ml",
         "1 L",
         "5 L"
@@ -401,14 +528,14 @@ window.SHINEXTRA = {
       "description": "For routine exterior washing of compatible automotive finishes.",
       "phase": 1,
       "color": "#426cc0",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/car-shampoo.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "500 ml": 165,
-        "1 L": 255,
-        "5 L": 1175
+        "500 ml": null,
+        "1 L": null,
+        "5 L": null
       },
       "discountBySize": {
         "500 ml": 0,
@@ -419,7 +546,7 @@ window.SHINEXTRA = {
         "id": "car-shampoo",
         "name": "Auto Shine Car Shampoo",
         "category": "Automobile",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "For routine exterior washing of compatible automotive finishes.",
         "planned_sizes": [
           "500 ml",
@@ -430,7 +557,7 @@ window.SHINEXTRA = {
         "asset": "assets/car-shampoo.webp",
         "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -438,6 +565,23 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/car-shampoo/250ml.webp",
+        "500 ml": "assets/packs/car-shampoo/500ml.webp",
+        "1 L": "assets/packs/car-shampoo/1l.webp",
+        "5 L": "assets/packs/car-shampoo/5l.webp",
+        "50 L": "assets/packs/car-shampoo/50l.webp"
       }
     },
     {
@@ -446,21 +590,22 @@ window.SHINEXTRA = {
       "category": "Home & surfaces",
       "pack": "bottle",
       "sizes": [
-        "450 ml",
+        "250 ml",
+        "500 ml",
         "1 L",
         "5 L"
       ],
       "description": "Traditional black phenyl cleaner; compatibility and precautions to be established.",
       "phase": 2,
       "color": "#62554d",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/black-phenyl.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "450 ml": 91,
-        "1 L": 140,
-        "5 L": 600
+        "450 ml": null,
+        "1 L": null,
+        "5 L": null
       },
       "discountBySize": {
         "450 ml": 0,
@@ -471,7 +616,7 @@ window.SHINEXTRA = {
         "id": "black-phenyl",
         "name": "Black Phenyl Floor Cleaner",
         "category": "Home & surfaces",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "Traditional black phenyl cleaner; compatibility and precautions to be established.",
         "planned_sizes": [
           "450 ml",
@@ -482,7 +627,7 @@ window.SHINEXTRA = {
         "asset": "assets/black-phenyl.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -490,6 +635,23 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "450 ml",
+        "1 L",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/black-phenyl/250ml.webp",
+        "500 ml": "assets/packs/black-phenyl/500ml.webp",
+        "1 L": "assets/packs/black-phenyl/1l.webp",
+        "5 L": "assets/packs/black-phenyl/5l.webp",
+        "50 L": "assets/packs/black-phenyl/50l.webp"
       }
     },
     {
@@ -498,6 +660,7 @@ window.SHINEXTRA = {
       "category": "Home & surfaces",
       "pack": "spray",
       "sizes": [
+        "250 ml",
         "500 ml",
         "1 L",
         "5 L"
@@ -505,14 +668,14 @@ window.SHINEXTRA = {
       "description": "For compatible bathroom surfaces and tiles.",
       "phase": 2,
       "color": "#7566b5",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/bathroom-cleaner.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "500 ml": 156,
-        "1 L": 245,
-        "5 L": 834
+        "500 ml": null,
+        "1 L": null,
+        "5 L": null
       },
       "discountBySize": {
         "500 ml": 0,
@@ -523,7 +686,7 @@ window.SHINEXTRA = {
         "id": "bathroom-cleaner",
         "name": "Bathroom & Tile Cleaner",
         "category": "Home & surfaces",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "For compatible bathroom surfaces and tiles.",
         "planned_sizes": [
           "500 ml",
@@ -534,7 +697,7 @@ window.SHINEXTRA = {
         "asset": "assets/bathroom-cleaner.webp",
         "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -542,6 +705,23 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/bathroom-cleaner/250ml.webp",
+        "500 ml": "assets/packs/bathroom-cleaner/500ml.webp",
+        "1 L": "assets/packs/bathroom-cleaner/1l.webp",
+        "5 L": "assets/packs/bathroom-cleaner/5l.webp",
+        "50 L": "assets/packs/bathroom-cleaner/50l.webp"
       }
     },
     {
@@ -550,6 +730,7 @@ window.SHINEXTRA = {
       "category": "Kitchen",
       "pack": "spray",
       "sizes": [
+        "250 ml",
         "500 ml",
         "1 L",
         "5 L"
@@ -557,14 +738,14 @@ window.SHINEXTRA = {
       "description": "For routine cleaning of compatible kitchen surfaces.",
       "phase": 2,
       "color": "#e09836",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/kitchen-cleaner.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "500 ml": 148,
-        "1 L": 228,
-        "5 L": 750
+        "500 ml": null,
+        "1 L": null,
+        "5 L": null
       },
       "discountBySize": {
         "500 ml": 0,
@@ -575,7 +756,7 @@ window.SHINEXTRA = {
         "id": "kitchen-cleaner",
         "name": "Kitchen Surface Cleaner",
         "category": "Kitchen",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "For routine cleaning of compatible kitchen surfaces.",
         "planned_sizes": [
           "500 ml",
@@ -586,7 +767,7 @@ window.SHINEXTRA = {
         "asset": "assets/kitchen-cleaner.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -594,27 +775,46 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/kitchen-cleaner/250ml.webp",
+        "500 ml": "assets/packs/kitchen-cleaner/500ml.webp",
+        "1 L": "assets/packs/kitchen-cleaner/1l.webp",
+        "5 L": "assets/packs/kitchen-cleaner/5l.webp",
+        "50 L": "assets/packs/kitchen-cleaner/50l.webp"
       }
     },
     {
       "id": "cotton-detergent",
-      "name": "Everyday Liquid Laundry Detergent",
+      "name": "Cotton Liquid Detergent",
       "category": "Laundry",
       "pack": "bottle",
       "sizes": [
+        "250 ml",
+        "500 ml",
         "1 L",
         "5 L"
       ],
       "description": "For compatible cotton and polyester laundry.",
       "phase": 2,
       "color": "#4c78cb",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/cotton-detergent.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "1 L": 215,
-        "5 L": 975
+        "1 L": null,
+        "5 L": null
       },
       "discountBySize": {
         "1 L": 0,
@@ -622,9 +822,9 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "cotton-detergent",
-        "name": "Everyday Liquid Laundry Detergent",
+        "name": "Cotton Liquid Detergent",
         "category": "Laundry",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "For compatible cotton and polyester laundry.",
         "planned_sizes": [
           "1 L",
@@ -634,7 +834,7 @@ window.SHINEXTRA = {
         "asset": "assets/cotton-detergent.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -642,14 +842,31 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "1 L",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/cotton-detergent/250ml.webp",
+        "500 ml": "assets/packs/cotton-detergent/500ml.webp",
+        "1 L": "assets/packs/cotton-detergent/1l.webp",
+        "5 L": "assets/packs/cotton-detergent/5l.webp",
+        "50 L": "assets/packs/cotton-detergent/50l.webp"
       }
     },
     {
       "id": "wool-detergent",
-      "name": "Delicate & Wool Wash",
+      "name": "Woollen Liquid Detergent",
       "category": "Laundry",
       "pack": "bottle",
       "sizes": [
+        "250 ml",
         "500 ml",
         "1 L",
         "5 L"
@@ -657,14 +874,14 @@ window.SHINEXTRA = {
       "description": "For compatible wool and delicate fabrics; follow garment care labels.",
       "phase": 2,
       "color": "#9f76b6",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/wool-detergent.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "500 ml": 145,
-        "1 L": 215,
-        "5 L": 975
+        "500 ml": null,
+        "1 L": null,
+        "5 L": null
       },
       "discountBySize": {
         "500 ml": 0,
@@ -673,9 +890,9 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "wool-detergent",
-        "name": "Delicate & Wool Wash",
+        "name": "Woollen Liquid Detergent",
         "category": "Laundry",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "For compatible wool and delicate fabrics; follow garment care labels.",
         "planned_sizes": [
           "500 ml",
@@ -686,7 +903,7 @@ window.SHINEXTRA = {
         "asset": "assets/wool-detergent.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -694,27 +911,46 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/wool-detergent/250ml.webp",
+        "500 ml": "assets/packs/wool-detergent/500ml.webp",
+        "1 L": "assets/packs/wool-detergent/1l.webp",
+        "5 L": "assets/packs/wool-detergent/5l.webp",
+        "50 L": "assets/packs/wool-detergent/50l.webp"
       }
     },
     {
       "id": "baby-laundry",
-      "name": "Baby Laundry Wash",
+      "name": "Liquid Detergent – Baby Laundry (suitability to verify)",
       "category": "Laundry",
       "pack": "bottle",
       "sizes": [
+        "250 ml",
         "500 ml",
-        "1 L"
+        "1 L",
+        "5 L"
       ],
-      "description": "A proposed laundry product for baby garments; no skin-safety claims made.",
+      "description": "Baby-laundry detergent concentrate family; intended textile suitability and approved specification must be verified.",
       "phase": 3,
       "color": "#dc9c9d",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/baby-laundry.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "500 ml": 148,
-        "1 L": 220
+        "500 ml": null,
+        "1 L": null
       },
       "discountBySize": {
         "500 ml": 0,
@@ -722,10 +958,10 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "baby-laundry",
-        "name": "Baby Laundry Wash",
+        "name": "Liquid Detergent – Baby Laundry (suitability to verify)",
         "category": "Laundry",
-        "status": "Existing planned range — enquiry only",
-        "description": "Proposed laundry care for baby garments; suitability and skin-safety claims not established.",
+        "status": "Supplier-listed product family – quotation only",
+        "description": "Baby-laundry detergent concentrate family; intended textile suitability and approved specification must be verified.",
         "planned_sizes": [
           "500 ml",
           "1 L"
@@ -734,7 +970,7 @@ window.SHINEXTRA = {
         "asset": "assets/baby-laundry.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -742,6 +978,22 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "500 ml",
+        "1 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/baby-laundry/250ml.webp",
+        "500 ml": "assets/packs/baby-laundry/500ml.webp",
+        "1 L": "assets/packs/baby-laundry/1l.webp",
+        "5 L": "assets/packs/baby-laundry/5l.webp",
+        "50 L": "assets/packs/baby-laundry/50l.webp"
       }
     },
     {
@@ -752,19 +1004,20 @@ window.SHINEXTRA = {
       "sizes": [
         "250 ml",
         "500 ml",
-        "1 L"
+        "1 L",
+        "5 L"
       ],
       "description": "A proposed whitening laundry aid for suitable fabrics.",
       "phase": 2,
       "color": "#80a0bc",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/fabric-whitener.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "250 ml": 84,
-        "500 ml": 105,
-        "1 L": 135
+        "250 ml": null,
+        "500 ml": null,
+        "1 L": null
       },
       "discountBySize": {
         "250 ml": 0,
@@ -775,7 +1028,7 @@ window.SHINEXTRA = {
         "id": "fabric-whitener",
         "name": "Fabric Whitener",
         "category": "Laundry",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "A proposed whitening laundry aid for suitable fabrics.",
         "planned_sizes": [
           "250 ml",
@@ -786,7 +1039,7 @@ window.SHINEXTRA = {
         "asset": "assets/fabric-whitener.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -794,6 +1047,23 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "250 ml",
+        "500 ml",
+        "1 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/fabric-whitener/250ml.webp",
+        "500 ml": "assets/packs/fabric-whitener/500ml.webp",
+        "1 L": "assets/packs/fabric-whitener/1l.webp",
+        "5 L": "assets/packs/fabric-whitener/5l.webp",
+        "50 L": "assets/packs/fabric-whitener/50l.webp"
       }
     },
     {
@@ -802,6 +1072,7 @@ window.SHINEXTRA = {
       "category": "Laundry",
       "pack": "bottle",
       "sizes": [
+        "250 ml",
         "500 ml",
         "1 L",
         "5 L"
@@ -809,14 +1080,14 @@ window.SHINEXTRA = {
       "description": "A proposed rinse-cycle fabric care product.",
       "phase": 2,
       "color": "#a57cb5",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/fabric-conditioner.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "500 ml": 205,
-        "1 L": 335,
-        "5 L": 1575
+        "500 ml": null,
+        "1 L": null,
+        "5 L": null
       },
       "discountBySize": {
         "500 ml": 0,
@@ -827,7 +1098,7 @@ window.SHINEXTRA = {
         "id": "fabric-conditioner",
         "name": "Fabric Conditioner",
         "category": "Laundry",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "A proposed rinse-cycle fabric care product.",
         "planned_sizes": [
           "500 ml",
@@ -838,7 +1109,7 @@ window.SHINEXTRA = {
         "asset": "assets/fabric-conditioner.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -846,14 +1117,32 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/fabric-conditioner/250ml.webp",
+        "500 ml": "assets/packs/fabric-conditioner/500ml.webp",
+        "1 L": "assets/packs/fabric-conditioner/1l.webp",
+        "5 L": "assets/packs/fabric-conditioner/5l.webp",
+        "50 L": "assets/packs/fabric-conditioner/50l.webp"
       }
     },
     {
       "id": "metal-cleaner",
-      "name": "Metal Surface Cleaner",
+      "name": "Metal Cleaner (surface compatibility to verify)",
       "category": "Industrial & institutional",
       "pack": "bottle",
       "sizes": [
+        "250 ml",
         "500 ml",
         "1 L",
         "5 L"
@@ -861,14 +1150,14 @@ window.SHINEXTRA = {
       "description": "For selected compatible metal surfaces; verify finish before use.",
       "phase": 2,
       "color": "#7d8991",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/metal-cleaner.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "500 ml": 179,
-        "1 L": 283,
-        "5 L": 1313
+        "500 ml": null,
+        "1 L": null,
+        "5 L": null
       },
       "discountBySize": {
         "500 ml": 0,
@@ -877,9 +1166,9 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "metal-cleaner",
-        "name": "Metal Surface Cleaner",
+        "name": "Metal Cleaner (surface compatibility to verify)",
         "category": "Industrial & institutional",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "For selected compatible metal surfaces; verify finish before use.",
         "planned_sizes": [
           "500 ml",
@@ -890,7 +1179,7 @@ window.SHINEXTRA = {
         "asset": "assets/metal-cleaner.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -898,6 +1187,23 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/metal-cleaner/250ml.webp",
+        "500 ml": "assets/packs/metal-cleaner/500ml.webp",
+        "1 L": "assets/packs/metal-cleaner/1l.webp",
+        "5 L": "assets/packs/metal-cleaner/5l.webp",
+        "50 L": "assets/packs/metal-cleaner/50l.webp"
       }
     },
     {
@@ -906,6 +1212,7 @@ window.SHINEXTRA = {
       "category": "Automobile",
       "pack": "spray",
       "sizes": [
+        "250 ml",
         "500 ml",
         "1 L",
         "5 L"
@@ -913,14 +1220,14 @@ window.SHINEXTRA = {
       "description": "For compatible automotive glass; reservoir suitability not assumed.",
       "phase": 2,
       "color": "#388db6",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/windshield.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "500 ml": 107,
-        "1 L": 146,
-        "5 L": 341
+        "500 ml": null,
+        "1 L": null,
+        "5 L": null
       },
       "discountBySize": {
         "500 ml": 0,
@@ -931,7 +1238,7 @@ window.SHINEXTRA = {
         "id": "windshield",
         "name": "Windshield Cleaner",
         "category": "Automobile",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "For compatible automotive glass; reservoir suitability not assumed.",
         "planned_sizes": [
           "500 ml",
@@ -942,7 +1249,7 @@ window.SHINEXTRA = {
         "asset": "assets/windshield.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -950,27 +1257,46 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "500 ml",
+        "1 L",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/windshield/250ml.webp",
+        "500 ml": "assets/packs/windshield/500ml.webp",
+        "1 L": "assets/packs/windshield/1l.webp",
+        "5 L": "assets/packs/windshield/5l.webp",
+        "50 L": "assets/packs/windshield/50l.webp"
       }
     },
     {
       "id": "room-freshener",
-      "name": "Room Freshener",
+      "name": "Room Freshener – Alcoholic Regular",
       "category": "Home & surfaces",
       "pack": "spray",
       "sizes": [
         "250 ml",
-        "500 ml"
+        "500 ml",
+        "1 L",
+        "5 L"
       ],
       "description": "A proposed fragrance product for indoor spaces.",
       "phase": 2,
       "color": "#9f78bf",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/room-freshener.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "250 ml": 198,
-        "500 ml": 348
+        "250 ml": null,
+        "500 ml": null
       },
       "discountBySize": {
         "250 ml": 0,
@@ -978,9 +1304,9 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "room-freshener",
-        "name": "Room Freshener",
+        "name": "Room Freshener – Alcoholic Regular",
         "category": "Home & surfaces",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "A proposed fragrance product for indoor spaces.",
         "planned_sizes": [
           "250 ml",
@@ -990,7 +1316,7 @@ window.SHINEXTRA = {
         "asset": "assets/room-freshener.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -998,27 +1324,45 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "250 ml",
+        "500 ml"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/room-freshener/250ml.webp",
+        "500 ml": "assets/packs/room-freshener/500ml.webp",
+        "1 L": "assets/packs/room-freshener/1l.webp",
+        "5 L": "assets/packs/room-freshener/5l.webp",
+        "50 L": "assets/packs/room-freshener/50l.webp"
       }
     },
     {
       "id": "premium-freshener",
-      "name": "Premium Room Freshener",
+      "name": "Room Freshener – Alcoholic Premium",
       "category": "Home & surfaces",
       "pack": "spray",
       "sizes": [
         "250 ml",
-        "500 ml"
+        "500 ml",
+        "1 L",
+        "5 L"
       ],
       "description": "A proposed premium room-fragrance range.",
       "phase": 3,
       "color": "#b48c45",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/premium-freshener.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "250 ml": 229,
-        "500 ml": 410
+        "250 ml": null,
+        "500 ml": null
       },
       "discountBySize": {
         "250 ml": 0,
@@ -1026,9 +1370,9 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "premium-freshener",
-        "name": "Premium Room Freshener",
+        "name": "Room Freshener – Alcoholic Premium",
         "category": "Home & surfaces",
-        "status": "Existing planned range — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "A proposed premium room-fragrance range.",
         "planned_sizes": [
           "250 ml",
@@ -1038,7 +1382,7 @@ window.SHINEXTRA = {
         "asset": "assets/premium-freshener.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -1046,27 +1390,45 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "250 ml",
+        "500 ml"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/premium-freshener/250ml.webp",
+        "500 ml": "assets/packs/premium-freshener/500ml.webp",
+        "1 L": "assets/packs/premium-freshener/1l.webp",
+        "5 L": "assets/packs/premium-freshener/5l.webp",
+        "50 L": "assets/packs/premium-freshener/50l.webp"
       }
     },
     {
       "id": "industrial-cleaner",
-      "name": "Industrial Master Cleaner",
+      "name": "Industrial Master Cleaner IPHP10",
       "category": "Industrial & institutional",
       "pack": "can",
       "sizes": [
-        "5 L",
-        "20 L"
+        "250 ml",
+        "500 ml",
+        "1 L",
+        "5 L"
       ],
       "description": "For evaluated commercial cleaning applications; professional use only after validation.",
       "phase": 2,
       "color": "#3d6269",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/industrial-cleaner.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "5 L": 750,
-        "20 L": 2810
+        "5 L": null,
+        "20 L": null
       },
       "discountBySize": {
         "5 L": 0,
@@ -1074,10 +1436,10 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "industrial-cleaner",
-        "name": "Industrial Master Cleaner",
+        "name": "Industrial Master Cleaner IPHP10",
         "category": "Industrial & institutional",
-        "status": "Existing planned range — enquiry only",
-        "description": "Evaluated commercial cleaning applications; professional use only after product validation.",
+        "status": "Supplier-listed product family – quotation only",
+        "description": "For evaluated commercial cleaning applications; professional use only after validation.",
         "planned_sizes": [
           "5 L",
           "20 L"
@@ -1086,7 +1448,7 @@ window.SHINEXTRA = {
         "asset": "assets/industrial-cleaner.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -1094,27 +1456,45 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "5 L",
+        "20 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/industrial-cleaner/250ml.webp",
+        "500 ml": "assets/packs/industrial-cleaner/500ml.webp",
+        "1 L": "assets/packs/industrial-cleaner/1l.webp",
+        "5 L": "assets/packs/industrial-cleaner/5l.webp",
+        "50 L": "assets/packs/industrial-cleaner/50l.webp"
       }
     },
     {
       "id": "hotel-bodywash",
-      "name": "Hotel Body Wash",
+      "name": "Hotel-Grade Shower Gel",
       "category": "Personal care",
       "pack": "pump",
       "sizes": [
+        "250 ml",
         "500 ml",
+        "1 L",
         "5 L"
       ],
-      "description": "Proposed hospitality body-cleansing range; subject to applicable cosmetic approvals.",
+      "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
       "phase": 3,
       "color": "#81a68e",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/hotel-bodywash.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "500 ml": 212,
-        "5 L": 1188
+        "500 ml": null,
+        "5 L": null
       },
       "discountBySize": {
         "500 ml": 0,
@@ -1122,10 +1502,10 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "hotel-bodywash",
-        "name": "Hotel Body Wash",
+        "name": "Hotel-Grade Shower Gel",
         "category": "Personal care",
-        "status": "Existing planned range — enquiry only",
-        "description": "Proposed hospitality body-cleansing range; subject to applicable cosmetic approvals.",
+        "status": "Supplier-listed product family – quotation only",
+        "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
         "planned_sizes": [
           "500 ml",
           "5 L"
@@ -1134,7 +1514,7 @@ window.SHINEXTRA = {
         "asset": "assets/hotel-bodywash.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -1142,27 +1522,45 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to applicable manufacturing licence, testing and approved specification; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [
+        "500 ml",
+        "5 L"
+      ],
+      "packImages": {
+        "250 ml": "assets/packs/hotel-bodywash/250ml.webp",
+        "500 ml": "assets/packs/hotel-bodywash/500ml.webp",
+        "1 L": "assets/packs/hotel-bodywash/1l.webp",
+        "5 L": "assets/packs/hotel-bodywash/5l.webp",
+        "50 L": "assets/packs/hotel-bodywash/50l.webp"
       }
     },
     {
       "id": "hotel-shampoo",
-      "name": "Hotel Hair Shampoo",
+      "name": "Hotel-Grade Shampoo",
       "category": "Personal care",
       "pack": "pump",
       "sizes": [
+        "250 ml",
         "500 ml",
+        "1 L",
         "5 L"
       ],
-      "description": "Proposed hospitality hair-cleansing range; subject to applicable cosmetic approvals.",
+      "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
       "phase": 3,
       "color": "#82a6bd",
-      "status": "Coming soon",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/hotel-shampoo.webp",
-      "development": "Supplier-listed base — finished product validation required",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
-        "500 ml": 212,
-        "5 L": 1188
+        "500 ml": null,
+        "5 L": null
       },
       "discountBySize": {
         "500 ml": 0,
@@ -1170,10 +1568,10 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "hotel-shampoo",
-        "name": "Hotel Hair Shampoo",
+        "name": "Hotel-Grade Shampoo",
         "category": "Personal care",
-        "status": "Existing planned range — enquiry only",
-        "description": "Proposed hospitality hair-cleansing range; subject to applicable cosmetic approvals.",
+        "status": "Supplier-listed product family – quotation only",
+        "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
         "planned_sizes": [
           "500 ml",
           "5 L"
@@ -1182,7 +1580,7 @@ window.SHINEXTRA = {
         "asset": "assets/hotel-shampoo.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
           "Product grade and compatible materials",
@@ -1190,279 +1588,42 @@ window.SHINEXTRA = {
           "Batch quality and applicable documentation",
           "Price, MOQ, freight and availability"
         ]
-      }
-    },
-    {
-      "id": "urinal-cleaner",
-      "name": "Professional Urinal Cleaner",
-      "category": "Industrial & institutional",
-      "pack": "toilet",
-      "sizes": [
-        "1 L",
-        "5 L"
-      ],
-      "description": "Proposed urinal-specific cleaner; material compatibility to be validated.",
-      "phase": 3,
-      "color": "#426898",
-      "status": "Coming soon",
-      "price": null,
-      "image": "assets/urinal-cleaner.webp",
-      "development": "Proposed extension — formulation validation required",
-      "mrpBySize": {
-        "1 L": 211,
-        "5 L": 834
       },
-      "discountBySize": {
-        "1 L": 0,
-        "5 L": 0
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to applicable manufacturing licence, testing and approved specification; quote only.",
+        "quoteOnly": true
       },
-      "spec": {
-        "id": "urinal-cleaner",
-        "name": "Professional Urinal Cleaner",
-        "category": "Industrial & institutional",
-        "status": "Proposed concept — enquiry only",
-        "description": "Proposed urinal-specific cleaner; material compatibility to be validated.",
-        "planned_sizes": [
-          "1 L",
-          "5 L"
-        ],
-        "planned_pack_format": "Toilet-cleaner bottle / bulk format",
-        "asset": "assets/urinal-cleaner.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
-        "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
-        "spec_confirmation": [
-          "Intended use and target surface or material",
-          "Product grade and compatible materials",
-          "Final format, net quantity, instructions and precautions",
-          "Batch quality and applicable documentation",
-          "Price, MOQ, freight and availability"
-        ]
-      }
-    },
-    {
-      "id": "degreaser",
-      "name": "Heavy-Duty Degreaser",
-      "category": "Industrial & institutional",
-      "pack": "can",
-      "sizes": [
-        "1 L",
-        "5 L",
-        "20 L"
-      ],
-      "description": "Proposed cleaner for evaluated greasy industrial surfaces.",
-      "phase": 3,
-      "color": "#b8753e",
-      "status": "Coming soon",
-      "price": null,
-      "image": "assets/degreaser.webp",
-      "development": "Proposed extension — formulation validation required",
-      "mrpBySize": {
-        "1 L": 170,
-        "5 L": 750,
-        "20 L": 2810
-      },
-      "discountBySize": {
-        "1 L": 0,
-        "5 L": 0,
-        "20 L": 0
-      },
-      "spec": {
-        "id": "degreaser",
-        "name": "Heavy-Duty Degreaser",
-        "category": "Industrial & institutional",
-        "status": "Proposed concept — enquiry only",
-        "description": "Proposed cleaner for evaluated greasy industrial surfaces.",
-        "planned_sizes": [
-          "1 L",
-          "5 L",
-          "20 L"
-        ],
-        "planned_pack_format": "Bulk container",
-        "asset": "assets/degreaser.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
-        "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
-        "spec_confirmation": [
-          "Intended use and target surface or material",
-          "Product grade and compatible materials",
-          "Final format, net quantity, instructions and precautions",
-          "Batch quality and applicable documentation",
-          "Price, MOQ, freight and availability"
-        ]
-      }
-    },
-    {
-      "id": "steel-cleaner",
-      "name": "Stainless Steel Cleaner",
-      "category": "Industrial & institutional",
-      "pack": "spray",
-      "sizes": [
+      "backendSizes": [
         "500 ml",
-        "1 L",
         "5 L"
       ],
-      "description": "Proposed cleaner for selected stainless-steel finishes.",
-      "phase": 3,
-      "color": "#8798a5",
-      "status": "Coming soon",
-      "price": null,
-      "image": "assets/steel-cleaner.webp",
-      "development": "Proposed extension — formulation validation required",
-      "mrpBySize": {
-        "500 ml": 204,
-        "1 L": 340,
-        "5 L": 1313
-      },
-      "discountBySize": {
-        "500 ml": 0,
-        "1 L": 0,
-        "5 L": 0
-      },
-      "spec": {
-        "id": "steel-cleaner",
-        "name": "Stainless Steel Cleaner",
-        "category": "Industrial & institutional",
-        "status": "Proposed concept — enquiry only",
-        "description": "Proposed cleaner for selected stainless-steel finishes.",
-        "planned_sizes": [
-          "500 ml",
-          "1 L",
-          "5 L"
-        ],
-        "planned_pack_format": "Trigger spray / refill format",
-        "asset": "assets/steel-cleaner.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
-        "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
-        "spec_confirmation": [
-          "Intended use and target surface or material",
-          "Product grade and compatible materials",
-          "Final format, net quantity, instructions and precautions",
-          "Batch quality and applicable documentation",
-          "Price, MOQ, freight and availability"
-        ]
-      }
-    },
-    {
-      "id": "foam-wash",
-      "name": "High-Foam Auto Wash",
-      "category": "Automobile",
-      "pack": "can",
-      "sizes": [
-        "1 L",
-        "5 L",
-        "20 L"
-      ],
-      "description": "Proposed professional vehicle wash; foam and paint compatibility require testing.",
-      "phase": 3,
-      "color": "#3e91a0",
-      "status": "Coming soon",
-      "price": null,
-      "image": "assets/foam-wash.webp",
-      "development": "Proposed extension — formulation validation required",
-      "mrpBySize": {
-        "1 L": 255,
-        "5 L": 1175,
-        "20 L": 4510
-      },
-      "discountBySize": {
-        "1 L": 0,
-        "5 L": 0,
-        "20 L": 0
-      },
-      "spec": {
-        "id": "foam-wash",
-        "name": "High-Foam Auto Wash",
-        "category": "Automobile",
-        "status": "Proposed concept — enquiry only",
-        "description": "Proposed professional vehicle wash; foam and paint compatibility require testing.",
-        "planned_sizes": [
-          "1 L",
-          "5 L",
-          "20 L"
-        ],
-        "planned_pack_format": "Bulk container",
-        "asset": "assets/foam-wash.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
-        "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
-        "spec_confirmation": [
-          "Intended use and target surface or material",
-          "Product grade and compatible materials",
-          "Final format, net quantity, instructions and precautions",
-          "Batch quality and applicable documentation",
-          "Price, MOQ, freight and availability"
-        ]
-      }
-    },
-    {
-      "id": "auto-interior",
-      "name": "Auto Interior Cleaner",
-      "category": "Automobile",
-      "pack": "spray",
-      "sizes": [
-        "500 ml",
-        "1 L",
-        "5 L"
-      ],
-      "description": "Proposed cleaner for selected vehicle interior surfaces; not universal.",
-      "phase": 3,
-      "color": "#667c61",
-      "status": "Coming soon",
-      "price": null,
-      "image": "assets/auto-interior.webp",
-      "development": "Proposed extension — formulation validation required",
-      "mrpBySize": {
-        "500 ml": 173,
-        "1 L": 278,
-        "5 L": 1000
-      },
-      "discountBySize": {
-        "500 ml": 0,
-        "1 L": 0,
-        "5 L": 0
-      },
-      "spec": {
-        "id": "auto-interior",
-        "name": "Auto Interior Cleaner",
-        "category": "Automobile",
-        "status": "Proposed concept — enquiry only",
-        "description": "Proposed cleaner for selected vehicle interior surfaces; not universal.",
-        "planned_sizes": [
-          "500 ml",
-          "1 L",
-          "5 L"
-        ],
-        "planned_pack_format": "Trigger spray / refill format",
-        "asset": "assets/auto-interior.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
-        "price": null,
-        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
-        "spec_confirmation": [
-          "Intended use and target surface or material",
-          "Product grade and compatible materials",
-          "Final format, net quantity, instructions and precautions",
-          "Batch quality and applicable documentation",
-          "Price, MOQ, freight and availability"
-        ]
+      "packImages": {
+        "250 ml": "assets/packs/hotel-shampoo/250ml.webp",
+        "500 ml": "assets/packs/hotel-shampoo/500ml.webp",
+        "1 L": "assets/packs/hotel-shampoo/1l.webp",
+        "5 L": "assets/packs/hotel-shampoo/5l.webp",
+        "50 L": "assets/packs/hotel-shampoo/50l.webp"
       }
     },
     {
       "id": "room-freshener-nonalcohol",
-      "name": "Non-Alcoholic Room Freshener",
+      "name": "Room Freshener – Non-Alcoholic Regular",
       "category": "Home & surfaces",
       "pack": "spray",
       "sizes": [
-        "Pack size to confirm"
+        "250 ml",
+        "500 ml",
+        "1 L",
+        "5 L"
       ],
       "description": "Proposed indoor fragrance variant. Final alcohol-free formulation and fragrance must be verified.",
       "phase": 3,
       "color": "#4b9375",
-      "status": "New proposed variant — enquiry only",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/room-freshener-nonalcohol.webp",
-      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "Pack size to confirm": null
       },
@@ -1471,39 +1632,55 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "room-freshener-nonalcohol",
-        "name": "Non-Alcoholic Room Freshener",
+        "name": "Room Freshener – Non-Alcoholic Regular",
         "category": "Home & surfaces",
-        "status": "New proposed variant — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "Proposed indoor fragrance variant. Final alcohol-free formulation and fragrance must be verified.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
         "asset": "assets/room-freshener-nonalcohol.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Grade, intended use and compatibility",
           "Final packaging, instructions and precautions",
           "Batch quality and applicable compliance",
           "Price, MOQ, delivery and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [],
+      "packImages": {
+        "250 ml": "assets/packs/room-freshener-nonalcohol/250ml.webp",
+        "500 ml": "assets/packs/room-freshener-nonalcohol/500ml.webp",
+        "1 L": "assets/packs/room-freshener-nonalcohol/1l.webp",
+        "5 L": "assets/packs/room-freshener-nonalcohol/5l.webp",
+        "50 L": "assets/packs/room-freshener-nonalcohol/50l.webp"
       }
     },
     {
       "id": "premium-freshener-nonalcohol",
-      "name": "Premium Non-Alcoholic Room Freshener",
+      "name": "Room Freshener – Non-Alcoholic Premium",
       "category": "Home & surfaces",
       "pack": "spray",
       "sizes": [
-        "Pack size to confirm"
+        "250 ml",
+        "500 ml",
+        "1 L",
+        "5 L"
       ],
       "description": "Proposed premium indoor fragrance variant. Formulation, fragrance and claims subject to validation.",
       "phase": 3,
       "color": "#4b9375",
-      "status": "New proposed variant — enquiry only",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/premium-freshener-nonalcohol.webp",
-      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "Pack size to confirm": null
       },
@@ -1512,39 +1689,55 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "premium-freshener-nonalcohol",
-        "name": "Premium Non-Alcoholic Room Freshener",
+        "name": "Room Freshener – Non-Alcoholic Premium",
         "category": "Home & surfaces",
-        "status": "New proposed variant — enquiry only",
+        "status": "Supplier-listed product family – quotation only",
         "description": "Proposed premium indoor fragrance variant. Formulation, fragrance and claims subject to validation.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
         "asset": "assets/premium-freshener-nonalcohol.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Grade, intended use and compatibility",
           "Final packaging, instructions and precautions",
           "Batch quality and applicable compliance",
           "Price, MOQ, delivery and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to final specification and availability; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [],
+      "packImages": {
+        "250 ml": "assets/packs/premium-freshener-nonalcohol/250ml.webp",
+        "500 ml": "assets/packs/premium-freshener-nonalcohol/500ml.webp",
+        "1 L": "assets/packs/premium-freshener-nonalcohol/1l.webp",
+        "5 L": "assets/packs/premium-freshener-nonalcohol/5l.webp",
+        "50 L": "assets/packs/premium-freshener-nonalcohol/50l.webp"
       }
     },
     {
       "id": "bodywash-premium",
-      "name": "Premium Body Wash",
+      "name": "High-Grade Shower Gel",
       "category": "Personal care",
       "pack": "pump",
       "sizes": [
-        "Pack size to confirm"
+        "250 ml",
+        "500 ml",
+        "1 L",
+        "5 L"
       ],
-      "description": "Proposed higher-grade rinse-off toiletries for hospitality; cosmetic manufacture and label approval required.",
+      "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
       "phase": 3,
       "color": "#4b9375",
-      "status": "New proposed variant — enquiry only",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/bodywash-premium.webp",
-      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "Pack size to confirm": null
       },
@@ -1553,39 +1746,55 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "bodywash-premium",
-        "name": "Premium Body Wash",
+        "name": "High-Grade Shower Gel",
         "category": "Personal care",
-        "status": "New proposed variant — enquiry only",
-        "description": "Proposed higher-grade rinse-off toiletries for hospitality; cosmetic manufacture and label approval required.",
+        "status": "Supplier-listed product family – quotation only",
+        "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
         "asset": "assets/bodywash-premium.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Grade, intended use and compatibility",
           "Final packaging, instructions and precautions",
           "Batch quality and applicable compliance",
           "Price, MOQ, delivery and availability"
         ]
+      },
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to applicable manufacturing licence, testing and approved specification; quote only.",
+        "quoteOnly": true
+      },
+      "backendSizes": [],
+      "packImages": {
+        "250 ml": "assets/packs/bodywash-premium/250ml.webp",
+        "500 ml": "assets/packs/bodywash-premium/500ml.webp",
+        "1 L": "assets/packs/bodywash-premium/1l.webp",
+        "5 L": "assets/packs/bodywash-premium/5l.webp",
+        "50 L": "assets/packs/bodywash-premium/50l.webp"
       }
     },
     {
       "id": "shampoo-premium",
-      "name": "Premium Hair Shampoo",
+      "name": "High-Grade Shampoo",
       "category": "Personal care",
       "pack": "pump",
       "sizes": [
-        "Pack size to confirm"
+        "250 ml",
+        "500 ml",
+        "1 L",
+        "5 L"
       ],
-      "description": "Proposed higher-grade hospitality hair-cleansing product; formula, cosmetic compliance and artwork must be approved.",
+      "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
       "phase": 3,
       "color": "#4b9375",
-      "status": "New proposed variant — enquiry only",
+      "status": "Quotation enquiry",
       "price": null,
       "image": "assets/shampoo-premium.webp",
-      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "Pack size to confirm": null
       },
@@ -1594,304 +1803,37 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "shampoo-premium",
-        "name": "Premium Hair Shampoo",
+        "name": "High-Grade Shampoo",
         "category": "Personal care",
-        "status": "New proposed variant — enquiry only",
-        "description": "Proposed higher-grade hospitality hair-cleansing product; formula, cosmetic compliance and artwork must be approved.",
+        "status": "Supplier-listed product family – quotation only",
+        "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
         "asset": "assets/shampoo-premium.webp",
         "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
-        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+        "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Grade, intended use and compatibility",
           "Final packaging, instructions and precautions",
           "Batch quality and applicable compliance",
           "Price, MOQ, delivery and availability"
         ]
-      }
-    },
-    {
-      "id": "amenity-soap",
-      "name": "Hotel Guest Soap",
-      "category": "Hotel private-label amenities",
-      "pack": "bottle",
-      "sizes": [
-        "12 g",
-        "15 g",
-        "20 g"
-      ],
-      "description": "Economy flow wrap, pleated or boxed soap options. Licensed cosmetic OEM and artwork approval before supply.",
-      "phase": 3,
-      "color": "#4b9375",
-      "status": "Proposed hotel/OEM concept — enquiry only",
-      "price": null,
-      "image": "assets/amenity-soap.webp",
-      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
-      "mrpBySize": {
-        "12 g": null,
-        "15 g": null,
-        "20 g": null
       },
-      "discountBySize": {
-        "12 g": 0,
-        "15 g": 0,
-        "20 g": 0
+      "supplierMatch": {
+        "status": "Supplier-listed concentrate family",
+        "note": "Subject to applicable manufacturing licence, testing and approved specification; quote only.",
+        "quoteOnly": true
       },
-      "spec": {
-        "id": "amenity-soap",
-        "name": "Hotel Guest Soap",
-        "category": "Hotel private-label amenities",
-        "status": "Proposed hotel/OEM concept — enquiry only",
-        "description": "Economy flow wrap, pleated or boxed soap options. Licensed cosmetic OEM and artwork approval before supply.",
-        "planned_sizes": [
-          "12 g",
-          "15 g",
-          "20 g"
-        ],
-        "planned_pack_format": "Individual wrapped or boxed",
-        "asset": "assets/amenity-soap.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
-        "price": null,
-        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
-        "spec_confirmation": [
-          "Grade, intended use and compatibility",
-          "Final packaging, instructions and precautions",
-          "Batch quality and applicable compliance",
-          "Price, MOQ, delivery and availability"
-        ]
-      }
-    },
-    {
-      "id": "amenity-mini-shampoo",
-      "name": "Hotel Mini Shampoo",
-      "category": "Hotel private-label amenities",
-      "pack": "pump",
-      "sizes": [
-        "15 ml",
-        "20 ml",
-        "30 ml"
-      ],
-      "description": "Single-use or travel-size guest shampoo for approved hotel programs. Licensed cosmetic OEM; suitability and labeling approval.",
-      "phase": 3,
-      "color": "#4b9375",
-      "status": "Proposed hotel/OEM concept — enquiry only",
-      "price": null,
-      "image": "assets/amenity-mini-shampoo.webp",
-      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
-      "mrpBySize": {
-        "15 ml": null,
-        "20 ml": null,
-        "30 ml": null
-      },
-      "discountBySize": {
-        "15 ml": 0,
-        "20 ml": 0,
-        "30 ml": 0
-      },
-      "spec": {
-        "id": "amenity-mini-shampoo",
-        "name": "Hotel Mini Shampoo",
-        "category": "Hotel private-label amenities",
-        "status": "Proposed hotel/OEM concept — enquiry only",
-        "description": "Single-use or travel-size guest shampoo for approved hotel programs. Licensed cosmetic OEM; suitability and labeling approval.",
-        "planned_sizes": [
-          "15 ml",
-          "20 ml",
-          "30 ml"
-        ],
-        "planned_pack_format": "Mini bottle",
-        "asset": "assets/amenity-mini-shampoo.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
-        "price": null,
-        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
-        "spec_confirmation": [
-          "Grade, intended use and compatibility",
-          "Final packaging, instructions and precautions",
-          "Batch quality and applicable compliance",
-          "Price, MOQ, delivery and availability"
-        ]
-      }
-    },
-    {
-      "id": "amenity-mini-bodywash",
-      "name": "Hotel Mini Shower Gel",
-      "category": "Hotel private-label amenities",
-      "pack": "pump",
-      "sizes": [
-        "20 ml",
-        "30 ml"
-      ],
-      "description": "Guest shower-gel format for hotel amenity programs. Licensed cosmetic OEM; suitability and labeling approval.",
-      "phase": 3,
-      "color": "#4b9375",
-      "status": "Proposed hotel/OEM concept — enquiry only",
-      "price": null,
-      "image": "assets/amenity-mini-bodywash.webp",
-      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
-      "mrpBySize": {
-        "20 ml": null,
-        "30 ml": null
-      },
-      "discountBySize": {
-        "20 ml": 0,
-        "30 ml": 0
-      },
-      "spec": {
-        "id": "amenity-mini-bodywash",
-        "name": "Hotel Mini Shower Gel",
-        "category": "Hotel private-label amenities",
-        "status": "Proposed hotel/OEM concept — enquiry only",
-        "description": "Guest shower-gel format for hotel amenity programs. Licensed cosmetic OEM; suitability and labeling approval.",
-        "planned_sizes": [
-          "20 ml",
-          "30 ml"
-        ],
-        "planned_pack_format": "Mini bottle",
-        "asset": "assets/amenity-mini-bodywash.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
-        "price": null,
-        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
-        "spec_confirmation": [
-          "Grade, intended use and compatibility",
-          "Final packaging, instructions and precautions",
-          "Batch quality and applicable compliance",
-          "Price, MOQ, delivery and availability"
-        ]
-      }
-    },
-    {
-      "id": "amenity-lotion",
-      "name": "Hotel Guest Lotion",
-      "category": "Hotel private-label amenities",
-      "pack": "pump",
-      "sizes": [
-        "20 ml",
-        "30 ml"
-      ],
-      "description": "Proposed guest lotion for branded kits. Licensed cosmetic OEM; no skin benefit claims before validation.",
-      "phase": 3,
-      "color": "#4b9375",
-      "status": "Proposed hotel/OEM concept — enquiry only",
-      "price": null,
-      "image": "assets/amenity-lotion.webp",
-      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
-      "mrpBySize": {
-        "20 ml": null,
-        "30 ml": null
-      },
-      "discountBySize": {
-        "20 ml": 0,
-        "30 ml": 0
-      },
-      "spec": {
-        "id": "amenity-lotion",
-        "name": "Hotel Guest Lotion",
-        "category": "Hotel private-label amenities",
-        "status": "Proposed hotel/OEM concept — enquiry only",
-        "description": "Proposed guest lotion for branded kits. Licensed cosmetic OEM; no skin benefit claims before validation.",
-        "planned_sizes": [
-          "20 ml",
-          "30 ml"
-        ],
-        "planned_pack_format": "Mini bottle",
-        "asset": "assets/amenity-lotion.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
-        "price": null,
-        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
-        "spec_confirmation": [
-          "Grade, intended use and compatibility",
-          "Final packaging, instructions and precautions",
-          "Batch quality and applicable compliance",
-          "Price, MOQ, delivery and availability"
-        ]
-      }
-    },
-    {
-      "id": "amenity-dental",
-      "name": "Dental & Dry Amenities",
-      "category": "Hotel private-label amenities",
-      "pack": "bottle",
-      "sizes": [
-        "Pack size to confirm"
-      ],
-      "description": "Proposed dental or dry-accessory kits where requested. Each component and applicable regulatory requirements must be confirmed. Verify legal category and specifications for each component.",
-      "phase": 3,
-      "color": "#4b9375",
-      "status": "Proposed hotel/OEM concept — enquiry only",
-      "price": null,
-      "image": "assets/amenity-dental.webp",
-      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
-      "mrpBySize": {
-        "Pack size to confirm": null
-      },
-      "discountBySize": {
-        "Pack size to confirm": 0
-      },
-      "spec": {
-        "id": "amenity-dental",
-        "name": "Dental & Dry Amenities",
-        "category": "Hotel private-label amenities",
-        "status": "Proposed hotel/OEM concept — enquiry only",
-        "description": "Proposed dental or dry-accessory kits where requested. Each component and applicable regulatory requirements must be confirmed. Verify legal category and specifications for each component.",
-        "planned_sizes": [],
-        "planned_pack_format": "Pouch / box",
-        "asset": "assets/amenity-dental.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
-        "price": null,
-        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
-        "spec_confirmation": [
-          "Grade, intended use and compatibility",
-          "Final packaging, instructions and precautions",
-          "Batch quality and applicable compliance",
-          "Price, MOQ, delivery and availability"
-        ]
-      }
-    },
-    {
-      "id": "amenity-refill",
-      "name": "Refillable Guest Dispenser Program",
-      "category": "Hotel private-label amenities",
-      "pack": "can",
-      "sizes": [
-        "5 L"
-      ],
-      "description": "Proposed refill solution for hotels preferring reduced single-use packaging. Dispenser compatibility and refill controls must be confirmed. Licensed cosmetic OEM, refill system and operational approval.",
-      "phase": 3,
-      "color": "#4b9375",
-      "status": "Proposed hotel/OEM concept — enquiry only",
-      "price": null,
-      "image": "assets/amenity-refill.webp",
-      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
-      "mrpBySize": {
-        "5 L": null
-      },
-      "discountBySize": {
-        "5 L": 0
-      },
-      "spec": {
-        "id": "amenity-refill",
-        "name": "Refillable Guest Dispenser Program",
-        "category": "Hotel private-label amenities",
-        "status": "Proposed hotel/OEM concept — enquiry only",
-        "description": "Proposed refill solution for hotels preferring reduced single-use packaging. Dispenser compatibility and refill controls must be confirmed. Licensed cosmetic OEM, refill system and operational approval.",
-        "planned_sizes": [
-          "5 L"
-        ],
-        "planned_pack_format": "Refill / dispenser",
-        "asset": "assets/amenity-refill.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
-        "price": null,
-        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
-        "spec_confirmation": [
-          "Grade, intended use and compatibility",
-          "Final packaging, instructions and precautions",
-          "Batch quality and applicable compliance",
-          "Price, MOQ, delivery and availability"
-        ]
+      "backendSizes": [],
+      "packImages": {
+        "250 ml": "assets/packs/shampoo-premium/250ml.webp",
+        "500 ml": "assets/packs/shampoo-premium/500ml.webp",
+        "1 L": "assets/packs/shampoo-premium/1l.webp",
+        "5 L": "assets/packs/shampoo-premium/5l.webp",
+        "50 L": "assets/packs/shampoo-premium/50l.webp"
       }
     }
   ],
-  "pricingNote": "Proposed MRP by pack size, subject to approval and applicable taxes. Products are pre-launch; no order or payment is accepted. Discounts will be set after approval."
+  "pricingNote": "Quotation only. Actual supplier inputs, specification, pack, freight and applicable tax must be confirmed before pricing or order acceptance."
 };
