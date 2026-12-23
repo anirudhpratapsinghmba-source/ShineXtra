@@ -32,7 +32,7 @@ window.SHINEXTRA = {
       "color": "#168c6b",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/floor-cleaner.webp",
+      "image": "assets/pack-floor-cleaner-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "1 L": null,
@@ -75,11 +75,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/floor-cleaner/250ml.webp",
-        "500 ml": "assets/packs/floor-cleaner/500ml.webp",
-        "1 L": "assets/packs/floor-cleaner/1l.webp",
-        "5 L": "assets/packs/floor-cleaner/5l.webp",
-        "50 L": "assets/packs/floor-cleaner/50l.webp"
+        "250 ml": "assets/pack-floor-cleaner-250ml.webp",
+        "500 ml": "assets/pack-floor-cleaner-500ml.webp",
+        "1 L": "assets/pack-floor-cleaner-1l.webp",
+        "5 L": "assets/pack-floor-cleaner-5l.webp"
       }
     },
     {
@@ -98,7 +97,7 @@ window.SHINEXTRA = {
       "color": "#245ca9",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/toilet-cleaner.webp",
+      "image": "assets/pack-toilet-cleaner-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "250 ml": null,
@@ -149,11 +148,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/toilet-cleaner/250ml.webp",
-        "500 ml": "assets/packs/toilet-cleaner/500ml.webp",
-        "1 L": "assets/packs/toilet-cleaner/1l.webp",
-        "5 L": "assets/packs/toilet-cleaner/5l.webp",
-        "50 L": "assets/packs/toilet-cleaner/50l.webp"
+        "250 ml": "assets/pack-toilet-cleaner-250ml.webp",
+        "500 ml": "assets/pack-toilet-cleaner-500ml.webp",
+        "1 L": "assets/pack-toilet-cleaner-1l.webp",
+        "5 L": "assets/pack-toilet-cleaner-5l.webp"
       }
     },
     {
@@ -172,7 +170,7 @@ window.SHINEXTRA = {
       "color": "#52a39a",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/white-phenyl.webp",
+      "image": "assets/pack-white-phenyl-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "1 L": null,
@@ -215,11 +213,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/white-phenyl/250ml.webp",
-        "500 ml": "assets/packs/white-phenyl/500ml.webp",
-        "1 L": "assets/packs/white-phenyl/1l.webp",
-        "5 L": "assets/packs/white-phenyl/5l.webp",
-        "50 L": "assets/packs/white-phenyl/50l.webp"
+        "250 ml": "assets/pack-white-phenyl-250ml.webp",
+        "500 ml": "assets/pack-white-phenyl-500ml.webp",
+        "1 L": "assets/pack-white-phenyl-1l.webp",
+        "5 L": "assets/pack-white-phenyl-5l.webp"
       }
     },
     {
@@ -238,7 +235,7 @@ window.SHINEXTRA = {
       "color": "#b5a226",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/dishwash.webp",
+      "image": "assets/pack-dishwash-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "250 ml": null,
@@ -289,11 +286,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/dishwash/250ml.webp",
-        "500 ml": "assets/packs/dishwash/500ml.webp",
-        "1 L": "assets/packs/dishwash/1l.webp",
-        "5 L": "assets/packs/dishwash/5l.webp",
-        "50 L": "assets/packs/dishwash/50l.webp"
+        "250 ml": "assets/pack-dishwash-250ml.webp",
+        "500 ml": "assets/pack-dishwash-500ml.webp",
+        "1 L": "assets/pack-dishwash-1l.webp",
+        "5 L": "assets/pack-dishwash-5l.webp"
       }
     },
     {
@@ -312,7 +308,7 @@ window.SHINEXTRA = {
       "color": "#ba7193",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/handwash.webp",
+      "image": "assets/pack-handwash-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "250 ml": null,
@@ -363,11 +359,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/handwash/250ml.webp",
-        "500 ml": "assets/packs/handwash/500ml.webp",
-        "1 L": "assets/packs/handwash/1l.webp",
-        "5 L": "assets/packs/handwash/5l.webp",
-        "50 L": "assets/packs/handwash/50l.webp"
+        "250 ml": "assets/pack-handwash-250ml.webp",
+        "500 ml": "assets/pack-handwash-500ml.webp",
+        "1 L": "assets/pack-handwash-1l.webp",
+        "5 L": "assets/pack-handwash-5l.webp"
       }
     },
     {
@@ -386,7 +381,7 @@ window.SHINEXTRA = {
       "color": "#239ec9",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/glass-cleaner.webp",
+      "image": "assets/pack-glass-cleaner-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "250 ml": null,
@@ -433,11 +428,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/glass-cleaner/250ml.webp",
-        "500 ml": "assets/packs/glass-cleaner/500ml.webp",
-        "1 L": "assets/packs/glass-cleaner/1l.webp",
-        "5 L": "assets/packs/glass-cleaner/5l.webp",
-        "50 L": "assets/packs/glass-cleaner/50l.webp"
+        "250 ml": "assets/pack-glass-cleaner-250ml.webp",
+        "500 ml": "assets/pack-glass-cleaner-500ml.webp",
+        "1 L": "assets/pack-glass-cleaner-1l.webp",
+        "5 L": "assets/pack-glass-cleaner-5l.webp"
       }
     },
     {
@@ -456,7 +450,7 @@ window.SHINEXTRA = {
       "color": "#558e48",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/multi-cleaner.webp",
+      "image": "assets/pack-multi-cleaner-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "500 ml": null,
@@ -507,11 +501,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/multi-cleaner/250ml.webp",
-        "500 ml": "assets/packs/multi-cleaner/500ml.webp",
-        "1 L": "assets/packs/multi-cleaner/1l.webp",
-        "5 L": "assets/packs/multi-cleaner/5l.webp",
-        "50 L": "assets/packs/multi-cleaner/50l.webp"
+        "250 ml": "assets/pack-multi-cleaner-250ml.webp",
+        "500 ml": "assets/pack-multi-cleaner-500ml.webp",
+        "1 L": "assets/pack-multi-cleaner-1l.webp",
+        "5 L": "assets/pack-multi-cleaner-5l.webp"
       }
     },
     {
@@ -530,7 +523,7 @@ window.SHINEXTRA = {
       "color": "#426cc0",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/car-shampoo.webp",
+      "image": "assets/pack-car-shampoo-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "500 ml": null,
@@ -577,11 +570,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/car-shampoo/250ml.webp",
-        "500 ml": "assets/packs/car-shampoo/500ml.webp",
-        "1 L": "assets/packs/car-shampoo/1l.webp",
-        "5 L": "assets/packs/car-shampoo/5l.webp",
-        "50 L": "assets/packs/car-shampoo/50l.webp"
+        "250 ml": "assets/pack-car-shampoo-250ml.webp",
+        "500 ml": "assets/pack-car-shampoo-500ml.webp",
+        "1 L": "assets/pack-car-shampoo-1l.webp",
+        "5 L": "assets/pack-car-shampoo-5l.webp"
       }
     },
     {
@@ -600,7 +592,7 @@ window.SHINEXTRA = {
       "color": "#62554d",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/black-phenyl.webp",
+      "image": "assets/pack-black-phenyl-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "450 ml": null,
@@ -647,11 +639,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/black-phenyl/250ml.webp",
-        "500 ml": "assets/packs/black-phenyl/500ml.webp",
-        "1 L": "assets/packs/black-phenyl/1l.webp",
-        "5 L": "assets/packs/black-phenyl/5l.webp",
-        "50 L": "assets/packs/black-phenyl/50l.webp"
+        "250 ml": "assets/pack-black-phenyl-250ml.webp",
+        "500 ml": "assets/pack-black-phenyl-500ml.webp",
+        "1 L": "assets/pack-black-phenyl-1l.webp",
+        "5 L": "assets/pack-black-phenyl-5l.webp"
       }
     },
     {
@@ -670,7 +661,7 @@ window.SHINEXTRA = {
       "color": "#7566b5",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/bathroom-cleaner.webp",
+      "image": "assets/pack-bathroom-cleaner-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "500 ml": null,
@@ -717,11 +708,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/bathroom-cleaner/250ml.webp",
-        "500 ml": "assets/packs/bathroom-cleaner/500ml.webp",
-        "1 L": "assets/packs/bathroom-cleaner/1l.webp",
-        "5 L": "assets/packs/bathroom-cleaner/5l.webp",
-        "50 L": "assets/packs/bathroom-cleaner/50l.webp"
+        "250 ml": "assets/pack-bathroom-cleaner-250ml.webp",
+        "500 ml": "assets/pack-bathroom-cleaner-500ml.webp",
+        "1 L": "assets/pack-bathroom-cleaner-1l.webp",
+        "5 L": "assets/pack-bathroom-cleaner-5l.webp"
       }
     },
     {
@@ -740,7 +730,7 @@ window.SHINEXTRA = {
       "color": "#e09836",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/kitchen-cleaner.webp",
+      "image": "assets/pack-kitchen-cleaner-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "500 ml": null,
@@ -787,11 +777,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/kitchen-cleaner/250ml.webp",
-        "500 ml": "assets/packs/kitchen-cleaner/500ml.webp",
-        "1 L": "assets/packs/kitchen-cleaner/1l.webp",
-        "5 L": "assets/packs/kitchen-cleaner/5l.webp",
-        "50 L": "assets/packs/kitchen-cleaner/50l.webp"
+        "250 ml": "assets/pack-kitchen-cleaner-250ml.webp",
+        "500 ml": "assets/pack-kitchen-cleaner-500ml.webp",
+        "1 L": "assets/pack-kitchen-cleaner-1l.webp",
+        "5 L": "assets/pack-kitchen-cleaner-5l.webp"
       }
     },
     {
@@ -810,7 +799,7 @@ window.SHINEXTRA = {
       "color": "#4c78cb",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/cotton-detergent.webp",
+      "image": "assets/pack-cotton-detergent-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "1 L": null,
@@ -853,11 +842,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/cotton-detergent/250ml.webp",
-        "500 ml": "assets/packs/cotton-detergent/500ml.webp",
-        "1 L": "assets/packs/cotton-detergent/1l.webp",
-        "5 L": "assets/packs/cotton-detergent/5l.webp",
-        "50 L": "assets/packs/cotton-detergent/50l.webp"
+        "250 ml": "assets/pack-cotton-detergent-250ml.webp",
+        "500 ml": "assets/pack-cotton-detergent-500ml.webp",
+        "1 L": "assets/pack-cotton-detergent-1l.webp",
+        "5 L": "assets/pack-cotton-detergent-5l.webp"
       }
     },
     {
@@ -876,7 +864,7 @@ window.SHINEXTRA = {
       "color": "#9f76b6",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/wool-detergent.webp",
+      "image": "assets/pack-wool-detergent-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "500 ml": null,
@@ -923,11 +911,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/wool-detergent/250ml.webp",
-        "500 ml": "assets/packs/wool-detergent/500ml.webp",
-        "1 L": "assets/packs/wool-detergent/1l.webp",
-        "5 L": "assets/packs/wool-detergent/5l.webp",
-        "50 L": "assets/packs/wool-detergent/50l.webp"
+        "250 ml": "assets/pack-wool-detergent-250ml.webp",
+        "500 ml": "assets/pack-wool-detergent-500ml.webp",
+        "1 L": "assets/pack-wool-detergent-1l.webp",
+        "5 L": "assets/pack-wool-detergent-5l.webp"
       }
     },
     {
@@ -946,7 +933,7 @@ window.SHINEXTRA = {
       "color": "#dc9c9d",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/baby-laundry.webp",
+      "image": "assets/pack-baby-laundry-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "500 ml": null,
@@ -989,11 +976,10 @@ window.SHINEXTRA = {
         "1 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/baby-laundry/250ml.webp",
-        "500 ml": "assets/packs/baby-laundry/500ml.webp",
-        "1 L": "assets/packs/baby-laundry/1l.webp",
-        "5 L": "assets/packs/baby-laundry/5l.webp",
-        "50 L": "assets/packs/baby-laundry/50l.webp"
+        "250 ml": "assets/pack-baby-laundry-250ml.webp",
+        "500 ml": "assets/pack-baby-laundry-500ml.webp",
+        "1 L": "assets/pack-baby-laundry-1l.webp",
+        "5 L": "assets/pack-baby-laundry-5l.webp"
       }
     },
     {
@@ -1012,7 +998,7 @@ window.SHINEXTRA = {
       "color": "#80a0bc",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/fabric-whitener.webp",
+      "image": "assets/pack-fabric-whitener-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "250 ml": null,
@@ -1059,11 +1045,10 @@ window.SHINEXTRA = {
         "1 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/fabric-whitener/250ml.webp",
-        "500 ml": "assets/packs/fabric-whitener/500ml.webp",
-        "1 L": "assets/packs/fabric-whitener/1l.webp",
-        "5 L": "assets/packs/fabric-whitener/5l.webp",
-        "50 L": "assets/packs/fabric-whitener/50l.webp"
+        "250 ml": "assets/pack-fabric-whitener-250ml.webp",
+        "500 ml": "assets/pack-fabric-whitener-500ml.webp",
+        "1 L": "assets/pack-fabric-whitener-1l.webp",
+        "5 L": "assets/pack-fabric-whitener-5l.webp"
       }
     },
     {
@@ -1082,7 +1067,7 @@ window.SHINEXTRA = {
       "color": "#a57cb5",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/fabric-conditioner.webp",
+      "image": "assets/pack-fabric-conditioner-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "500 ml": null,
@@ -1129,11 +1114,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/fabric-conditioner/250ml.webp",
-        "500 ml": "assets/packs/fabric-conditioner/500ml.webp",
-        "1 L": "assets/packs/fabric-conditioner/1l.webp",
-        "5 L": "assets/packs/fabric-conditioner/5l.webp",
-        "50 L": "assets/packs/fabric-conditioner/50l.webp"
+        "250 ml": "assets/pack-fabric-conditioner-250ml.webp",
+        "500 ml": "assets/pack-fabric-conditioner-500ml.webp",
+        "1 L": "assets/pack-fabric-conditioner-1l.webp",
+        "5 L": "assets/pack-fabric-conditioner-5l.webp"
       }
     },
     {
@@ -1152,7 +1136,7 @@ window.SHINEXTRA = {
       "color": "#7d8991",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/metal-cleaner.webp",
+      "image": "assets/pack-metal-cleaner-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "500 ml": null,
@@ -1199,11 +1183,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/metal-cleaner/250ml.webp",
-        "500 ml": "assets/packs/metal-cleaner/500ml.webp",
-        "1 L": "assets/packs/metal-cleaner/1l.webp",
-        "5 L": "assets/packs/metal-cleaner/5l.webp",
-        "50 L": "assets/packs/metal-cleaner/50l.webp"
+        "250 ml": "assets/pack-metal-cleaner-250ml.webp",
+        "500 ml": "assets/pack-metal-cleaner-500ml.webp",
+        "1 L": "assets/pack-metal-cleaner-1l.webp",
+        "5 L": "assets/pack-metal-cleaner-5l.webp"
       }
     },
     {
@@ -1222,7 +1205,7 @@ window.SHINEXTRA = {
       "color": "#388db6",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/windshield.webp",
+      "image": "assets/pack-windshield-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "500 ml": null,
@@ -1269,11 +1252,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/windshield/250ml.webp",
-        "500 ml": "assets/packs/windshield/500ml.webp",
-        "1 L": "assets/packs/windshield/1l.webp",
-        "5 L": "assets/packs/windshield/5l.webp",
-        "50 L": "assets/packs/windshield/50l.webp"
+        "250 ml": "assets/pack-windshield-250ml.webp",
+        "500 ml": "assets/pack-windshield-500ml.webp",
+        "1 L": "assets/pack-windshield-1l.webp",
+        "5 L": "assets/pack-windshield-5l.webp"
       }
     },
     {
@@ -1292,7 +1274,7 @@ window.SHINEXTRA = {
       "color": "#9f78bf",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/room-freshener.webp",
+      "image": "assets/pack-room-freshener-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "250 ml": null,
@@ -1335,11 +1317,10 @@ window.SHINEXTRA = {
         "500 ml"
       ],
       "packImages": {
-        "250 ml": "assets/packs/room-freshener/250ml.webp",
-        "500 ml": "assets/packs/room-freshener/500ml.webp",
-        "1 L": "assets/packs/room-freshener/1l.webp",
-        "5 L": "assets/packs/room-freshener/5l.webp",
-        "50 L": "assets/packs/room-freshener/50l.webp"
+        "250 ml": "assets/pack-room-freshener-250ml.webp",
+        "500 ml": "assets/pack-room-freshener-500ml.webp",
+        "1 L": "assets/pack-room-freshener-1l.webp",
+        "5 L": "assets/pack-room-freshener-5l.webp"
       }
     },
     {
@@ -1358,7 +1339,7 @@ window.SHINEXTRA = {
       "color": "#b48c45",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/premium-freshener.webp",
+      "image": "assets/pack-premium-freshener-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "250 ml": null,
@@ -1401,11 +1382,10 @@ window.SHINEXTRA = {
         "500 ml"
       ],
       "packImages": {
-        "250 ml": "assets/packs/premium-freshener/250ml.webp",
-        "500 ml": "assets/packs/premium-freshener/500ml.webp",
-        "1 L": "assets/packs/premium-freshener/1l.webp",
-        "5 L": "assets/packs/premium-freshener/5l.webp",
-        "50 L": "assets/packs/premium-freshener/50l.webp"
+        "250 ml": "assets/pack-premium-freshener-250ml.webp",
+        "500 ml": "assets/pack-premium-freshener-500ml.webp",
+        "1 L": "assets/pack-premium-freshener-1l.webp",
+        "5 L": "assets/pack-premium-freshener-5l.webp"
       }
     },
     {
@@ -1424,7 +1404,7 @@ window.SHINEXTRA = {
       "color": "#3d6269",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/industrial-cleaner.webp",
+      "image": "assets/pack-industrial-cleaner-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "5 L": null,
@@ -1467,11 +1447,10 @@ window.SHINEXTRA = {
         "20 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/industrial-cleaner/250ml.webp",
-        "500 ml": "assets/packs/industrial-cleaner/500ml.webp",
-        "1 L": "assets/packs/industrial-cleaner/1l.webp",
-        "5 L": "assets/packs/industrial-cleaner/5l.webp",
-        "50 L": "assets/packs/industrial-cleaner/50l.webp"
+        "250 ml": "assets/pack-industrial-cleaner-250ml.webp",
+        "500 ml": "assets/pack-industrial-cleaner-500ml.webp",
+        "1 L": "assets/pack-industrial-cleaner-1l.webp",
+        "5 L": "assets/pack-industrial-cleaner-5l.webp"
       }
     },
     {
@@ -1490,7 +1469,7 @@ window.SHINEXTRA = {
       "color": "#81a68e",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/hotel-bodywash.webp",
+      "image": "assets/pack-hotel-bodywash-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "500 ml": null,
@@ -1533,11 +1512,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/hotel-bodywash/250ml.webp",
-        "500 ml": "assets/packs/hotel-bodywash/500ml.webp",
-        "1 L": "assets/packs/hotel-bodywash/1l.webp",
-        "5 L": "assets/packs/hotel-bodywash/5l.webp",
-        "50 L": "assets/packs/hotel-bodywash/50l.webp"
+        "250 ml": "assets/pack-hotel-bodywash-250ml.webp",
+        "500 ml": "assets/pack-hotel-bodywash-500ml.webp",
+        "1 L": "assets/pack-hotel-bodywash-1l.webp",
+        "5 L": "assets/pack-hotel-bodywash-5l.webp"
       }
     },
     {
@@ -1556,7 +1534,7 @@ window.SHINEXTRA = {
       "color": "#82a6bd",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/hotel-shampoo.webp",
+      "image": "assets/pack-hotel-shampoo-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "500 ml": null,
@@ -1599,11 +1577,10 @@ window.SHINEXTRA = {
         "5 L"
       ],
       "packImages": {
-        "250 ml": "assets/packs/hotel-shampoo/250ml.webp",
-        "500 ml": "assets/packs/hotel-shampoo/500ml.webp",
-        "1 L": "assets/packs/hotel-shampoo/1l.webp",
-        "5 L": "assets/packs/hotel-shampoo/5l.webp",
-        "50 L": "assets/packs/hotel-shampoo/50l.webp"
+        "250 ml": "assets/pack-hotel-shampoo-250ml.webp",
+        "500 ml": "assets/pack-hotel-shampoo-500ml.webp",
+        "1 L": "assets/pack-hotel-shampoo-1l.webp",
+        "5 L": "assets/pack-hotel-shampoo-5l.webp"
       }
     },
     {
@@ -1622,7 +1599,7 @@ window.SHINEXTRA = {
       "color": "#4b9375",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/room-freshener-nonalcohol.webp",
+      "image": "assets/pack-room-freshener-nonalcohol-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "Pack size to confirm": null
@@ -1656,11 +1633,10 @@ window.SHINEXTRA = {
       },
       "backendSizes": [],
       "packImages": {
-        "250 ml": "assets/packs/room-freshener-nonalcohol/250ml.webp",
-        "500 ml": "assets/packs/room-freshener-nonalcohol/500ml.webp",
-        "1 L": "assets/packs/room-freshener-nonalcohol/1l.webp",
-        "5 L": "assets/packs/room-freshener-nonalcohol/5l.webp",
-        "50 L": "assets/packs/room-freshener-nonalcohol/50l.webp"
+        "250 ml": "assets/pack-room-freshener-nonalcohol-250ml.webp",
+        "500 ml": "assets/pack-room-freshener-nonalcohol-500ml.webp",
+        "1 L": "assets/pack-room-freshener-nonalcohol-1l.webp",
+        "5 L": "assets/pack-room-freshener-nonalcohol-5l.webp"
       }
     },
     {
@@ -1679,7 +1655,7 @@ window.SHINEXTRA = {
       "color": "#4b9375",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/premium-freshener-nonalcohol.webp",
+      "image": "assets/pack-premium-freshener-nonalcohol-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "Pack size to confirm": null
@@ -1713,11 +1689,10 @@ window.SHINEXTRA = {
       },
       "backendSizes": [],
       "packImages": {
-        "250 ml": "assets/packs/premium-freshener-nonalcohol/250ml.webp",
-        "500 ml": "assets/packs/premium-freshener-nonalcohol/500ml.webp",
-        "1 L": "assets/packs/premium-freshener-nonalcohol/1l.webp",
-        "5 L": "assets/packs/premium-freshener-nonalcohol/5l.webp",
-        "50 L": "assets/packs/premium-freshener-nonalcohol/50l.webp"
+        "250 ml": "assets/pack-premium-freshener-nonalcohol-250ml.webp",
+        "500 ml": "assets/pack-premium-freshener-nonalcohol-500ml.webp",
+        "1 L": "assets/pack-premium-freshener-nonalcohol-1l.webp",
+        "5 L": "assets/pack-premium-freshener-nonalcohol-5l.webp"
       }
     },
     {
@@ -1736,7 +1711,7 @@ window.SHINEXTRA = {
       "color": "#4b9375",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/bodywash-premium.webp",
+      "image": "assets/pack-bodywash-premium-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "Pack size to confirm": null
@@ -1770,11 +1745,10 @@ window.SHINEXTRA = {
       },
       "backendSizes": [],
       "packImages": {
-        "250 ml": "assets/packs/bodywash-premium/250ml.webp",
-        "500 ml": "assets/packs/bodywash-premium/500ml.webp",
-        "1 L": "assets/packs/bodywash-premium/1l.webp",
-        "5 L": "assets/packs/bodywash-premium/5l.webp",
-        "50 L": "assets/packs/bodywash-premium/50l.webp"
+        "250 ml": "assets/pack-bodywash-premium-250ml.webp",
+        "500 ml": "assets/pack-bodywash-premium-500ml.webp",
+        "1 L": "assets/pack-bodywash-premium-1l.webp",
+        "5 L": "assets/pack-bodywash-premium-5l.webp"
       }
     },
     {
@@ -1793,7 +1767,7 @@ window.SHINEXTRA = {
       "color": "#4b9375",
       "status": "Quotation enquiry",
       "price": null,
-      "image": "assets/shampoo-premium.webp",
+      "image": "assets/pack-shampoo-premium-500ml.webp",
       "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
       "mrpBySize": {
         "Pack size to confirm": null
@@ -1827,11 +1801,10 @@ window.SHINEXTRA = {
       },
       "backendSizes": [],
       "packImages": {
-        "250 ml": "assets/packs/shampoo-premium/250ml.webp",
-        "500 ml": "assets/packs/shampoo-premium/500ml.webp",
-        "1 L": "assets/packs/shampoo-premium/1l.webp",
-        "5 L": "assets/packs/shampoo-premium/5l.webp",
-        "50 L": "assets/packs/shampoo-premium/50l.webp"
+        "250 ml": "assets/pack-shampoo-premium-250ml.webp",
+        "500 ml": "assets/pack-shampoo-premium-500ml.webp",
+        "1 L": "assets/pack-shampoo-premium-1l.webp",
+        "5 L": "assets/pack-shampoo-premium-5l.webp"
       }
     }
   ],

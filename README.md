@@ -1,28 +1,14 @@
 # ShineXtra — Har Safai Mein Extra Shine
 
-A static, responsive, editable pre-launch catalogue and enquiry website. No npm, build process, database, or paid hosting required for the static version.
+A responsive, pre-launch quotation storefront for 27 supplier-listed cleaning-product families. The public catalogue is not a stock or price guarantee.
 
-## Run / publish
-1. Open index.html locally, or serve the repository with a static HTTP server.
-2. GitHub: Settings → Pages → Build and deployment → Deploy from a branch → main → / (root) → Save.
-3. When the Pages deployment succeeds, open the URL displayed in Settings → Pages. Do not assume the site is live before this step.
+## Customer flow
+Home → product catalogue and category filters → individual detail (click image or View product) → 250 ml, 500 ml, 1 L, 5 L or custom mL/L capacity → cart → single quotation enquiry → reference and private tracking code. Custom capacity and all product supplies are quote-only. Final specifications, packaging, licensing, stock, freight, tax and delivery terms require confirmation. No payment is activated.
 
-## Edit
-- data/catalog.js: brand, tagline, homepage and about copy, contact channels, 28 product records, size, price, phase, status, color, package style and optional image path.
-- admin.html: browser-only draft editor, JSON import by paste, local preview and export catalog.js. No password or server-side storage is implied. To publish, replace data/catalog.js in GitHub with exported file, commit, and allow Pages to redeploy. Clear local preview to see published changes.
-- assets/style.css: palette, type, responsive layouts.
-- assets/logo.svg: draft vector logo.
-- assets/app.js: navigation, page content, filters, illustration templates, enquiry basket, FAQ and policy copy.
-- Put actual product photos in assets/ and set each product image to assets/filename.jpg; replace draft label artwork after legal and quality review.
+## Asset and accessibility
+Each product has four optimized WebP packaging concepts, not photographs of actual stock. Motion backgrounds and visual effects respect reduced-motion, forced-colors and mobile layouts.
 
-## Product plan
-28 proposed finished-product families, 8 priority, 11 expansion and 9 development entries. All are marked Coming soon by default. Source basis: supplier-derived concentrate entries in the owner's previous financial model; no independent supplier verification. Four product extensions (urinal cleaner, heavy-duty degreaser, stainless steel cleaner, foam auto wash) and auto interior cleaner are candidate applications, not confirmed formulations. Do not use one base for another application without supplier approval and testing. Cosmetic products require applicable approvals. No prices, certifications, kill claims, supplier cost data, phone or email are invented. All pack sizes are proposals.
+## Secure operations
+The public storefront is served by GitHub Pages. Enquiry intake and protected owner dashboard are separate. The dashboard requires authorized sign-in; public tracking exposes limited status through a reference and private code. Do not commit credentials, buyer data, supplier costs, or payment keys. Account-based customer login and merchant payment are pending production validation.
 
-## Enquiries and future commerce
-Basket quantities are saved locally. Forms prepare text and offer copy/download. Email/WhatsApp links only appear when configured; no server receives a lead and no payment is taken. Before commercial launch, add verified business identity and contacts, legal policies, approved labels and actual product stock/pricing. Add a secure backend/authentication, lead storage, order management and payment gateway with server-side signature verification if needed. Never put secrets or supplier pricing in this public repo.
-
-## Test
-Open Home, About, Products, product detail, Institutional, Dealership, Contact, Basket, FAQ, Policies and Admin. Filter by category/phase/search, select a product and pack, change quantity, remove item, prepare enquiry and download, edit a draft and export, reset preview, test mobile menu. Verify Pages deployment separately.
-
-## Brand image assets
-Upload these files directly into the assets directory: brand-logo.webp, brand-range.webp, multi-cleaner.webp, toilet-cleaner.webp, floor-cleaner.webp, handwash.webp, glass-cleaner.webp, car-shampoo.webp, bathroom-cleaner.webp, dishwash.webp. The site uses an SVG fallback if image files have not been uploaded. All artwork is a packaging concept; efficacy claims and labels require approval. The remaining 20 product families retain individual vector packaging concepts until their own packshots are ready.
+Edit data/catalog.js for product content, assets/app.js for UI flow, assets/style.css for design, data/specifications.json for public specifications. Test navigation, cart edits, invalid quantities, custom capacities, checkout, focus, mobile and no network payment before publishing. Use a new cache version for changes.

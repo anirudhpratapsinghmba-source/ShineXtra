@@ -31,13 +31,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "toilet-cleaner",
@@ -63,13 +61,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "white-phenyl",
@@ -95,13 +91,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "dishwash",
@@ -127,13 +121,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "handwash",
@@ -159,13 +151,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "glass-cleaner",
@@ -191,13 +181,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "multi-cleaner",
@@ -223,13 +211,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "car-shampoo",
@@ -255,13 +241,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "black-phenyl",
@@ -287,13 +271,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "bathroom-cleaner",
@@ -319,13 +301,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "kitchen-cleaner",
@@ -351,13 +331,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "cotton-detergent",
@@ -383,13 +361,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "wool-detergent",
@@ -415,13 +391,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "baby-laundry",
@@ -447,13 +421,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "fabric-whitener",
@@ -479,13 +451,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "fabric-conditioner",
@@ -511,13 +481,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "metal-cleaner",
@@ -543,13 +511,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "windshield",
@@ -575,13 +541,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "room-freshener",
@@ -607,13 +571,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "premium-freshener",
@@ -639,13 +601,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "industrial-cleaner",
@@ -671,13 +631,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "hotel-bodywash",
@@ -703,13 +661,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "hotel-shampoo",
@@ -735,13 +691,11 @@
         "Batch quality and applicable documentation",
         "Price, MOQ, freight and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "room-freshener-nonalcohol",
@@ -766,13 +720,11 @@
         "Batch quality and applicable compliance",
         "Price, MOQ, delivery and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "premium-freshener-nonalcohol",
@@ -797,13 +749,11 @@
         "Batch quality and applicable compliance",
         "Price, MOQ, delivery and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "bodywash-premium",
@@ -828,13 +778,11 @@
         "Batch quality and applicable compliance",
         "Price, MOQ, delivery and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     },
     {
       "id": "shampoo-premium",
@@ -859,13 +807,11 @@
         "Batch quality and applicable compliance",
         "Price, MOQ, delivery and availability"
       ],
-      "requested_bulk_pack": "50 L per barrel; minimum 1 barrel, quote only",
       "custom_capacity_units": [
         "ml",
-        "L",
-        "kg"
+        "L"
       ],
-      "packaging_confirmation": "All pack formats require compatibility and availability confirmation; kg and L are independent."
+      "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     }
   ]
 }

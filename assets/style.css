@@ -50,3 +50,83 @@
 .gallery-visual{display:grid;place-items:center;width:100%;height:100%;min-width:0}.gallery-visual .packshot,.gallery-visual svg{display:block;max-width:100%;height:auto;max-height:390px;object-fit:contain}.gallery-visual .packshot-fallback{width:100%}.gallery-visual .packshot-fallback svg{margin:auto;width:100%}.gallery-visual [hidden]{display:none!important}
 .gallery-caption{font-size:.85rem;text-align:center;color:#385e4b}.gallery-thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.gallery-thumb{display:flex;flex-direction:column;align-items:center;gap:4px;padding:5px;min-width:0;border:1px solid #c6d9c9;background:#f9fcf8;color:#173b28;border-radius:9px;font-size:clamp(.63rem,1.5vw,.82rem);cursor:pointer;line-height:1.15}.gallery-thumb .gallery-visual{height:90px}.gallery-thumb .gallery-visual img,.gallery-thumb .gallery-visual svg{max-height:90px}.gallery-thumb[aria-pressed=true]{border:2px solid #398249;background:#e8f7d9}.gallery-thumb:focus-visible{outline:3px solid #427b30;outline-offset:2px}
 @media(max-width:480px){.gallery-thumb .gallery-visual{height:55px}.gallery-thumb .gallery-visual img,.gallery-thumb .gallery-visual svg{max-height:55px}#pack-preview{min-height:190px}}
+
+.product-image-link{display:block;color:inherit;text-decoration:none;border-radius:inherit}.product-image-link:focus-visible{outline:3px solid #86c63c;outline-offset:3px}.product-image-link:hover .packshot{filter:brightness(1.025)}
+
+/* Premium dimensional product presentation, using only lightweight CSS. */
+.gallery-thumbs{grid-template-columns:repeat(4,minmax(0,1fr))}
+.pack-gallery{perspective:1000px;box-shadow:0 22px 55px rgba(15,57,39,.1),0 2px 9px rgba(15,57,39,.05)}
+#pack-preview{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 24%,#fff 0%,#f0f8ed 47%,#d6e9d9 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -18px 40px rgba(37,91,55,.07)}
+#pack-preview:after{content:"";position:absolute;z-index:-1;left:15%;right:15%;bottom:7%;height:17%;border-radius:50%;background:rgba(26,68,43,.10);filter:blur(13px);pointer-events:none}
+#pack-preview .gallery-visual{animation:pack-reveal .4s cubic-bezier(.2,.7,.2,1) both}
+#pack-preview .gallery-visual img,#pack-preview .gallery-visual svg{filter:drop-shadow(0 14px 13px rgba(15,55,36,.12));transition:transform .32s cubic-bezier(.2,.7,.2,1)}
+.gallery-thumb,.product-card,.product-image-link .art{transition:box-shadow .25s ease,transform .25s ease,border-color .25s ease}
+@media(hover:hover) and (pointer:fine){#pack-preview:hover .gallery-visual img,#pack-preview:hover .gallery-visual svg{transform:translateY(-4px) rotateX(3deg) scale(1.025)}.gallery-thumb:hover{transform:translateY(-3px);box-shadow:0 9px 20px rgba(15,57,39,.12)}.product-card:hover{transform:translateY(-3px);box-shadow:0 15px 36px rgba(13,56,36,.11)}}
+@keyframes pack-reveal{from{opacity:.45;transform:translateY(8px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){#pack-preview .gallery-visual,#pack-preview .gallery-visual img,#pack-preview .gallery-visual svg,.gallery-thumb,.product-card,.product-image-link .art{animation:none!important;transition:none!important;transform:none!important}}
+
+/* Contemporary visual hierarchy with subtle depth; no JS animation dependency. */
+.hero{position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 84% 12%,#247b57 0,transparent 46%),radial-gradient(ellipse at 68% 100%,#155b43 0,transparent 46%),linear-gradient(130deg,#082e23,#0b3d2e 62%,#114e39)}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(118deg,transparent 22%,rgba(221,249,211,.045) 51%,transparent 69%)}
+.hero h1{max-width:15ch;font-size:clamp(2.5rem,5.6vw,5.15rem);font-weight:780;letter-spacing:-.055em;line-height:1.02;text-wrap:balance;margin-block:.25em .35em}
+.hero p{font-size:clamp(1rem,1.8vw,1.15rem);line-height:1.65}
+.hero-art{border:1px solid rgba(232,255,221,.16);border-radius:24px;background:radial-gradient(ellipse at 50% 28%,rgba(229,255,226,.20),rgba(4,40,30,.08) 65%);box-shadow:0 28px 70px rgba(1,24,17,.28),inset 0 1px 0 rgba(255,255,255,.10);overflow:hidden}
+.hero-art .range-photo{transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.section-head h2,.product-info h3,.pack-gallery h2{letter-spacing:-.03em;line-height:1.17;text-wrap:balance}
+.product-card{box-shadow:0 8px 24px rgba(15,57,39,.06);border-radius:18px}
+.product-image-link{display:block;outline-offset:-4px;border-radius:16px 16px 0 0;overflow:hidden}.product-image-link .art{transition:transform .36s cubic-bezier(.2,.7,.2,1)}
+.btn:focus-visible,.product-image-link:focus-visible,a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #559951;outline-offset:3px}
+@media(hover:hover) and (pointer:fine){.hero-art:hover .range-photo{transform:scale(1.018)}.product-image-link:hover .art{transform:scale(1.018)}}
+@supports(animation-timeline:view()){ @media(prefers-reduced-motion:no-preference){.slider-section,.section-spec,.catalogue-table{animation:soft-section-entry both linear;animation-timeline:view();animation-range:entry 0% entry 38%}}}
+@keyframes soft-section-entry{from{opacity:.86;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.hero h1{font-size:clamp(2.35rem,10vw,3.7rem);max-width:16ch;letter-spacing:-.048em}.hero-art{border-radius:17px}.hero:before{display:none}}
+@media(prefers-reduced-motion:reduce){.hero-art .range-photo,.product-image-link .art,.slider-section,.section-spec,.catalogue-table{animation:none!important;transition:none!important;transform:none!important}}
+
+/* Ambient studio lighting — CSS-only motion for the entire public storefront.
+   Decorative layers are behind all content, never intercept pointer events, and
+   introductory motion finishes within five seconds. Scroll motion is opt-in. */
+body[data-page]{isolation:isolate;background:#f8faf6}
+body[data-page]::before{content:"";position:fixed;inset:-12vh -8vw;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 52% 45% at 8% 18%,rgba(166,214,74,.16),transparent 70%),radial-gradient(ellipse 44% 46% at 96% 70%,rgba(20,108,74,.09),transparent 76%),linear-gradient(132deg,#f8faf6 12%,#f3f8ef 56%,#f8faf6 90%);transform:translate3d(0,0,0);opacity:.88}
+/* Keep the alternating section rhythm without hiding the ambient canvas. */
+.section-alt{background:linear-gradient(112deg,#edf5e6e8,#e6f1e9d9 58%,#f3f8eceb)}
+.strip{position:relative;background:linear-gradient(100deg,#e3f1e7,#edf5df 57%,#e4f0e8)}
+.strip::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:linear-gradient(90deg,transparent,rgba(65,128,82,.32),rgba(166,214,74,.54),transparent);pointer-events:none}
+.hero,.page-head,.cta,.footer{position:relative;isolation:isolate;overflow:hidden}
+.hero{background:linear-gradient(120deg,#06291f 0%,#0b3d2e 51%,#104b37 100%)}
+.hero::before{content:"";display:block;position:absolute;inset:-26%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 46% 43% at 76% 22%,rgba(63,152,101,.67) 0%,transparent 75%),radial-gradient(ellipse 38% 40% at 59% 86%,rgba(166,214,74,.21) 0%,transparent 72%);opacity:.9;transform:translate3d(0,0,0) rotate(-3deg)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(100deg,rgba(5,32,24,.32) 0%,transparent 56%),repeating-linear-gradient(122deg,transparent 0,transparent 93px,rgba(220,249,201,.045) 94px,transparent 95px,transparent 188px);opacity:.82;mask-image:linear-gradient(90deg,transparent,#000 45%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%)}
+.hero>.wrap,.page-head>.wrap,.footer>.wrap{position:relative;z-index:0}
+.hero h1{color:#fff;text-shadow:0 4px 32px #00180d3d}
+.page-head{background:linear-gradient(112deg,#e4f0db,#f8faf1 68%)}
+.page-head::before{content:"";position:absolute;z-index:-1;pointer-events:none;inset:-55% -16%;background:radial-gradient(ellipse 34% 62% at 81% 38%,rgba(166,214,74,.39),transparent 76%),radial-gradient(ellipse 29% 45% at 99% 78%,rgba(51,139,93,.2),transparent 75%);transform:translate3d(0,0,0);opacity:.86}
+.page-head::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(125deg,transparent 0,transparent 111px,rgba(49,111,64,.06) 112px,transparent 113px,transparent 224px);mask-image:linear-gradient(90deg,transparent 36%,#000);-webkit-mask-image:linear-gradient(90deg,transparent 36%,#000)}
+.cta,.footer{background:linear-gradient(115deg,#092e24,#0b3d2e 64%,#124b35)}
+.cta::before,.footer::before{content:"";position:absolute;z-index:-1;pointer-events:none;inset:-25%;background:radial-gradient(ellipse 40% 54% at 90% 30%,rgba(166,214,74,.20),transparent 75%),radial-gradient(ellipse 35% 46% at 67% 70%,rgba(39,139,91,.20),transparent 75%);transform:translate3d(0,0,0)}
+.cta p,.footer p,.footer small{color:#d5e8dd}
+/* One calm reveal; no infinite looping or script. Movement affects only decor. */
+@media(prefers-reduced-motion:no-preference){
+  .hero::before{animation:sx-studio-arrival 4.6s cubic-bezier(.18,.62,.21,1) both}
+  .hero::after{animation:sx-light-reveal 1.4s ease-out both}
+  .page-head::before{animation:sx-page-arrival 3.6s cubic-bezier(.2,.7,.2,1) both}
+  .hero h1{animation:sx-heading-arrival .65s cubic-bezier(.2,.7,.2,1) both}
+  @supports(animation-timeline:scroll()){
+    body[data-page]::before{animation:sx-canvas-drift linear both;animation-timeline:scroll(root block);animation-range:0% 100%}
+    .cta::before,.footer::before{animation:sx-frame-drift linear both;animation-timeline:view(block);animation-range:entry 0% cover 70%}
+  }
+}
+@keyframes sx-studio-arrival{from{transform:translate3d(8%,-6%,0) rotate(3deg) scale(1.02);opacity:.65}to{transform:translate3d(0,0,0) rotate(-3deg) scale(1);opacity:.9}}
+@keyframes sx-light-reveal{from{opacity:.36}to{opacity:.82}}
+@keyframes sx-page-arrival{from{transform:translate3d(5%,-4%,0);opacity:.55}to{transform:translate3d(0,0,0);opacity:.86}}
+@keyframes sx-heading-arrival{from{opacity:.88;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@keyframes sx-canvas-drift{from{transform:translate3d(-2%,2%,0);opacity:.74}to{transform:translate3d(2%,-2%,0);opacity:1}}
+@keyframes sx-frame-drift{from{transform:translate3d(5%,2%,0)}to{transform:translate3d(-3%,-2%,0)}}
+@media(max-width:760px){
+  body[data-page]{position:relative}
+  body[data-page]::before{position:absolute;inset:0;opacity:.78;animation:none!important;transform:none}
+  .hero::before{inset:-14%;background:radial-gradient(ellipse 58% 45% at 82% 24%,rgba(61,143,95,.52),transparent 76%),radial-gradient(ellipse 44% 36% at 69% 93%,rgba(166,214,74,.15),transparent 76%);animation-duration:2.8s}
+  .hero::after,.page-head::after{display:none}
+  .page-head::before{inset:-25%;animation-duration:2.4s}
+}
+@media(prefers-reduced-motion:reduce){body[data-page]::before,.hero::before,.hero::after,.page-head::before,.cta::before,.footer::before,.hero h1{animation:none!important;transform:none!important;transition:none!important}}
+@media(forced-colors:active){body[data-page]::before,.hero::before,.hero::after,.page-head::before,.page-head::after,.cta::before,.footer::before{display:none!important}}
+@media print{body[data-page]{background:#fff}body[data-page]::before,.page-head::before,.page-head::after,.hero::before,.hero::after,.cta::before,.footer::before{display:none!important}.page-head{background:#fff}}
