@@ -130,3 +130,86 @@ body[data-page]::before{content:"";position:fixed;inset:-12vh -8vw;z-index:-1;po
 @media(prefers-reduced-motion:reduce){body[data-page]::before,.hero::before,.hero::after,.page-head::before,.cta::before,.footer::before,.hero h1{animation:none!important;transform:none!important;transition:none!important}}
 @media(forced-colors:active){body[data-page]::before,.hero::before,.hero::after,.page-head::before,.page-head::after,.cta::before,.footer::before{display:none!important}}
 @media print{body[data-page]{background:#fff}body[data-page]::before,.page-head::before,.page-head::after,.hero::before,.hero::after,.cta::before,.footer::before{display:none!important}.page-head{background:#fff}}
+
+/* Mobile motion upgrade: strong, visible aurora reveal and tactile product choreography.
+   Motion is transform/opacity only and never waits on a library or observer. */
+@media(max-width:760px){
+  .top{font-size:.65rem;letter-spacing:.085em;padding:7px 4px;line-height:1.35}
+  .header .nav{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:8px;min-height:68px}
+  .nav .brand{min-width:0;max-width:100%;width:fit-content}
+  .nav .brand img.brand-logo{width:clamp(112px,36vw,166px);height:auto;max-height:54px;object-fit:contain;display:block}
+  .nav>.btn{min-height:44px;padding:9px 12px;white-space:nowrap;font-size:.8rem}
+  .nav>.btn.mobile{padding:9px 12px!important}
+  .nav .links.open{max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px);overflow-y:auto;overscroll-behavior:contain}
+  .nav .links.open a{min-height:44px;display:flex;align-items:center}
+  .hero{padding:40px 0 32px;background:linear-gradient(147deg,#062e25 8%,#0b3d2e 57%,#1b6746 100%)}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:20px}
+  .hero-grid>*{min-width:0}
+  .hero h1{font-size:clamp(2.4rem,10.6vw,4.25rem);letter-spacing:-.055em;max-width:15ch;line-height:1.03}
+  .hero .eyebrow{font-size:.74rem;color:#d1f28c;letter-spacing:.12em}
+  .hero p{max-width:57ch;font-size:clamp(1rem,4.3vw,1.1rem)}
+  .hero .actions{gap:10px;margin:20px 0 5px}
+  .hero .actions .btn{min-height:44px}
+  /* Two separated luminance bands: bright at the right edge, dark veil beneath text. */
+  .hero::before{display:block;inset:-32% -48%;opacity:.92;transform:translate3d(14%,0,0) rotate(-9deg) scale(1);background:radial-gradient(ellipse 42% 37% at 73% 46%,rgba(166,214,74,.62) 0%,rgba(113,192,65,.30) 29%,transparent 72%),radial-gradient(ellipse 41% 54% at 52% 83%,rgba(67,171,111,.75),rgba(24,112,79,.15) 52%,transparent 73%)}
+  .hero::after{display:block;inset:-35% -45%;z-index:-1;opacity:.79;transform:translate3d(14%,0,0) rotate(-12deg);background:repeating-radial-gradient(ellipse at 84% 34%,transparent 0,transparent 56px,rgba(214,250,157,.26) 57px,transparent 58px,transparent 105px),linear-gradient(110deg,rgba(4,31,24,.42) 10%,transparent 46%,rgba(217,252,174,.14) 57%,transparent 71%);mask-image:linear-gradient(96deg,transparent 32%,#000 68%);-webkit-mask-image:linear-gradient(96deg,transparent 32%,#000 68%)}
+  .hero-art{min-height:0;isolation:isolate;position:relative;padding:8px;border-radius:22px;border:1px solid #ceefaa65;background:radial-gradient(ellipse at 65% 22%,#e2ffd037,transparent 67%),rgba(6,35,27,.38);box-shadow:0 18px 38px #00190fa8,inset 0 1px 0 #ddffba48}
+  .hero-art .range-photo{width:100%;height:auto;max-height:290px;object-fit:contain;border-radius:15px}
+  .page-head{padding:34px 0;background:linear-gradient(120deg,#dfeacc 0%,#f7faed 55%,#eaf3df 100%)}
+  .page-head::before{display:block;inset:-45% -35%;opacity:.96;background:radial-gradient(ellipse 52% 54% at 86% 45%,rgba(166,214,74,.54),transparent 74%),radial-gradient(ellipse 36% 51% at 96% 76%,rgba(45,144,91,.24),transparent 76%)}
+  .page-head h1{font-size:clamp(2.15rem,9vw,3.2rem);line-height:1.06;text-wrap:balance;overflow-wrap:anywhere}
+  .strip .wrap{gap:11px 14px;justify-content:flex-start;padding:15px 0;font-size:.82rem}
+  .strip{background:linear-gradient(115deg,#d9eccc 0%,#edf6e4 60%,#e5f1e6 100%)}
+  .grid,.category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .product-card{min-width:0;border-radius:17px;box-shadow:0 10px 25px #14352912}
+  .product-info{min-width:0;padding:13px}
+  .product-info .btn{min-height:44px;white-space:normal;text-wrap:balance;overflow-wrap:anywhere}
+  .product-info h3{min-height:auto;overflow-wrap:anywhere}
+  .slider-shell{border-radius:18px}
+  .slider-controls .btn{min-height:44px}
+  .slider-item .art,.product-image-link .art{overflow:hidden;min-width:0}
+  .section-head h2,.tile strong{overflow-wrap:anywhere}
+  .gallery-thumb{min-height:44px}
+  .btn:active,.tile:active,.gallery-thumb:active{transform:scale(.98)}
+  @media(prefers-reduced-motion:no-preference){
+    .hero::before{animation:sx-mobile-aurora 4.75s cubic-bezier(.24,.7,.17,1) both}
+    .hero::after{animation:sx-mobile-ribbon 4.75s cubic-bezier(.18,.61,.2,1) both}
+    .hero h1{animation:sx-mobile-heading .85s cubic-bezier(.2,.72,.17,1) both}
+    .hero-art{animation:sx-mobile-product .95s cubic-bezier(.18,.7,.23,1) .12s both}
+    .page-head::before{animation:sx-mobile-chapter 3.8s cubic-bezier(.24,.7,.24,1) both}
+    .page-head h1{animation:sx-mobile-heading .7s cubic-bezier(.2,.72,.17,1) both}
+    /* Scroll-triggered motion is tied to the user's scroll, not a timer. Never hide cards. */
+    @supports(animation-timeline:view()){
+      .product-card .art .packshot,.slider-item .art .packshot,.tile strong{animation:sx-mobile-scroll-arrival linear both;animation-timeline:view(block);animation-range:entry 0% entry 60%}
+      .section-head h2{animation:sx-mobile-section-title linear both;animation-timeline:view(block);animation-range:entry 0% entry 70%}
+    }
+  }
+}
+@media(max-width:360px){
+  .header .nav{gap:6px;min-height:64px}
+  .nav>.btn,.nav>.btn.mobile{padding:8px!important;gap:4px;font-size:.74rem}
+  .nav .brand img.brand-logo{width:clamp(104px,34vw,124px)}
+  .hero h1{font-size:clamp(2.23rem,10.4vw,2.4rem)}
+  .grid,.category-grid{grid-template-columns:1fr;gap:13px}
+  .product-info{padding:16px}
+  .hero .actions .btn{padding-inline:12px}
+}
+@keyframes sx-mobile-aurora{from{transform:translate3d(-31%,-8%,0) rotate(15deg) scale(.95);opacity:.72}45%{transform:translate3d(2%,4%,0) rotate(3deg) scale(1.05);opacity:1}to{transform:translate3d(14%,0,0) rotate(-9deg) scale(1);opacity:.92}}
+@keyframes sx-mobile-ribbon{from{transform:translate3d(-29%,-8%,0) rotate(9deg);opacity:.43}45%{opacity:.88}to{transform:translate3d(14%,0,0) rotate(-12deg);opacity:.79}}
+@keyframes sx-mobile-heading{from{transform:translate3d(0,18px,0);opacity:.85}to{transform:translate3d(0,0,0);opacity:1}}
+@keyframes sx-mobile-product{from{transform:translate3d(0,24px,0) scale(.97);opacity:.9}to{transform:translate3d(0,0,0) scale(1);opacity:1}}
+@keyframes sx-mobile-chapter{from{transform:translate3d(-22%,0,0);opacity:.76}to{transform:translate3d(0,0,0);opacity:.96}}
+@keyframes sx-mobile-scroll-arrival{from{transform:translate3d(0,17px,0) scale(.95);opacity:.88}to{transform:translate3d(0,0,0) scale(1);opacity:1}}
+@keyframes sx-mobile-section-title{from{transform:translate3d(0,15px,0);opacity:.88}to{transform:translate3d(0,0,0);opacity:1}}
+@media(max-width:760px) and (prefers-reduced-motion:reduce){
+  .hero::before,.hero::after,.hero h1,.hero-art,.page-head::before,.page-head h1,.product-card .art .packshot,.slider-item .art .packshot,.tile strong,.section-head h2,.btn:active,.tile:active,.gallery-thumb:active{animation:none!important;transition:none!important;transform:none!important;opacity:1!important}
+}
+@media(max-width:760px) and (forced-colors:active){.hero::before,.hero::after,.page-head::before{display:none!important}.hero-art{border:1px solid CanvasText}}
+@media print{.hero::before,.hero::after,.page-head::before{display:none!important}.hero h1,.hero-art,.page-head h1,.product-card .art .packshot,.slider-item .art .packshot,.tile strong,.section-head h2{animation:none!important;transform:none!important;opacity:1!important}}
+/* Preserve reading contrast even when the mobile aurora crosses behind the copy. */
+@media(max-width:760px){
+  .hero-grid>div:first-child{position:relative;isolation:isolate}
+  .hero-grid>div:first-child::before{content:"";position:absolute;inset:-18px -20px;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 100% 90% at 39% 46%,rgba(3,25,18,.74) 0%,rgba(3,25,18,.51) 58%,transparent 100%)}
+}
+@media(max-width:760px) and (forced-colors:active){.hero-grid>div:first-child::before{display:none!important}}
+@media print{.hero-grid>div:first-child::before{display:none!important}}
