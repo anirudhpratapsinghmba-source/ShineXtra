@@ -134,7 +134,7 @@ window.SHINEXTRA = {
       "color": "#52a39a",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/white-phenyl.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "1 L": 68,
@@ -155,8 +155,8 @@ window.SHINEXTRA = {
           "5 L"
         ],
         "planned_pack_format": "Bottle / bulk format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/white-phenyl.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -455,7 +455,7 @@ window.SHINEXTRA = {
       "color": "#62554d",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/black-phenyl.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "450 ml": 91,
@@ -479,8 +479,8 @@ window.SHINEXTRA = {
           "5 L"
         ],
         "planned_pack_format": "Bottle / bulk format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/black-phenyl.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -559,7 +559,7 @@ window.SHINEXTRA = {
       "color": "#e09836",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/kitchen-cleaner.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "500 ml": 148,
@@ -583,8 +583,8 @@ window.SHINEXTRA = {
           "5 L"
         ],
         "planned_pack_format": "Trigger spray / refill format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/kitchen-cleaner.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -610,7 +610,7 @@ window.SHINEXTRA = {
       "color": "#4c78cb",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/cotton-detergent.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "1 L": 215,
@@ -631,8 +631,8 @@ window.SHINEXTRA = {
           "5 L"
         ],
         "planned_pack_format": "Bottle / bulk format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/cotton-detergent.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -659,7 +659,7 @@ window.SHINEXTRA = {
       "color": "#9f76b6",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/wool-detergent.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "500 ml": 145,
@@ -683,8 +683,8 @@ window.SHINEXTRA = {
           "5 L"
         ],
         "planned_pack_format": "Bottle / bulk format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/wool-detergent.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -710,7 +710,7 @@ window.SHINEXTRA = {
       "color": "#dc9c9d",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/baby-laundry.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "500 ml": 148,
@@ -731,8 +731,8 @@ window.SHINEXTRA = {
           "1 L"
         ],
         "planned_pack_format": "Bottle / bulk format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/baby-laundry.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -759,7 +759,7 @@ window.SHINEXTRA = {
       "color": "#80a0bc",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/fabric-whitener.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "250 ml": 84,
@@ -783,8 +783,8 @@ window.SHINEXTRA = {
           "1 L"
         ],
         "planned_pack_format": "Bottle / bulk format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/fabric-whitener.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -811,7 +811,7 @@ window.SHINEXTRA = {
       "color": "#a57cb5",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/fabric-conditioner.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "500 ml": 205,
@@ -835,8 +835,8 @@ window.SHINEXTRA = {
           "5 L"
         ],
         "planned_pack_format": "Bottle / bulk format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/fabric-conditioner.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -863,7 +863,7 @@ window.SHINEXTRA = {
       "color": "#7d8991",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/metal-cleaner.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "500 ml": 179,
@@ -887,8 +887,8 @@ window.SHINEXTRA = {
           "5 L"
         ],
         "planned_pack_format": "Bottle / bulk format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/metal-cleaner.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -915,7 +915,7 @@ window.SHINEXTRA = {
       "color": "#388db6",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/windshield.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "500 ml": 107,
@@ -939,8 +939,8 @@ window.SHINEXTRA = {
           "5 L"
         ],
         "planned_pack_format": "Trigger spray / refill format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/windshield.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -966,7 +966,7 @@ window.SHINEXTRA = {
       "color": "#9f78bf",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/room-freshener.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "250 ml": 198,
@@ -987,8 +987,8 @@ window.SHINEXTRA = {
           "500 ml"
         ],
         "planned_pack_format": "Trigger spray / refill format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/room-freshener.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -1014,7 +1014,7 @@ window.SHINEXTRA = {
       "color": "#b48c45",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/premium-freshener.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "250 ml": 229,
@@ -1035,8 +1035,8 @@ window.SHINEXTRA = {
           "500 ml"
         ],
         "planned_pack_format": "Trigger spray / refill format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/premium-freshener.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -1062,7 +1062,7 @@ window.SHINEXTRA = {
       "color": "#3d6269",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/industrial-cleaner.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "5 L": 750,
@@ -1083,8 +1083,8 @@ window.SHINEXTRA = {
           "20 L"
         ],
         "planned_pack_format": "Bulk container",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/industrial-cleaner.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -1110,7 +1110,7 @@ window.SHINEXTRA = {
       "color": "#81a68e",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/hotel-bodywash.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "500 ml": 212,
@@ -1131,8 +1131,8 @@ window.SHINEXTRA = {
           "5 L"
         ],
         "planned_pack_format": "Pump / refill format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/hotel-bodywash.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -1158,7 +1158,7 @@ window.SHINEXTRA = {
       "color": "#82a6bd",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/hotel-shampoo.webp",
       "development": "Supplier-listed base — finished product validation required",
       "mrpBySize": {
         "500 ml": 212,
@@ -1179,8 +1179,8 @@ window.SHINEXTRA = {
           "5 L"
         ],
         "planned_pack_format": "Pump / refill format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/hotel-shampoo.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -1206,7 +1206,7 @@ window.SHINEXTRA = {
       "color": "#426898",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/urinal-cleaner.webp",
       "development": "Proposed extension — formulation validation required",
       "mrpBySize": {
         "1 L": 211,
@@ -1227,8 +1227,8 @@ window.SHINEXTRA = {
           "5 L"
         ],
         "planned_pack_format": "Toilet-cleaner bottle / bulk format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/urinal-cleaner.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -1255,7 +1255,7 @@ window.SHINEXTRA = {
       "color": "#b8753e",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/degreaser.webp",
       "development": "Proposed extension — formulation validation required",
       "mrpBySize": {
         "1 L": 170,
@@ -1279,8 +1279,8 @@ window.SHINEXTRA = {
           "20 L"
         ],
         "planned_pack_format": "Bulk container",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/degreaser.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -1307,7 +1307,7 @@ window.SHINEXTRA = {
       "color": "#8798a5",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/steel-cleaner.webp",
       "development": "Proposed extension — formulation validation required",
       "mrpBySize": {
         "500 ml": 204,
@@ -1331,8 +1331,8 @@ window.SHINEXTRA = {
           "5 L"
         ],
         "planned_pack_format": "Trigger spray / refill format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/steel-cleaner.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -1359,7 +1359,7 @@ window.SHINEXTRA = {
       "color": "#3e91a0",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/foam-wash.webp",
       "development": "Proposed extension — formulation validation required",
       "mrpBySize": {
         "1 L": 255,
@@ -1383,8 +1383,8 @@ window.SHINEXTRA = {
           "20 L"
         ],
         "planned_pack_format": "Bulk container",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/foam-wash.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -1411,7 +1411,7 @@ window.SHINEXTRA = {
       "color": "#667c61",
       "status": "Coming soon",
       "price": null,
-      "image": "",
+      "image": "assets/auto-interior.webp",
       "development": "Proposed extension — formulation validation required",
       "mrpBySize": {
         "500 ml": 173,
@@ -1435,8 +1435,8 @@ window.SHINEXTRA = {
           "5 L"
         ],
         "planned_pack_format": "Trigger spray / refill format",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/auto-interior.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
         "spec_confirmation": [
@@ -1461,7 +1461,7 @@ window.SHINEXTRA = {
       "color": "#4b9375",
       "status": "New proposed variant — enquiry only",
       "price": null,
-      "image": "",
+      "image": "assets/room-freshener-nonalcohol.webp",
       "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "mrpBySize": {
         "Pack size to confirm": null
@@ -1477,8 +1477,8 @@ window.SHINEXTRA = {
         "description": "Proposed indoor fragrance variant. Final alcohol-free formulation and fragrance must be verified.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/room-freshener-nonalcohol.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
         "spec_confirmation": [
@@ -1502,7 +1502,7 @@ window.SHINEXTRA = {
       "color": "#4b9375",
       "status": "New proposed variant — enquiry only",
       "price": null,
-      "image": "",
+      "image": "assets/premium-freshener-nonalcohol.webp",
       "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "mrpBySize": {
         "Pack size to confirm": null
@@ -1518,8 +1518,8 @@ window.SHINEXTRA = {
         "description": "Proposed premium indoor fragrance variant. Formulation, fragrance and claims subject to validation.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/premium-freshener-nonalcohol.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
         "spec_confirmation": [
@@ -1543,7 +1543,7 @@ window.SHINEXTRA = {
       "color": "#4b9375",
       "status": "New proposed variant — enquiry only",
       "price": null,
-      "image": "",
+      "image": "assets/bodywash-premium.webp",
       "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "mrpBySize": {
         "Pack size to confirm": null
@@ -1559,8 +1559,8 @@ window.SHINEXTRA = {
         "description": "Proposed higher-grade rinse-off toiletries for hospitality; cosmetic manufacture and label approval required.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/bodywash-premium.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
         "spec_confirmation": [
@@ -1584,7 +1584,7 @@ window.SHINEXTRA = {
       "color": "#4b9375",
       "status": "New proposed variant — enquiry only",
       "price": null,
-      "image": "",
+      "image": "assets/shampoo-premium.webp",
       "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "mrpBySize": {
         "Pack size to confirm": null
@@ -1600,8 +1600,8 @@ window.SHINEXTRA = {
         "description": "Proposed higher-grade hospitality hair-cleansing product; formula, cosmetic compliance and artwork must be approved.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/shampoo-premium.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
         "spec_confirmation": [
@@ -1627,7 +1627,7 @@ window.SHINEXTRA = {
       "color": "#4b9375",
       "status": "Proposed hotel/OEM concept — enquiry only",
       "price": null,
-      "image": "",
+      "image": "assets/amenity-soap.webp",
       "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "mrpBySize": {
         "12 g": null,
@@ -1651,8 +1651,8 @@ window.SHINEXTRA = {
           "20 g"
         ],
         "planned_pack_format": "Individual wrapped or boxed",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/amenity-soap.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
         "spec_confirmation": [
@@ -1678,7 +1678,7 @@ window.SHINEXTRA = {
       "color": "#4b9375",
       "status": "Proposed hotel/OEM concept — enquiry only",
       "price": null,
-      "image": "",
+      "image": "assets/amenity-mini-shampoo.webp",
       "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "mrpBySize": {
         "15 ml": null,
@@ -1702,8 +1702,8 @@ window.SHINEXTRA = {
           "30 ml"
         ],
         "planned_pack_format": "Mini bottle",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/amenity-mini-shampoo.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
         "spec_confirmation": [
@@ -1728,7 +1728,7 @@ window.SHINEXTRA = {
       "color": "#4b9375",
       "status": "Proposed hotel/OEM concept — enquiry only",
       "price": null,
-      "image": "",
+      "image": "assets/amenity-mini-bodywash.webp",
       "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "mrpBySize": {
         "20 ml": null,
@@ -1749,8 +1749,8 @@ window.SHINEXTRA = {
           "30 ml"
         ],
         "planned_pack_format": "Mini bottle",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/amenity-mini-bodywash.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
         "spec_confirmation": [
@@ -1775,7 +1775,7 @@ window.SHINEXTRA = {
       "color": "#4b9375",
       "status": "Proposed hotel/OEM concept — enquiry only",
       "price": null,
-      "image": "",
+      "image": "assets/amenity-lotion.webp",
       "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "mrpBySize": {
         "20 ml": null,
@@ -1796,8 +1796,8 @@ window.SHINEXTRA = {
           "30 ml"
         ],
         "planned_pack_format": "Mini bottle",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/amenity-lotion.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
         "spec_confirmation": [
@@ -1821,7 +1821,7 @@ window.SHINEXTRA = {
       "color": "#4b9375",
       "status": "Proposed hotel/OEM concept — enquiry only",
       "price": null,
-      "image": "",
+      "image": "assets/amenity-dental.webp",
       "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "mrpBySize": {
         "Pack size to confirm": null
@@ -1837,8 +1837,8 @@ window.SHINEXTRA = {
         "description": "Proposed dental or dry-accessory kits where requested. Each component and applicable regulatory requirements must be confirmed. Verify legal category and specifications for each component.",
         "planned_sizes": [],
         "planned_pack_format": "Pouch / box",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/amenity-dental.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
         "spec_confirmation": [
@@ -1862,7 +1862,7 @@ window.SHINEXTRA = {
       "color": "#4b9375",
       "status": "Proposed hotel/OEM concept — enquiry only",
       "price": null,
-      "image": "",
+      "image": "assets/amenity-refill.webp",
       "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "mrpBySize": {
         "5 L": null
@@ -1880,8 +1880,8 @@ window.SHINEXTRA = {
           "5 L"
         ],
         "planned_pack_format": "Refill / dispenser",
-        "asset": null,
-        "asset_note": "No approved product-specific imagery.",
+        "asset": "assets/amenity-refill.webp",
+        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
         "price": null,
         "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
         "spec_confirmation": [

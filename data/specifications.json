@@ -66,8 +66,8 @@
         "5 L"
       ],
       "planned_pack_format": "Bottle / bulk format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/white-phenyl.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -213,8 +213,8 @@
         "5 L"
       ],
       "planned_pack_format": "Bottle / bulk format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/black-phenyl.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -261,8 +261,8 @@
         "5 L"
       ],
       "planned_pack_format": "Trigger spray / refill format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/kitchen-cleaner.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -284,8 +284,8 @@
         "5 L"
       ],
       "planned_pack_format": "Bottle / bulk format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/cotton-detergent.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -308,8 +308,8 @@
         "5 L"
       ],
       "planned_pack_format": "Bottle / bulk format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/wool-detergent.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -331,8 +331,8 @@
         "1 L"
       ],
       "planned_pack_format": "Bottle / bulk format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/baby-laundry.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -355,8 +355,8 @@
         "1 L"
       ],
       "planned_pack_format": "Bottle / bulk format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/fabric-whitener.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -379,8 +379,8 @@
         "5 L"
       ],
       "planned_pack_format": "Bottle / bulk format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/fabric-conditioner.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -403,8 +403,8 @@
         "5 L"
       ],
       "planned_pack_format": "Bottle / bulk format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/metal-cleaner.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -427,8 +427,8 @@
         "5 L"
       ],
       "planned_pack_format": "Trigger spray / refill format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/windshield.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -450,8 +450,8 @@
         "500 ml"
       ],
       "planned_pack_format": "Trigger spray / refill format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/room-freshener.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -473,8 +473,8 @@
         "500 ml"
       ],
       "planned_pack_format": "Trigger spray / refill format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/premium-freshener.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -496,8 +496,8 @@
         "20 L"
       ],
       "planned_pack_format": "Bulk container",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/industrial-cleaner.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -519,8 +519,8 @@
         "5 L"
       ],
       "planned_pack_format": "Pump / refill format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/hotel-bodywash.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -542,8 +542,8 @@
         "5 L"
       ],
       "planned_pack_format": "Pump / refill format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/hotel-shampoo.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -565,8 +565,8 @@
         "5 L"
       ],
       "planned_pack_format": "Toilet-cleaner bottle / bulk format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/urinal-cleaner.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -589,8 +589,8 @@
         "20 L"
       ],
       "planned_pack_format": "Bulk container",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/degreaser.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -613,8 +613,8 @@
         "5 L"
       ],
       "planned_pack_format": "Trigger spray / refill format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/steel-cleaner.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -637,8 +637,8 @@
         "20 L"
       ],
       "planned_pack_format": "Bulk container",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/foam-wash.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -661,8 +661,8 @@
         "5 L"
       ],
       "planned_pack_format": "Trigger spray / refill format",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/auto-interior.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
       "spec_confirmation": [
@@ -681,8 +681,8 @@
       "description": "Proposed indoor fragrance variant. Final alcohol-free formulation and fragrance must be verified.",
       "planned_sizes": [],
       "planned_pack_format": "To be confirmed",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/room-freshener-nonalcohol.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "spec_confirmation": [
@@ -700,8 +700,8 @@
       "description": "Proposed premium indoor fragrance variant. Formulation, fragrance and claims subject to validation.",
       "planned_sizes": [],
       "planned_pack_format": "To be confirmed",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/premium-freshener-nonalcohol.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "spec_confirmation": [
@@ -719,8 +719,8 @@
       "description": "Proposed higher-grade rinse-off toiletries for hospitality; cosmetic manufacture and label approval required.",
       "planned_sizes": [],
       "planned_pack_format": "To be confirmed",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/bodywash-premium.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "spec_confirmation": [
@@ -738,8 +738,8 @@
       "description": "Proposed higher-grade hospitality hair-cleansing product; formula, cosmetic compliance and artwork must be approved.",
       "planned_sizes": [],
       "planned_pack_format": "To be confirmed",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/shampoo-premium.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "spec_confirmation": [
@@ -761,8 +761,8 @@
         "20 g"
       ],
       "planned_pack_format": "Individual wrapped or boxed",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/amenity-soap.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "spec_confirmation": [
@@ -784,8 +784,8 @@
         "30 ml"
       ],
       "planned_pack_format": "Mini bottle",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/amenity-mini-shampoo.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "spec_confirmation": [
@@ -806,8 +806,8 @@
         "30 ml"
       ],
       "planned_pack_format": "Mini bottle",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/amenity-mini-bodywash.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "spec_confirmation": [
@@ -828,8 +828,8 @@
         "30 ml"
       ],
       "planned_pack_format": "Mini bottle",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/amenity-lotion.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "spec_confirmation": [
@@ -847,8 +847,8 @@
       "description": "Proposed dental or dry-accessory kits where requested. Each component and applicable regulatory requirements must be confirmed. Verify legal category and specifications for each component.",
       "planned_sizes": [],
       "planned_pack_format": "Pouch / box",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/amenity-dental.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "spec_confirmation": [
@@ -868,8 +868,8 @@
         "5 L"
       ],
       "planned_pack_format": "Refill / dispenser",
-      "asset": null,
-      "asset_note": "No approved product-specific imagery.",
+      "asset": "assets/amenity-refill.webp",
+      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
       "price": null,
       "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
       "spec_confirmation": [
