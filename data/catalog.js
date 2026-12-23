@@ -2,7 +2,7 @@ window.SHINEXTRA = {
   "brand": "ShineXtra",
   "tagline": "Har Safai Mein Extra Shine",
   "location": "Haridwar, Uttarakhand, India",
-  "email": "",
+  "email": "shinextra.india@gmail.com",
   "whatsapp": "",
   "phone": "",
   "heroTitle": "A little extra shine. Every day.",
@@ -13,7 +13,7 @@ window.SHINEXTRA = {
   "vision": "Grow from Haridwar into a trusted cleaning-products brand serving customers across India.",
   "institutionalText": "Planning cleaning supply for hotels, schools, hospitals, offices, factories, ashrams or car-care businesses? Tell us your requirements. Suitability and availability will be confirmed before supply.",
   "dealerText": "We welcome expressions of interest from retailers, wholesalers and distributors. Territory, pricing, minimum order, payment and supply terms will be agreed separately.",
-  "contactText": "We are preparing our launch. You can prepare and download an enquiry here; direct delivery becomes available after our business contact details are configured.",
+  "contactText": "We welcome retail, institutional and dealership enquiries. Prepare your request here and open your email app to review and send it to our business email. No message is sent automatically.",
   "footerText": "A developing cleaning-products brand from Haridwar.",
   "products": [
     {
