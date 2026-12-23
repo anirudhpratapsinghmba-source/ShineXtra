@@ -39,6 +39,29 @@ window.SHINEXTRA = {
       "discountBySize": {
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "floor-cleaner",
+        "name": "Fresh Floor Cleaner",
+        "category": "Home & surfaces",
+        "status": "Existing planned range — enquiry only",
+        "description": "Daily cleaning for suitable washable hard floors.",
+        "planned_sizes": [
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Pour bottle / bulk container",
+        "asset": "assets/floor-cleaner.webp",
+        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -70,6 +93,31 @@ window.SHINEXTRA = {
         "500 ml": 0,
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "toilet-cleaner",
+        "name": "Toilet Bowl Cleaner",
+        "category": "Home & surfaces",
+        "status": "Existing planned range — enquiry only",
+        "description": "For routine cleaning of compatible toilet bowls.",
+        "planned_sizes": [
+          "250 ml",
+          "500 ml",
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Toilet-cleaner bottle / bulk format",
+        "asset": "assets/toilet-cleaner.webp",
+        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -95,6 +143,29 @@ window.SHINEXTRA = {
       "discountBySize": {
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "white-phenyl",
+        "name": "White Phenyl Floor Cleaner",
+        "category": "Home & surfaces",
+        "status": "Existing planned range — enquiry only",
+        "description": "A traditional white floor-cleaning liquid for suitable washable surfaces.",
+        "planned_sizes": [
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Bottle / bulk format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -126,6 +197,31 @@ window.SHINEXTRA = {
         "500 ml": 0,
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "dishwash",
+        "name": "Lemon Dishwash Liquid",
+        "category": "Kitchen",
+        "status": "Existing planned range — enquiry only",
+        "description": "For everyday washing of dishes and utensils; proposed lemon fragrance.",
+        "planned_sizes": [
+          "250 ml",
+          "500 ml",
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Bottle / bulk format",
+        "asset": "assets/dishwash.webp",
+        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -157,6 +253,31 @@ window.SHINEXTRA = {
         "500 ml": 0,
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "handwash",
+        "name": "Gentle Liquid Handwash",
+        "category": "Personal care",
+        "status": "Existing planned range — enquiry only",
+        "description": "A proposed rinse-off hand-cleansing product. Skin compatibility and formulation claims are not yet verified.",
+        "planned_sizes": [
+          "250 ml",
+          "500 ml",
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Pump / refill format",
+        "asset": "assets/handwash.webp",
+        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -185,6 +306,30 @@ window.SHINEXTRA = {
         "250 ml": 0,
         "500 ml": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "glass-cleaner",
+        "name": "Crystal Glass Cleaner",
+        "category": "Home & surfaces",
+        "status": "Existing planned range — enquiry only",
+        "description": "For cleaning compatible glass and mirrors.",
+        "planned_sizes": [
+          "250 ml",
+          "500 ml",
+          "5 L"
+        ],
+        "planned_pack_format": "Trigger spray / refill format",
+        "asset": "assets/glass-cleaner.webp",
+        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -216,6 +361,31 @@ window.SHINEXTRA = {
         "800 ml": 0,
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "multi-cleaner",
+        "name": "All-Purpose Cleaner",
+        "category": "Home & surfaces",
+        "status": "Existing planned range — enquiry only",
+        "description": "For routine cleaning of compatible washable surfaces.",
+        "planned_sizes": [
+          "500 ml",
+          "800 ml",
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Trigger spray / refill format",
+        "asset": "assets/multi-cleaner.webp",
+        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -244,6 +414,30 @@ window.SHINEXTRA = {
         "500 ml": 0,
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "car-shampoo",
+        "name": "Auto Shine Car Shampoo",
+        "category": "Automobile",
+        "status": "Existing planned range — enquiry only",
+        "description": "For routine exterior washing of compatible automotive finishes.",
+        "planned_sizes": [
+          "500 ml",
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Bottle / bulk format",
+        "asset": "assets/car-shampoo.webp",
+        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -272,6 +466,30 @@ window.SHINEXTRA = {
         "450 ml": 0,
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "black-phenyl",
+        "name": "Black Phenyl Floor Cleaner",
+        "category": "Home & surfaces",
+        "status": "Existing planned range — enquiry only",
+        "description": "Traditional black phenyl cleaner; compatibility and precautions to be established.",
+        "planned_sizes": [
+          "450 ml",
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Bottle / bulk format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -300,6 +518,30 @@ window.SHINEXTRA = {
         "500 ml": 0,
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "bathroom-cleaner",
+        "name": "Bathroom & Tile Cleaner",
+        "category": "Home & surfaces",
+        "status": "Existing planned range — enquiry only",
+        "description": "For compatible bathroom surfaces and tiles.",
+        "planned_sizes": [
+          "500 ml",
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Trigger spray / refill format",
+        "asset": "assets/bathroom-cleaner.webp",
+        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -328,6 +570,30 @@ window.SHINEXTRA = {
         "500 ml": 0,
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "kitchen-cleaner",
+        "name": "Kitchen Surface Cleaner",
+        "category": "Kitchen",
+        "status": "Existing planned range — enquiry only",
+        "description": "For routine cleaning of compatible kitchen surfaces.",
+        "planned_sizes": [
+          "500 ml",
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Trigger spray / refill format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -353,6 +619,29 @@ window.SHINEXTRA = {
       "discountBySize": {
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "cotton-detergent",
+        "name": "Everyday Liquid Laundry Detergent",
+        "category": "Laundry",
+        "status": "Existing planned range — enquiry only",
+        "description": "For compatible cotton and polyester laundry.",
+        "planned_sizes": [
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Bottle / bulk format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -381,6 +670,30 @@ window.SHINEXTRA = {
         "500 ml": 0,
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "wool-detergent",
+        "name": "Delicate & Wool Wash",
+        "category": "Laundry",
+        "status": "Existing planned range — enquiry only",
+        "description": "For compatible wool and delicate fabrics; follow garment care labels.",
+        "planned_sizes": [
+          "500 ml",
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Bottle / bulk format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -406,6 +719,29 @@ window.SHINEXTRA = {
       "discountBySize": {
         "500 ml": 0,
         "1 L": 0
+      },
+      "spec": {
+        "id": "baby-laundry",
+        "name": "Baby Laundry Wash",
+        "category": "Laundry",
+        "status": "Existing planned range — enquiry only",
+        "description": "Proposed laundry care for baby garments; suitability and skin-safety claims not established.",
+        "planned_sizes": [
+          "500 ml",
+          "1 L"
+        ],
+        "planned_pack_format": "Bottle / bulk format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -434,6 +770,30 @@ window.SHINEXTRA = {
         "250 ml": 0,
         "500 ml": 0,
         "1 L": 0
+      },
+      "spec": {
+        "id": "fabric-whitener",
+        "name": "Fabric Whitener",
+        "category": "Laundry",
+        "status": "Existing planned range — enquiry only",
+        "description": "A proposed whitening laundry aid for suitable fabrics.",
+        "planned_sizes": [
+          "250 ml",
+          "500 ml",
+          "1 L"
+        ],
+        "planned_pack_format": "Bottle / bulk format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -462,6 +822,30 @@ window.SHINEXTRA = {
         "500 ml": 0,
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "fabric-conditioner",
+        "name": "Fabric Conditioner",
+        "category": "Laundry",
+        "status": "Existing planned range — enquiry only",
+        "description": "A proposed rinse-cycle fabric care product.",
+        "planned_sizes": [
+          "500 ml",
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Bottle / bulk format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -490,6 +874,30 @@ window.SHINEXTRA = {
         "500 ml": 0,
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "metal-cleaner",
+        "name": "Metal Surface Cleaner",
+        "category": "Industrial & institutional",
+        "status": "Existing planned range — enquiry only",
+        "description": "For selected compatible metal surfaces; verify finish before use.",
+        "planned_sizes": [
+          "500 ml",
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Bottle / bulk format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -518,6 +926,30 @@ window.SHINEXTRA = {
         "500 ml": 0,
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "windshield",
+        "name": "Windshield Cleaner",
+        "category": "Automobile",
+        "status": "Existing planned range — enquiry only",
+        "description": "For compatible automotive glass; reservoir suitability not assumed.",
+        "planned_sizes": [
+          "500 ml",
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Trigger spray / refill format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -543,6 +975,29 @@ window.SHINEXTRA = {
       "discountBySize": {
         "250 ml": 0,
         "500 ml": 0
+      },
+      "spec": {
+        "id": "room-freshener",
+        "name": "Room Freshener",
+        "category": "Home & surfaces",
+        "status": "Existing planned range — enquiry only",
+        "description": "A proposed fragrance product for indoor spaces.",
+        "planned_sizes": [
+          "250 ml",
+          "500 ml"
+        ],
+        "planned_pack_format": "Trigger spray / refill format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -568,6 +1023,29 @@ window.SHINEXTRA = {
       "discountBySize": {
         "250 ml": 0,
         "500 ml": 0
+      },
+      "spec": {
+        "id": "premium-freshener",
+        "name": "Premium Room Freshener",
+        "category": "Home & surfaces",
+        "status": "Existing planned range — enquiry only",
+        "description": "A proposed premium room-fragrance range.",
+        "planned_sizes": [
+          "250 ml",
+          "500 ml"
+        ],
+        "planned_pack_format": "Trigger spray / refill format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -593,6 +1071,29 @@ window.SHINEXTRA = {
       "discountBySize": {
         "5 L": 0,
         "20 L": 0
+      },
+      "spec": {
+        "id": "industrial-cleaner",
+        "name": "Industrial Master Cleaner",
+        "category": "Industrial & institutional",
+        "status": "Existing planned range — enquiry only",
+        "description": "Evaluated commercial cleaning applications; professional use only after product validation.",
+        "planned_sizes": [
+          "5 L",
+          "20 L"
+        ],
+        "planned_pack_format": "Bulk container",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -618,6 +1119,29 @@ window.SHINEXTRA = {
       "discountBySize": {
         "500 ml": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "hotel-bodywash",
+        "name": "Hotel Body Wash",
+        "category": "Personal care",
+        "status": "Existing planned range — enquiry only",
+        "description": "Proposed hospitality body-cleansing range; subject to applicable cosmetic approvals.",
+        "planned_sizes": [
+          "500 ml",
+          "5 L"
+        ],
+        "planned_pack_format": "Pump / refill format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -643,6 +1167,29 @@ window.SHINEXTRA = {
       "discountBySize": {
         "500 ml": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "hotel-shampoo",
+        "name": "Hotel Hair Shampoo",
+        "category": "Personal care",
+        "status": "Existing planned range — enquiry only",
+        "description": "Proposed hospitality hair-cleansing range; subject to applicable cosmetic approvals.",
+        "planned_sizes": [
+          "500 ml",
+          "5 L"
+        ],
+        "planned_pack_format": "Pump / refill format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -668,6 +1215,29 @@ window.SHINEXTRA = {
       "discountBySize": {
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "urinal-cleaner",
+        "name": "Professional Urinal Cleaner",
+        "category": "Industrial & institutional",
+        "status": "Proposed concept — enquiry only",
+        "description": "Proposed urinal-specific cleaner; material compatibility to be validated.",
+        "planned_sizes": [
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Toilet-cleaner bottle / bulk format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -696,6 +1266,30 @@ window.SHINEXTRA = {
         "1 L": 0,
         "5 L": 0,
         "20 L": 0
+      },
+      "spec": {
+        "id": "degreaser",
+        "name": "Heavy-Duty Degreaser",
+        "category": "Industrial & institutional",
+        "status": "Proposed concept — enquiry only",
+        "description": "Proposed cleaner for evaluated greasy industrial surfaces.",
+        "planned_sizes": [
+          "1 L",
+          "5 L",
+          "20 L"
+        ],
+        "planned_pack_format": "Bulk container",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -724,6 +1318,30 @@ window.SHINEXTRA = {
         "500 ml": 0,
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "steel-cleaner",
+        "name": "Stainless Steel Cleaner",
+        "category": "Industrial & institutional",
+        "status": "Proposed concept — enquiry only",
+        "description": "Proposed cleaner for selected stainless-steel finishes.",
+        "planned_sizes": [
+          "500 ml",
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Trigger spray / refill format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -752,6 +1370,30 @@ window.SHINEXTRA = {
         "1 L": 0,
         "5 L": 0,
         "20 L": 0
+      },
+      "spec": {
+        "id": "foam-wash",
+        "name": "High-Foam Auto Wash",
+        "category": "Automobile",
+        "status": "Proposed concept — enquiry only",
+        "description": "Proposed professional vehicle wash; foam and paint compatibility require testing.",
+        "planned_sizes": [
+          "1 L",
+          "5 L",
+          "20 L"
+        ],
+        "planned_pack_format": "Bulk container",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
       }
     },
     {
@@ -780,6 +1422,474 @@ window.SHINEXTRA = {
         "500 ml": 0,
         "1 L": 0,
         "5 L": 0
+      },
+      "spec": {
+        "id": "auto-interior",
+        "name": "Auto Interior Cleaner",
+        "category": "Automobile",
+        "status": "Proposed concept — enquiry only",
+        "description": "Proposed cleaner for selected vehicle interior surfaces; not universal.",
+        "planned_sizes": [
+          "500 ml",
+          "1 L",
+          "5 L"
+        ],
+        "planned_pack_format": "Trigger spray / refill format",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Subject to finished-product validation, current supply, pack and quotation confirmation.",
+        "spec_confirmation": [
+          "Intended use and target surface or material",
+          "Product grade and compatible materials",
+          "Final format, net quantity, instructions and precautions",
+          "Batch quality and applicable documentation",
+          "Price, MOQ, freight and availability"
+        ]
+      }
+    },
+    {
+      "id": "room-freshener-nonalcohol",
+      "name": "Non-Alcoholic Room Freshener",
+      "category": "Home & surfaces",
+      "pack": "spray",
+      "sizes": [
+        "Pack size to confirm"
+      ],
+      "description": "Proposed indoor fragrance variant. Final alcohol-free formulation and fragrance must be verified.",
+      "phase": 3,
+      "color": "#4b9375",
+      "status": "New proposed variant — enquiry only",
+      "price": null,
+      "image": "",
+      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+      "mrpBySize": {
+        "Pack size to confirm": null
+      },
+      "discountBySize": {
+        "Pack size to confirm": 0
+      },
+      "spec": {
+        "id": "room-freshener-nonalcohol",
+        "name": "Non-Alcoholic Room Freshener",
+        "category": "Home & surfaces",
+        "status": "New proposed variant — enquiry only",
+        "description": "Proposed indoor fragrance variant. Final alcohol-free formulation and fragrance must be verified.",
+        "planned_sizes": [],
+        "planned_pack_format": "To be confirmed",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+        "spec_confirmation": [
+          "Grade, intended use and compatibility",
+          "Final packaging, instructions and precautions",
+          "Batch quality and applicable compliance",
+          "Price, MOQ, delivery and availability"
+        ]
+      }
+    },
+    {
+      "id": "premium-freshener-nonalcohol",
+      "name": "Premium Non-Alcoholic Room Freshener",
+      "category": "Home & surfaces",
+      "pack": "spray",
+      "sizes": [
+        "Pack size to confirm"
+      ],
+      "description": "Proposed premium indoor fragrance variant. Formulation, fragrance and claims subject to validation.",
+      "phase": 3,
+      "color": "#4b9375",
+      "status": "New proposed variant — enquiry only",
+      "price": null,
+      "image": "",
+      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+      "mrpBySize": {
+        "Pack size to confirm": null
+      },
+      "discountBySize": {
+        "Pack size to confirm": 0
+      },
+      "spec": {
+        "id": "premium-freshener-nonalcohol",
+        "name": "Premium Non-Alcoholic Room Freshener",
+        "category": "Home & surfaces",
+        "status": "New proposed variant — enquiry only",
+        "description": "Proposed premium indoor fragrance variant. Formulation, fragrance and claims subject to validation.",
+        "planned_sizes": [],
+        "planned_pack_format": "To be confirmed",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+        "spec_confirmation": [
+          "Grade, intended use and compatibility",
+          "Final packaging, instructions and precautions",
+          "Batch quality and applicable compliance",
+          "Price, MOQ, delivery and availability"
+        ]
+      }
+    },
+    {
+      "id": "bodywash-premium",
+      "name": "Premium Body Wash",
+      "category": "Personal care",
+      "pack": "pump",
+      "sizes": [
+        "Pack size to confirm"
+      ],
+      "description": "Proposed higher-grade rinse-off toiletries for hospitality; cosmetic manufacture and label approval required.",
+      "phase": 3,
+      "color": "#4b9375",
+      "status": "New proposed variant — enquiry only",
+      "price": null,
+      "image": "",
+      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+      "mrpBySize": {
+        "Pack size to confirm": null
+      },
+      "discountBySize": {
+        "Pack size to confirm": 0
+      },
+      "spec": {
+        "id": "bodywash-premium",
+        "name": "Premium Body Wash",
+        "category": "Personal care",
+        "status": "New proposed variant — enquiry only",
+        "description": "Proposed higher-grade rinse-off toiletries for hospitality; cosmetic manufacture and label approval required.",
+        "planned_sizes": [],
+        "planned_pack_format": "To be confirmed",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+        "spec_confirmation": [
+          "Grade, intended use and compatibility",
+          "Final packaging, instructions and precautions",
+          "Batch quality and applicable compliance",
+          "Price, MOQ, delivery and availability"
+        ]
+      }
+    },
+    {
+      "id": "shampoo-premium",
+      "name": "Premium Hair Shampoo",
+      "category": "Personal care",
+      "pack": "pump",
+      "sizes": [
+        "Pack size to confirm"
+      ],
+      "description": "Proposed higher-grade hospitality hair-cleansing product; formula, cosmetic compliance and artwork must be approved.",
+      "phase": 3,
+      "color": "#4b9375",
+      "status": "New proposed variant — enquiry only",
+      "price": null,
+      "image": "",
+      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+      "mrpBySize": {
+        "Pack size to confirm": null
+      },
+      "discountBySize": {
+        "Pack size to confirm": 0
+      },
+      "spec": {
+        "id": "shampoo-premium",
+        "name": "Premium Hair Shampoo",
+        "category": "Personal care",
+        "status": "New proposed variant — enquiry only",
+        "description": "Proposed higher-grade hospitality hair-cleansing product; formula, cosmetic compliance and artwork must be approved.",
+        "planned_sizes": [],
+        "planned_pack_format": "To be confirmed",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+        "spec_confirmation": [
+          "Grade, intended use and compatibility",
+          "Final packaging, instructions and precautions",
+          "Batch quality and applicable compliance",
+          "Price, MOQ, delivery and availability"
+        ]
+      }
+    },
+    {
+      "id": "amenity-soap",
+      "name": "Hotel Guest Soap",
+      "category": "Hotel private-label amenities",
+      "pack": "bottle",
+      "sizes": [
+        "12 g",
+        "15 g",
+        "20 g"
+      ],
+      "description": "Economy flow wrap, pleated or boxed soap options. Licensed cosmetic OEM and artwork approval before supply.",
+      "phase": 3,
+      "color": "#4b9375",
+      "status": "Proposed hotel/OEM concept — enquiry only",
+      "price": null,
+      "image": "",
+      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+      "mrpBySize": {
+        "12 g": null,
+        "15 g": null,
+        "20 g": null
+      },
+      "discountBySize": {
+        "12 g": 0,
+        "15 g": 0,
+        "20 g": 0
+      },
+      "spec": {
+        "id": "amenity-soap",
+        "name": "Hotel Guest Soap",
+        "category": "Hotel private-label amenities",
+        "status": "Proposed hotel/OEM concept — enquiry only",
+        "description": "Economy flow wrap, pleated or boxed soap options. Licensed cosmetic OEM and artwork approval before supply.",
+        "planned_sizes": [
+          "12 g",
+          "15 g",
+          "20 g"
+        ],
+        "planned_pack_format": "Individual wrapped or boxed",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+        "spec_confirmation": [
+          "Grade, intended use and compatibility",
+          "Final packaging, instructions and precautions",
+          "Batch quality and applicable compliance",
+          "Price, MOQ, delivery and availability"
+        ]
+      }
+    },
+    {
+      "id": "amenity-mini-shampoo",
+      "name": "Hotel Mini Shampoo",
+      "category": "Hotel private-label amenities",
+      "pack": "pump",
+      "sizes": [
+        "15 ml",
+        "20 ml",
+        "30 ml"
+      ],
+      "description": "Single-use or travel-size guest shampoo for approved hotel programs. Licensed cosmetic OEM; suitability and labeling approval.",
+      "phase": 3,
+      "color": "#4b9375",
+      "status": "Proposed hotel/OEM concept — enquiry only",
+      "price": null,
+      "image": "",
+      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+      "mrpBySize": {
+        "15 ml": null,
+        "20 ml": null,
+        "30 ml": null
+      },
+      "discountBySize": {
+        "15 ml": 0,
+        "20 ml": 0,
+        "30 ml": 0
+      },
+      "spec": {
+        "id": "amenity-mini-shampoo",
+        "name": "Hotel Mini Shampoo",
+        "category": "Hotel private-label amenities",
+        "status": "Proposed hotel/OEM concept — enquiry only",
+        "description": "Single-use or travel-size guest shampoo for approved hotel programs. Licensed cosmetic OEM; suitability and labeling approval.",
+        "planned_sizes": [
+          "15 ml",
+          "20 ml",
+          "30 ml"
+        ],
+        "planned_pack_format": "Mini bottle",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+        "spec_confirmation": [
+          "Grade, intended use and compatibility",
+          "Final packaging, instructions and precautions",
+          "Batch quality and applicable compliance",
+          "Price, MOQ, delivery and availability"
+        ]
+      }
+    },
+    {
+      "id": "amenity-mini-bodywash",
+      "name": "Hotel Mini Shower Gel",
+      "category": "Hotel private-label amenities",
+      "pack": "pump",
+      "sizes": [
+        "20 ml",
+        "30 ml"
+      ],
+      "description": "Guest shower-gel format for hotel amenity programs. Licensed cosmetic OEM; suitability and labeling approval.",
+      "phase": 3,
+      "color": "#4b9375",
+      "status": "Proposed hotel/OEM concept — enquiry only",
+      "price": null,
+      "image": "",
+      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+      "mrpBySize": {
+        "20 ml": null,
+        "30 ml": null
+      },
+      "discountBySize": {
+        "20 ml": 0,
+        "30 ml": 0
+      },
+      "spec": {
+        "id": "amenity-mini-bodywash",
+        "name": "Hotel Mini Shower Gel",
+        "category": "Hotel private-label amenities",
+        "status": "Proposed hotel/OEM concept — enquiry only",
+        "description": "Guest shower-gel format for hotel amenity programs. Licensed cosmetic OEM; suitability and labeling approval.",
+        "planned_sizes": [
+          "20 ml",
+          "30 ml"
+        ],
+        "planned_pack_format": "Mini bottle",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+        "spec_confirmation": [
+          "Grade, intended use and compatibility",
+          "Final packaging, instructions and precautions",
+          "Batch quality and applicable compliance",
+          "Price, MOQ, delivery and availability"
+        ]
+      }
+    },
+    {
+      "id": "amenity-lotion",
+      "name": "Hotel Guest Lotion",
+      "category": "Hotel private-label amenities",
+      "pack": "pump",
+      "sizes": [
+        "20 ml",
+        "30 ml"
+      ],
+      "description": "Proposed guest lotion for branded kits. Licensed cosmetic OEM; no skin benefit claims before validation.",
+      "phase": 3,
+      "color": "#4b9375",
+      "status": "Proposed hotel/OEM concept — enquiry only",
+      "price": null,
+      "image": "",
+      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+      "mrpBySize": {
+        "20 ml": null,
+        "30 ml": null
+      },
+      "discountBySize": {
+        "20 ml": 0,
+        "30 ml": 0
+      },
+      "spec": {
+        "id": "amenity-lotion",
+        "name": "Hotel Guest Lotion",
+        "category": "Hotel private-label amenities",
+        "status": "Proposed hotel/OEM concept — enquiry only",
+        "description": "Proposed guest lotion for branded kits. Licensed cosmetic OEM; no skin benefit claims before validation.",
+        "planned_sizes": [
+          "20 ml",
+          "30 ml"
+        ],
+        "planned_pack_format": "Mini bottle",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+        "spec_confirmation": [
+          "Grade, intended use and compatibility",
+          "Final packaging, instructions and precautions",
+          "Batch quality and applicable compliance",
+          "Price, MOQ, delivery and availability"
+        ]
+      }
+    },
+    {
+      "id": "amenity-dental",
+      "name": "Dental & Dry Amenities",
+      "category": "Hotel private-label amenities",
+      "pack": "bottle",
+      "sizes": [
+        "Pack size to confirm"
+      ],
+      "description": "Proposed dental or dry-accessory kits where requested. Each component and applicable regulatory requirements must be confirmed. Verify legal category and specifications for each component.",
+      "phase": 3,
+      "color": "#4b9375",
+      "status": "Proposed hotel/OEM concept — enquiry only",
+      "price": null,
+      "image": "",
+      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+      "mrpBySize": {
+        "Pack size to confirm": null
+      },
+      "discountBySize": {
+        "Pack size to confirm": 0
+      },
+      "spec": {
+        "id": "amenity-dental",
+        "name": "Dental & Dry Amenities",
+        "category": "Hotel private-label amenities",
+        "status": "Proposed hotel/OEM concept — enquiry only",
+        "description": "Proposed dental or dry-accessory kits where requested. Each component and applicable regulatory requirements must be confirmed. Verify legal category and specifications for each component.",
+        "planned_sizes": [],
+        "planned_pack_format": "Pouch / box",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+        "spec_confirmation": [
+          "Grade, intended use and compatibility",
+          "Final packaging, instructions and precautions",
+          "Batch quality and applicable compliance",
+          "Price, MOQ, delivery and availability"
+        ]
+      }
+    },
+    {
+      "id": "amenity-refill",
+      "name": "Refillable Guest Dispenser Program",
+      "category": "Hotel private-label amenities",
+      "pack": "can",
+      "sizes": [
+        "5 L"
+      ],
+      "description": "Proposed refill solution for hotels preferring reduced single-use packaging. Dispenser compatibility and refill controls must be confirmed. Licensed cosmetic OEM, refill system and operational approval.",
+      "phase": 3,
+      "color": "#4b9375",
+      "status": "Proposed hotel/OEM concept — enquiry only",
+      "price": null,
+      "image": "",
+      "development": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+      "mrpBySize": {
+        "5 L": null
+      },
+      "discountBySize": {
+        "5 L": 0
+      },
+      "spec": {
+        "id": "amenity-refill",
+        "name": "Refillable Guest Dispenser Program",
+        "category": "Hotel private-label amenities",
+        "status": "Proposed hotel/OEM concept — enquiry only",
+        "description": "Proposed refill solution for hotels preferring reduced single-use packaging. Dispenser compatibility and refill controls must be confirmed. Licensed cosmetic OEM, refill system and operational approval.",
+        "planned_sizes": [
+          "5 L"
+        ],
+        "planned_pack_format": "Refill / dispenser",
+        "asset": null,
+        "asset_note": "No approved product-specific imagery.",
+        "price": null,
+        "availability": "Enquiry only; final product grade, specifications, packaging, lead time and MOQ subject to confirmation.",
+        "spec_confirmation": [
+          "Grade, intended use and compatibility",
+          "Final packaging, instructions and precautions",
+          "Batch quality and applicable compliance",
+          "Price, MOQ, delivery and availability"
+        ]
       }
     }
   ],

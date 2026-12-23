@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /ShineXtra/admin.html
+Disallow: /ShineXtra/basket.html
+Disallow: /ShineXtra/tracking.html
+Sitemap: https://anirudhpratapsinghmba-source.github.io/ShineXtra/sitemap.xml
