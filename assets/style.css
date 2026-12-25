@@ -374,3 +374,11 @@ body[data-page=checkout] .page-head h1,body[data-page=enquiry] .page-head h1,bod
 .enquiry-layout .cart-product img{width:64px;height:64px;object-fit:contain}
 @media(min-width:1000px){.sx-editorial h1{font-size:clamp(3rem,5.5vw,5.8rem)}}
 @media(max-width:760px){.enquiry-layout{grid-template-columns:minmax(0,1fr);gap:16px;padding-block:16px}#enquiry .form-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Quotation clarity and accessible touch controls; presentation only. */
+.quote-summary-link{display:inline-flex;align-items:center;min-height:44px;padding:8px 0;color:var(--forest);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.quote-summary-note{overflow-wrap:anywhere}
+#selected-summary{scroll-margin-top:84px}
+#selected-summary:focus,.quote-summary-link:focus-visible,#cart-action .btn:focus-visible,#request-submit:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+#cart-action .btn,#request-submit{min-height:48px;white-space:normal;text-align:center}
+@media(max-width:760px){#cart-action .btn,#request-submit{width:100%;display:flex;align-items:center;justify-content:center} .cart-total-list dd{overflow-wrap:anywhere;max-width:100%}.cart-layout>*,.cart-summary{min-width:0;max-width:100%}.cart-row,.cart-line-price{min-width:0;overflow-wrap:anywhere}}
