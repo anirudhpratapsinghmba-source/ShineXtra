@@ -382,3 +382,25 @@ body[data-page=checkout] .page-head h1,body[data-page=enquiry] .page-head h1,bod
 #selected-summary:focus,.quote-summary-link:focus-visible,#cart-action .btn:focus-visible,#request-submit:focus-visible{outline:3px solid var(--green);outline-offset:3px}
 #cart-action .btn,#request-submit{min-height:48px;white-space:normal;text-align:center}
 @media(max-width:760px){#cart-action .btn,#request-submit{width:100%;display:flex;align-items:center;justify-content:center} .cart-total-list dd{overflow-wrap:anywhere;max-width:100%}.cart-layout>*,.cart-summary{min-width:0;max-width:100%}.cart-row,.cart-line-price{min-width:0;overflow-wrap:anywhere}}
+
+/* Customer-copy update 2026-12-27: contact CTAs, catalogue thumbnails, print, image ratio */
+.packshot{aspect-ratio:1/1;object-fit:contain}
+.contact-actions{margin:14px 0;flex-wrap:wrap}
+.btn.whatsapp{background:#128c4a;border-color:#128c4a;color:#fff}
+.footer-grid{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.footer a{display:block;margin:6px 0}
+.catalogue-product{display:flex;align-items:center;gap:12px}
+.catalogue-thumb{width:54px;height:54px;aspect-ratio:1/1;object-fit:contain;border-radius:8px;background:#fff}
+.catalogue-table tr{break-inside:avoid}
+@media print{
+  .header,.footer,.catalogue-head .actions,.catalogue-head .contact-actions,#print-catalogue{display:none!important}
+  body{background:#fff!important;color:#000}
+  .wrap{max-width:none;padding:0}
+  .panel{box-shadow:none;border:1px solid #ccc;break-inside:avoid}
+  .catalogue-group{break-inside:auto}
+  .catalogue-table tr{break-inside:avoid;page-break-inside:avoid}
+  .catalogue-contact{position:running(catalogueFooter)}
+  a{color:#000;text-decoration:none}
+}
+
+.qty-stepper{display:inline-flex;align-items:center;gap:6px}.qty-stepper input{width:84px;text-align:center}.qty-btn{min-width:40px;padding:8px 10px;line-height:1}
