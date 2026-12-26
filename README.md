@@ -12,3 +12,5 @@ Each product has four optimized WebP packaging concepts, not photographs of actu
 The public storefront is served by GitHub Pages. Enquiry intake and protected owner dashboard are separate. The dashboard requires authorized sign-in; public tracking exposes limited status through a reference and private code. Do not commit credentials, buyer data, supplier costs, or payment keys. Account-based customer login and merchant payment are pending production validation.
 
 Edit data/catalog.js for product content, assets/app.js for UI flow, assets/style.css for design, data/specifications.json for public specifications. Test navigation, cart edits, invalid quantities, custom capacities, checkout, focus, mobile and no network payment before publishing. Use a new cache version for changes.
+
+Public contact: call/WhatsApp +91 79835 58954, shinextra.india@gmail.com, Haridwar, Uttarakhand. Pack images are illustrative; prices are on quotation.

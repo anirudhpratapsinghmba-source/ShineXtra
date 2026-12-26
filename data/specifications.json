@@ -5,14 +5,14 @@
   "location": "Haridwar, Uttarakhand, India",
   "enquiry_url": "https://anirudhpratapsinghmba-source.github.io/ShineXtra/",
   "public_email": "shinextra.india@gmail.com",
-  "price_policy": "Quotation only. Actual supplier inputs, specification, pack, freight and applicable tax must be confirmed before pricing or order acceptance.",
+  "price_policy": "Price on quotation — share quantity and city for best rates. Final specification, pack, freight and applicable tax are confirmed in your quotation before order acceptance.",
   "products": [
     {
       "id": "floor-cleaner",
-      "name": "Hard Surface Cleaner (floor suitability to verify)",
+      "name": "Hard Surface Cleaner",
       "category": "Home & surfaces",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "Hard-surface cleaner concentrate family; verify compatibility with the intended floor or material.",
+      "status": "Available on quotation",
+      "description": "Hard-surface cleaner for washable surfaces. Surface suitability is confirmed in your quotation before supply.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -21,7 +21,7 @@
       ],
       "planned_pack_format": "Pour bottle / bulk container",
       "asset": "assets/floor-cleaner.webp",
-      "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -41,7 +41,7 @@
       "id": "toilet-cleaner",
       "name": "Toilet Bowl Cleaner",
       "category": "Home & surfaces",
-      "status": "Supplier-listed product family – quotation only",
+      "status": "Available on quotation",
       "description": "For routine cleaning of compatible toilet bowls.",
       "planned_sizes": [
         "250 ml",
@@ -51,7 +51,7 @@
       ],
       "planned_pack_format": "Toilet-cleaner bottle / bulk format",
       "asset": "assets/toilet-cleaner.webp",
-      "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -71,7 +71,7 @@
       "id": "white-phenyl",
       "name": "White Phenyl Floor Cleaner",
       "category": "Home & surfaces",
-      "status": "Supplier-listed product family – quotation only",
+      "status": "Available on quotation",
       "description": "A traditional white floor-cleaning liquid for suitable washable surfaces.",
       "planned_sizes": [
         "250 ml",
@@ -81,7 +81,7 @@
       ],
       "planned_pack_format": "Bottle / bulk format",
       "asset": "assets/white-phenyl.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -99,10 +99,10 @@
     },
     {
       "id": "dishwash",
-      "name": "Dishwash Gel (fragrance subject to confirmation)",
+      "name": "Dishwash Gel",
       "category": "Kitchen",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "Dishwash gel family for relevant kitchen cleaning enquiries; fragrance and specifications subject to confirmation.",
+      "status": "Available on quotation",
+      "description": "Dishwash gel for kitchen cleaning. Fragrance and final specification are confirmed in your quotation.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -111,7 +111,7 @@
       ],
       "planned_pack_format": "Bottle / bulk format",
       "asset": "assets/dishwash.webp",
-      "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -131,8 +131,8 @@
       "id": "handwash",
       "name": "Liquid Handwash",
       "category": "Personal care",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
+      "status": "Available on quotation",
+      "description": "Liquid Handwash available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -141,7 +141,7 @@
       ],
       "planned_pack_format": "Pump / refill format",
       "asset": "assets/handwash.webp",
-      "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -161,7 +161,7 @@
       "id": "glass-cleaner",
       "name": "Crystal Glass Cleaner",
       "category": "Home & surfaces",
-      "status": "Supplier-listed product family – quotation only",
+      "status": "Available on quotation",
       "description": "For cleaning compatible glass and mirrors.",
       "planned_sizes": [
         "250 ml",
@@ -171,7 +171,7 @@
       ],
       "planned_pack_format": "Trigger spray / refill format",
       "asset": "assets/glass-cleaner.webp",
-      "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -191,7 +191,7 @@
       "id": "multi-cleaner",
       "name": "Non-Acidic Multipurpose Cleaner",
       "category": "Home & surfaces",
-      "status": "Supplier-listed product family – quotation only",
+      "status": "Available on quotation",
       "description": "For routine cleaning of compatible washable surfaces.",
       "planned_sizes": [
         "250 ml",
@@ -201,7 +201,7 @@
       ],
       "planned_pack_format": "Trigger spray / refill format",
       "asset": "assets/multi-cleaner.webp",
-      "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -221,7 +221,7 @@
       "id": "car-shampoo",
       "name": "Auto Shine Car Shampoo",
       "category": "Automobile",
-      "status": "Supplier-listed product family – quotation only",
+      "status": "Available on quotation",
       "description": "For routine exterior washing of compatible automotive finishes.",
       "planned_sizes": [
         "250 ml",
@@ -231,7 +231,7 @@
       ],
       "planned_pack_format": "Bottle / bulk format",
       "asset": "assets/car-shampoo.webp",
-      "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -251,8 +251,8 @@
       "id": "black-phenyl",
       "name": "Black Phenyl Floor Cleaner",
       "category": "Home & surfaces",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "Traditional black phenyl cleaner; compatibility and precautions to be established.",
+      "status": "Available on quotation",
+      "description": "Traditional black phenyl cleaner. Compatibility and precautions are confirmed with your quotation.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -261,7 +261,7 @@
       ],
       "planned_pack_format": "Bottle / bulk format",
       "asset": "assets/black-phenyl.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -281,7 +281,7 @@
       "id": "bathroom-cleaner",
       "name": "Bathroom & Tile Cleaner",
       "category": "Home & surfaces",
-      "status": "Supplier-listed product family – quotation only",
+      "status": "Available on quotation",
       "description": "For compatible bathroom surfaces and tiles.",
       "planned_sizes": [
         "250 ml",
@@ -291,7 +291,7 @@
       ],
       "planned_pack_format": "Trigger spray / refill format",
       "asset": "assets/bathroom-cleaner.webp",
-      "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -311,7 +311,7 @@
       "id": "kitchen-cleaner",
       "name": "Kitchen Surface Cleaner",
       "category": "Kitchen",
-      "status": "Supplier-listed product family – quotation only",
+      "status": "Available on quotation",
       "description": "For routine cleaning of compatible kitchen surfaces.",
       "planned_sizes": [
         "250 ml",
@@ -321,7 +321,7 @@
       ],
       "planned_pack_format": "Trigger spray / refill format",
       "asset": "assets/kitchen-cleaner.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -341,7 +341,7 @@
       "id": "cotton-detergent",
       "name": "Cotton Liquid Detergent",
       "category": "Laundry",
-      "status": "Supplier-listed product family – quotation only",
+      "status": "Available on quotation",
       "description": "For compatible cotton and polyester laundry.",
       "planned_sizes": [
         "250 ml",
@@ -351,7 +351,7 @@
       ],
       "planned_pack_format": "Bottle / bulk format",
       "asset": "assets/cotton-detergent.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -371,7 +371,7 @@
       "id": "wool-detergent",
       "name": "Woollen Liquid Detergent",
       "category": "Laundry",
-      "status": "Supplier-listed product family – quotation only",
+      "status": "Available on quotation",
       "description": "For compatible wool and delicate fabrics; follow garment care labels.",
       "planned_sizes": [
         "250 ml",
@@ -381,7 +381,7 @@
       ],
       "planned_pack_format": "Bottle / bulk format",
       "asset": "assets/wool-detergent.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -399,10 +399,10 @@
     },
     {
       "id": "baby-laundry",
-      "name": "Liquid Detergent – Baby Laundry (suitability to verify)",
+      "name": "Liquid Detergent – Baby Laundry",
       "category": "Laundry",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "Baby-laundry detergent concentrate family; intended textile suitability and approved specification must be verified.",
+      "status": "Available on quotation",
+      "description": "Liquid detergent for baby laundry. Suitability and final specification are confirmed in your quotation before supply.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -411,7 +411,7 @@
       ],
       "planned_pack_format": "Bottle / bulk format",
       "asset": "assets/baby-laundry.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -431,8 +431,8 @@
       "id": "fabric-whitener",
       "name": "Fabric Whitener",
       "category": "Laundry",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "A proposed whitening laundry aid for suitable fabrics.",
+      "status": "Available on quotation",
+      "description": "Whitening laundry aid for suitable fabrics. Final specification is confirmed with your quotation.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -441,7 +441,7 @@
       ],
       "planned_pack_format": "Bottle / bulk format",
       "asset": "assets/fabric-whitener.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -461,8 +461,8 @@
       "id": "fabric-conditioner",
       "name": "Fabric Conditioner",
       "category": "Laundry",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "A proposed rinse-cycle fabric care product.",
+      "status": "Available on quotation",
+      "description": "Rinse-cycle fabric care product. Final specification is confirmed with your quotation.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -471,7 +471,7 @@
       ],
       "planned_pack_format": "Bottle / bulk format",
       "asset": "assets/fabric-conditioner.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -489,10 +489,10 @@
     },
     {
       "id": "metal-cleaner",
-      "name": "Metal Cleaner (surface compatibility to verify)",
+      "name": "Metal Cleaner",
       "category": "Industrial & institutional",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "For selected compatible metal surfaces; verify finish before use.",
+      "status": "Available on quotation",
+      "description": "Metal cleaner for selected compatible metal surfaces. Surface compatibility is confirmed in your quotation before use.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -501,7 +501,7 @@
       ],
       "planned_pack_format": "Bottle / bulk format",
       "asset": "assets/metal-cleaner.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -521,8 +521,8 @@
       "id": "windshield",
       "name": "Windshield Cleaner",
       "category": "Automobile",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "For compatible automotive glass; reservoir suitability not assumed.",
+      "status": "Available on quotation",
+      "description": "Windshield cleaner for compatible automotive glass. Suitability is confirmed with your quotation.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -531,7 +531,7 @@
       ],
       "planned_pack_format": "Trigger spray / refill format",
       "asset": "assets/windshield.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -551,8 +551,8 @@
       "id": "room-freshener",
       "name": "Room Freshener – Alcoholic Regular",
       "category": "Home & surfaces",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "A proposed fragrance product for indoor spaces.",
+      "status": "Available on quotation",
+      "description": "Room freshener for indoor spaces. Fragrance and final specification are confirmed with your quotation.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -561,7 +561,7 @@
       ],
       "planned_pack_format": "Trigger spray / refill format",
       "asset": "assets/room-freshener.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -581,8 +581,8 @@
       "id": "premium-freshener",
       "name": "Room Freshener – Alcoholic Premium",
       "category": "Home & surfaces",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "A proposed premium room-fragrance range.",
+      "status": "Available on quotation",
+      "description": "Premium room freshener for indoor spaces. Fragrance and final specification are confirmed with your quotation.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -591,7 +591,7 @@
       ],
       "planned_pack_format": "Trigger spray / refill format",
       "asset": "assets/premium-freshener.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -611,8 +611,8 @@
       "id": "industrial-cleaner",
       "name": "Industrial Master Cleaner IPHP10",
       "category": "Industrial & institutional",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "For evaluated commercial cleaning applications; professional use only after validation.",
+      "status": "Available on quotation",
+      "description": "Industrial cleaner for evaluated commercial cleaning applications. Suitability is confirmed before supply.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -621,7 +621,7 @@
       ],
       "planned_pack_format": "Bulk container",
       "asset": "assets/industrial-cleaner.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -641,8 +641,8 @@
       "id": "hotel-bodywash",
       "name": "Hotel-Grade Shower Gel",
       "category": "Personal care",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
+      "status": "Available on quotation",
+      "description": "Hotel-Grade Shower Gel available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -651,7 +651,7 @@
       ],
       "planned_pack_format": "Pump / refill format",
       "asset": "assets/hotel-bodywash.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -671,8 +671,8 @@
       "id": "hotel-shampoo",
       "name": "Hotel-Grade Shampoo",
       "category": "Personal care",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
+      "status": "Available on quotation",
+      "description": "Hotel-Grade Shampoo available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -681,7 +681,7 @@
       ],
       "planned_pack_format": "Pump / refill format",
       "asset": "assets/hotel-shampoo.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -701,8 +701,8 @@
       "id": "room-freshener-nonalcohol",
       "name": "Room Freshener – Non-Alcoholic Regular",
       "category": "Home & surfaces",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "Proposed indoor fragrance variant. Final alcohol-free formulation and fragrance must be verified.",
+      "status": "Available on quotation",
+      "description": "Non-alcoholic room freshener for indoor spaces. Formulation and fragrance are confirmed with your quotation.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -711,7 +711,7 @@
       ],
       "planned_pack_format": "To be confirmed",
       "asset": "assets/room-freshener-nonalcohol.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -730,8 +730,8 @@
       "id": "premium-freshener-nonalcohol",
       "name": "Room Freshener – Non-Alcoholic Premium",
       "category": "Home & surfaces",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "Proposed premium indoor fragrance variant. Formulation, fragrance and claims subject to validation.",
+      "status": "Available on quotation",
+      "description": "Premium non-alcoholic room freshener. Formulation and fragrance are confirmed with your quotation.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -740,7 +740,7 @@
       ],
       "planned_pack_format": "To be confirmed",
       "asset": "assets/premium-freshener-nonalcohol.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -759,8 +759,8 @@
       "id": "bodywash-premium",
       "name": "High-Grade Shower Gel",
       "category": "Personal care",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
+      "status": "Available on quotation",
+      "description": "High-Grade Shower Gel available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -769,7 +769,7 @@
       ],
       "planned_pack_format": "To be confirmed",
       "asset": "assets/bodywash-premium.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -788,8 +788,8 @@
       "id": "shampoo-premium",
       "name": "High-Grade Shampoo",
       "category": "Personal care",
-      "status": "Supplier-listed product family – quotation only",
-      "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
+      "status": "Available on quotation",
+      "description": "High-Grade Shampoo available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
       "planned_sizes": [
         "250 ml",
         "500 ml",
@@ -798,7 +798,7 @@
       ],
       "planned_pack_format": "To be confirmed",
       "asset": "assets/shampoo-premium.webp",
-      "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+      "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
       "price": null,
       "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
       "spec_confirmation": [
@@ -813,5 +813,7 @@
       ],
       "packaging_confirmation": "All pack formats require compatibility and availability confirmation."
     }
-  ]
+  ],
+  "public_phone": "+91 79835 58954",
+  "whatsapp": "917983558954"
 }

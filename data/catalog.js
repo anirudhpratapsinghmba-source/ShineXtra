@@ -1,24 +1,25 @@
+// ShineXtra catalogue/config. Payment gateway: secret keys must live on the backend server only, never in this GitHub Pages frontend. The Pay button stays disabled until payment.gatewayApiUrl is set and backend payment verification/webhook is live.
 window.SHINEXTRA = {
   "brand": "ShineXtra",
   "tagline": "Har Safai Mein Extra Shine",
   "location": "Haridwar, Uttarakhand, India",
   "email": "shinextra.india@gmail.com",
-  "whatsapp": "",
-  "phone": "",
+  "whatsapp": "917983558954",
+  "phone": "+91 79835 58954",
   "heroTitle": "A little extra shine. Every day.",
-  "heroText": "Thoughtfully planned cleaning essentials for homes, workplaces and vehicles. Discover our upcoming range and enquire about retail or bulk supply.",
+  "heroText": "Cleaning essentials for homes, workplaces and vehicles. Explore the range and request a retail or bulk quotation.",
   "aboutTitle": "Everyday cleaning, with an extra touch.",
-  "aboutText": "ShineXtra is a developing cleaning-products brand based in Haridwar, Uttarakhand. Our vision is to make dependable cleaning essentials accessible to homes, businesses and professional cleaning teams. We are building our range in phases, with product testing and clear packaging information as priorities.",
+  "aboutText": "ShineXtra is a cleaning-products brand based in Haridwar, Uttarakhand. Our vision is to make dependable cleaning essentials accessible to homes, businesses and professional cleaning teams, with clear product information and honest quotations.",
   "mission": "Build a practical range of cleaning essentials with transparent product information and reliable service.",
   "vision": "Grow from Haridwar into a trusted cleaning-products brand serving customers across India.",
   "institutionalText": "Planning cleaning supply for hotels, schools, hospitals, offices, factories, ashrams or car-care businesses? Tell us your requirements. Suitability and availability will be confirmed before supply.",
   "dealerText": "We welcome expressions of interest from retailers, wholesalers and distributors. Territory, pricing, minimum order, payment and supply terms will be agreed separately.",
-  "contactText": "We welcome retail, institutional and dealership enquiries. Review and submit a secure quotation request or choose email. No message is sent automatically.",
-  "footerText": "A developing cleaning-products brand from Haridwar.",
+  "contactText": "Retail, institutional and dealership enquiries are welcome. Call or WhatsApp +91 79835 58954, email shinextra.india@gmail.com, or send the enquiry form.",
+  "footerText": "Cleaning essentials for homes, businesses and institutions — from Haridwar. Har Safai Mein Extra Shine.",
   "products": [
     {
       "id": "floor-cleaner",
-      "name": "Hard Surface Cleaner (floor suitability to verify)",
+      "name": "Hard Surface Cleaner",
       "category": "Home & surfaces",
       "pack": "floor",
       "sizes": [
@@ -27,13 +28,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "Hard-surface cleaner concentrate family; verify compatibility with the intended floor or material.",
+      "description": "Hard-surface cleaner for washable surfaces. Surface suitability is confirmed in your quotation before supply.",
       "phase": 1,
       "color": "#168c6b",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-floor-cleaner-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "1 L": null,
         "5 L": null
@@ -44,17 +45,17 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "floor-cleaner",
-        "name": "Hard Surface Cleaner (floor suitability to verify)",
+        "name": "Hard Surface Cleaner",
         "category": "Home & surfaces",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "Hard-surface cleaner concentrate family; verify compatibility with the intended floor or material.",
+        "status": "Available on quotation",
+        "description": "Hard-surface cleaner for washable surfaces. Surface suitability is confirmed in your quotation before supply.",
         "planned_sizes": [
           "1 L",
           "5 L"
         ],
         "planned_pack_format": "Pour bottle / bulk container",
         "asset": "assets/floor-cleaner.webp",
-        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -66,8 +67,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed close match",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -95,10 +96,10 @@ window.SHINEXTRA = {
       "description": "For routine cleaning of compatible toilet bowls.",
       "phase": 1,
       "color": "#245ca9",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-toilet-cleaner-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "250 ml": null,
         "500 ml": null,
@@ -115,7 +116,7 @@ window.SHINEXTRA = {
         "id": "toilet-cleaner",
         "name": "Toilet Bowl Cleaner",
         "category": "Home & surfaces",
-        "status": "Supplier-listed product family – quotation only",
+        "status": "Available on quotation",
         "description": "For routine cleaning of compatible toilet bowls.",
         "planned_sizes": [
           "250 ml",
@@ -125,7 +126,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Toilet-cleaner bottle / bulk format",
         "asset": "assets/toilet-cleaner.webp",
-        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -137,8 +138,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -168,10 +169,10 @@ window.SHINEXTRA = {
       "description": "A traditional white floor-cleaning liquid for suitable washable surfaces.",
       "phase": 1,
       "color": "#52a39a",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-white-phenyl-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "1 L": null,
         "5 L": null
@@ -184,7 +185,7 @@ window.SHINEXTRA = {
         "id": "white-phenyl",
         "name": "White Phenyl Floor Cleaner",
         "category": "Home & surfaces",
-        "status": "Supplier-listed product family – quotation only",
+        "status": "Available on quotation",
         "description": "A traditional white floor-cleaning liquid for suitable washable surfaces.",
         "planned_sizes": [
           "1 L",
@@ -192,7 +193,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/white-phenyl.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -204,8 +205,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -221,7 +222,7 @@ window.SHINEXTRA = {
     },
     {
       "id": "dishwash",
-      "name": "Dishwash Gel (fragrance subject to confirmation)",
+      "name": "Dishwash Gel",
       "category": "Kitchen",
       "pack": "bottle",
       "sizes": [
@@ -230,13 +231,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "Dishwash gel family for relevant kitchen cleaning enquiries; fragrance and specifications subject to confirmation.",
+      "description": "Dishwash gel for kitchen cleaning. Fragrance and final specification are confirmed in your quotation.",
       "phase": 1,
       "color": "#b5a226",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-dishwash-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "250 ml": null,
         "500 ml": null,
@@ -251,10 +252,10 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "dishwash",
-        "name": "Dishwash Gel (fragrance subject to confirmation)",
+        "name": "Dishwash Gel",
         "category": "Kitchen",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "Dishwash gel family for relevant kitchen cleaning enquiries; fragrance and specifications subject to confirmation.",
+        "status": "Available on quotation",
+        "description": "Dishwash gel for kitchen cleaning. Fragrance and final specification are confirmed in your quotation.",
         "planned_sizes": [
           "250 ml",
           "500 ml",
@@ -263,7 +264,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/dishwash.webp",
-        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -275,8 +276,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -303,13 +304,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
+      "description": "Liquid Handwash available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
       "phase": 1,
       "color": "#ba7193",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-handwash-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "250 ml": null,
         "500 ml": null,
@@ -326,8 +327,8 @@ window.SHINEXTRA = {
         "id": "handwash",
         "name": "Liquid Handwash",
         "category": "Personal care",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
+        "status": "Available on quotation",
+        "description": "Liquid Handwash available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
         "planned_sizes": [
           "250 ml",
           "500 ml",
@@ -336,7 +337,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Pump / refill format",
         "asset": "assets/handwash.webp",
-        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -348,8 +349,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to applicable manufacturing licence, testing and approved specification; quote only.",
+        "status": "Available on quotation",
+        "note": "Supply is subject to applicable licensing and final specification confirmation.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -379,10 +380,10 @@ window.SHINEXTRA = {
       "description": "For cleaning compatible glass and mirrors.",
       "phase": 1,
       "color": "#239ec9",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-glass-cleaner-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "250 ml": null,
         "500 ml": null,
@@ -397,7 +398,7 @@ window.SHINEXTRA = {
         "id": "glass-cleaner",
         "name": "Crystal Glass Cleaner",
         "category": "Home & surfaces",
-        "status": "Supplier-listed product family – quotation only",
+        "status": "Available on quotation",
         "description": "For cleaning compatible glass and mirrors.",
         "planned_sizes": [
           "250 ml",
@@ -406,7 +407,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Trigger spray / refill format",
         "asset": "assets/glass-cleaner.webp",
-        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -418,8 +419,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -448,10 +449,10 @@ window.SHINEXTRA = {
       "description": "For routine cleaning of compatible washable surfaces.",
       "phase": 1,
       "color": "#558e48",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-multi-cleaner-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "500 ml": null,
         "800 ml": null,
@@ -468,7 +469,7 @@ window.SHINEXTRA = {
         "id": "multi-cleaner",
         "name": "Non-Acidic Multipurpose Cleaner",
         "category": "Home & surfaces",
-        "status": "Supplier-listed product family – quotation only",
+        "status": "Available on quotation",
         "description": "For routine cleaning of compatible washable surfaces.",
         "planned_sizes": [
           "500 ml",
@@ -478,7 +479,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Trigger spray / refill format",
         "asset": "assets/multi-cleaner.webp",
-        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -490,8 +491,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -521,10 +522,10 @@ window.SHINEXTRA = {
       "description": "For routine exterior washing of compatible automotive finishes.",
       "phase": 1,
       "color": "#426cc0",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-car-shampoo-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "500 ml": null,
         "1 L": null,
@@ -539,7 +540,7 @@ window.SHINEXTRA = {
         "id": "car-shampoo",
         "name": "Auto Shine Car Shampoo",
         "category": "Automobile",
-        "status": "Supplier-listed product family – quotation only",
+        "status": "Available on quotation",
         "description": "For routine exterior washing of compatible automotive finishes.",
         "planned_sizes": [
           "500 ml",
@@ -548,7 +549,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/car-shampoo.webp",
-        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -560,8 +561,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -587,13 +588,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "Traditional black phenyl cleaner; compatibility and precautions to be established.",
+      "description": "Traditional black phenyl cleaner. Compatibility and precautions are confirmed with your quotation.",
       "phase": 2,
       "color": "#62554d",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-black-phenyl-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "450 ml": null,
         "1 L": null,
@@ -608,8 +609,8 @@ window.SHINEXTRA = {
         "id": "black-phenyl",
         "name": "Black Phenyl Floor Cleaner",
         "category": "Home & surfaces",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "Traditional black phenyl cleaner; compatibility and precautions to be established.",
+        "status": "Available on quotation",
+        "description": "Traditional black phenyl cleaner. Compatibility and precautions are confirmed with your quotation.",
         "planned_sizes": [
           "450 ml",
           "1 L",
@@ -617,7 +618,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/black-phenyl.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -629,8 +630,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -659,10 +660,10 @@ window.SHINEXTRA = {
       "description": "For compatible bathroom surfaces and tiles.",
       "phase": 2,
       "color": "#7566b5",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-bathroom-cleaner-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "500 ml": null,
         "1 L": null,
@@ -677,7 +678,7 @@ window.SHINEXTRA = {
         "id": "bathroom-cleaner",
         "name": "Bathroom & Tile Cleaner",
         "category": "Home & surfaces",
-        "status": "Supplier-listed product family – quotation only",
+        "status": "Available on quotation",
         "description": "For compatible bathroom surfaces and tiles.",
         "planned_sizes": [
           "500 ml",
@@ -686,7 +687,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Trigger spray / refill format",
         "asset": "assets/bathroom-cleaner.webp",
-        "asset_note": "Existing storefront packaging concept; graphic is not a final label or product guarantee.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -698,8 +699,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -728,10 +729,10 @@ window.SHINEXTRA = {
       "description": "For routine cleaning of compatible kitchen surfaces.",
       "phase": 2,
       "color": "#e09836",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-kitchen-cleaner-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "500 ml": null,
         "1 L": null,
@@ -746,7 +747,7 @@ window.SHINEXTRA = {
         "id": "kitchen-cleaner",
         "name": "Kitchen Surface Cleaner",
         "category": "Kitchen",
-        "status": "Supplier-listed product family – quotation only",
+        "status": "Available on quotation",
         "description": "For routine cleaning of compatible kitchen surfaces.",
         "planned_sizes": [
           "500 ml",
@@ -755,7 +756,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Trigger spray / refill format",
         "asset": "assets/kitchen-cleaner.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -767,8 +768,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -797,10 +798,10 @@ window.SHINEXTRA = {
       "description": "For compatible cotton and polyester laundry.",
       "phase": 2,
       "color": "#4c78cb",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-cotton-detergent-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "1 L": null,
         "5 L": null
@@ -813,7 +814,7 @@ window.SHINEXTRA = {
         "id": "cotton-detergent",
         "name": "Cotton Liquid Detergent",
         "category": "Laundry",
-        "status": "Supplier-listed product family – quotation only",
+        "status": "Available on quotation",
         "description": "For compatible cotton and polyester laundry.",
         "planned_sizes": [
           "1 L",
@@ -821,7 +822,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/cotton-detergent.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -833,8 +834,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -862,10 +863,10 @@ window.SHINEXTRA = {
       "description": "For compatible wool and delicate fabrics; follow garment care labels.",
       "phase": 2,
       "color": "#9f76b6",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-wool-detergent-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "500 ml": null,
         "1 L": null,
@@ -880,7 +881,7 @@ window.SHINEXTRA = {
         "id": "wool-detergent",
         "name": "Woollen Liquid Detergent",
         "category": "Laundry",
-        "status": "Supplier-listed product family – quotation only",
+        "status": "Available on quotation",
         "description": "For compatible wool and delicate fabrics; follow garment care labels.",
         "planned_sizes": [
           "500 ml",
@@ -889,7 +890,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/wool-detergent.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -901,8 +902,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -919,7 +920,7 @@ window.SHINEXTRA = {
     },
     {
       "id": "baby-laundry",
-      "name": "Liquid Detergent – Baby Laundry (suitability to verify)",
+      "name": "Liquid Detergent – Baby Laundry",
       "category": "Laundry",
       "pack": "bottle",
       "sizes": [
@@ -928,13 +929,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "Baby-laundry detergent concentrate family; intended textile suitability and approved specification must be verified.",
+      "description": "Liquid detergent for baby laundry. Suitability and final specification are confirmed in your quotation before supply.",
       "phase": 3,
       "color": "#dc9c9d",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-baby-laundry-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "500 ml": null,
         "1 L": null
@@ -945,17 +946,17 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "baby-laundry",
-        "name": "Liquid Detergent – Baby Laundry (suitability to verify)",
+        "name": "Liquid Detergent – Baby Laundry",
         "category": "Laundry",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "Baby-laundry detergent concentrate family; intended textile suitability and approved specification must be verified.",
+        "status": "Available on quotation",
+        "description": "Liquid detergent for baby laundry. Suitability and final specification are confirmed in your quotation before supply.",
         "planned_sizes": [
           "500 ml",
           "1 L"
         ],
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/baby-laundry.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -967,8 +968,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -993,13 +994,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "A proposed whitening laundry aid for suitable fabrics.",
+      "description": "Whitening laundry aid for suitable fabrics. Final specification is confirmed with your quotation.",
       "phase": 2,
       "color": "#80a0bc",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-fabric-whitener-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "250 ml": null,
         "500 ml": null,
@@ -1014,8 +1015,8 @@ window.SHINEXTRA = {
         "id": "fabric-whitener",
         "name": "Fabric Whitener",
         "category": "Laundry",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "A proposed whitening laundry aid for suitable fabrics.",
+        "status": "Available on quotation",
+        "description": "Whitening laundry aid for suitable fabrics. Final specification is confirmed with your quotation.",
         "planned_sizes": [
           "250 ml",
           "500 ml",
@@ -1023,7 +1024,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/fabric-whitener.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -1035,8 +1036,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -1062,13 +1063,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "A proposed rinse-cycle fabric care product.",
+      "description": "Rinse-cycle fabric care product. Final specification is confirmed with your quotation.",
       "phase": 2,
       "color": "#a57cb5",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-fabric-conditioner-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "500 ml": null,
         "1 L": null,
@@ -1083,8 +1084,8 @@ window.SHINEXTRA = {
         "id": "fabric-conditioner",
         "name": "Fabric Conditioner",
         "category": "Laundry",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "A proposed rinse-cycle fabric care product.",
+        "status": "Available on quotation",
+        "description": "Rinse-cycle fabric care product. Final specification is confirmed with your quotation.",
         "planned_sizes": [
           "500 ml",
           "1 L",
@@ -1092,7 +1093,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/fabric-conditioner.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -1104,8 +1105,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -1122,7 +1123,7 @@ window.SHINEXTRA = {
     },
     {
       "id": "metal-cleaner",
-      "name": "Metal Cleaner (surface compatibility to verify)",
+      "name": "Metal Cleaner",
       "category": "Industrial & institutional",
       "pack": "bottle",
       "sizes": [
@@ -1131,13 +1132,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "For selected compatible metal surfaces; verify finish before use.",
+      "description": "Metal cleaner for selected compatible metal surfaces. Surface compatibility is confirmed in your quotation before use.",
       "phase": 2,
       "color": "#7d8991",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-metal-cleaner-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "500 ml": null,
         "1 L": null,
@@ -1150,10 +1151,10 @@ window.SHINEXTRA = {
       },
       "spec": {
         "id": "metal-cleaner",
-        "name": "Metal Cleaner (surface compatibility to verify)",
+        "name": "Metal Cleaner",
         "category": "Industrial & institutional",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "For selected compatible metal surfaces; verify finish before use.",
+        "status": "Available on quotation",
+        "description": "Metal cleaner for selected compatible metal surfaces. Surface compatibility is confirmed in your quotation before use.",
         "planned_sizes": [
           "500 ml",
           "1 L",
@@ -1161,7 +1162,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/metal-cleaner.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -1173,8 +1174,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -1200,13 +1201,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "For compatible automotive glass; reservoir suitability not assumed.",
+      "description": "Windshield cleaner for compatible automotive glass. Suitability is confirmed with your quotation.",
       "phase": 2,
       "color": "#388db6",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-windshield-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "500 ml": null,
         "1 L": null,
@@ -1221,8 +1222,8 @@ window.SHINEXTRA = {
         "id": "windshield",
         "name": "Windshield Cleaner",
         "category": "Automobile",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "For compatible automotive glass; reservoir suitability not assumed.",
+        "status": "Available on quotation",
+        "description": "Windshield cleaner for compatible automotive glass. Suitability is confirmed with your quotation.",
         "planned_sizes": [
           "500 ml",
           "1 L",
@@ -1230,7 +1231,7 @@ window.SHINEXTRA = {
         ],
         "planned_pack_format": "Trigger spray / refill format",
         "asset": "assets/windshield.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -1242,8 +1243,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -1269,13 +1270,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "A proposed fragrance product for indoor spaces.",
+      "description": "Room freshener for indoor spaces. Fragrance and final specification are confirmed with your quotation.",
       "phase": 2,
       "color": "#9f78bf",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-room-freshener-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "250 ml": null,
         "500 ml": null
@@ -1288,15 +1289,15 @@ window.SHINEXTRA = {
         "id": "room-freshener",
         "name": "Room Freshener – Alcoholic Regular",
         "category": "Home & surfaces",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "A proposed fragrance product for indoor spaces.",
+        "status": "Available on quotation",
+        "description": "Room freshener for indoor spaces. Fragrance and final specification are confirmed with your quotation.",
         "planned_sizes": [
           "250 ml",
           "500 ml"
         ],
         "planned_pack_format": "Trigger spray / refill format",
         "asset": "assets/room-freshener.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -1308,8 +1309,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -1334,13 +1335,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "A proposed premium room-fragrance range.",
+      "description": "Premium room freshener for indoor spaces. Fragrance and final specification are confirmed with your quotation.",
       "phase": 3,
       "color": "#b48c45",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-premium-freshener-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "250 ml": null,
         "500 ml": null
@@ -1353,15 +1354,15 @@ window.SHINEXTRA = {
         "id": "premium-freshener",
         "name": "Room Freshener – Alcoholic Premium",
         "category": "Home & surfaces",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "A proposed premium room-fragrance range.",
+        "status": "Available on quotation",
+        "description": "Premium room freshener for indoor spaces. Fragrance and final specification are confirmed with your quotation.",
         "planned_sizes": [
           "250 ml",
           "500 ml"
         ],
         "planned_pack_format": "Trigger spray / refill format",
         "asset": "assets/premium-freshener.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -1373,8 +1374,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -1399,13 +1400,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "For evaluated commercial cleaning applications; professional use only after validation.",
+      "description": "Industrial cleaner for evaluated commercial cleaning applications. Suitability is confirmed before supply.",
       "phase": 2,
       "color": "#3d6269",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-industrial-cleaner-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "5 L": null,
         "20 L": null
@@ -1418,15 +1419,15 @@ window.SHINEXTRA = {
         "id": "industrial-cleaner",
         "name": "Industrial Master Cleaner IPHP10",
         "category": "Industrial & institutional",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "For evaluated commercial cleaning applications; professional use only after validation.",
+        "status": "Available on quotation",
+        "description": "Industrial cleaner for evaluated commercial cleaning applications. Suitability is confirmed before supply.",
         "planned_sizes": [
           "5 L",
           "20 L"
         ],
         "planned_pack_format": "Bulk container",
         "asset": "assets/industrial-cleaner.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -1438,8 +1439,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -1464,13 +1465,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
+      "description": "Hotel-Grade Shower Gel available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
       "phase": 3,
       "color": "#81a68e",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-hotel-bodywash-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "500 ml": null,
         "5 L": null
@@ -1483,15 +1484,15 @@ window.SHINEXTRA = {
         "id": "hotel-bodywash",
         "name": "Hotel-Grade Shower Gel",
         "category": "Personal care",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
+        "status": "Available on quotation",
+        "description": "Hotel-Grade Shower Gel available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
         "planned_sizes": [
           "500 ml",
           "5 L"
         ],
         "planned_pack_format": "Pump / refill format",
         "asset": "assets/hotel-bodywash.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -1503,8 +1504,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to applicable manufacturing licence, testing and approved specification; quote only.",
+        "status": "Available on quotation",
+        "note": "Supply is subject to applicable licensing and final specification confirmation.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -1529,13 +1530,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
+      "description": "Hotel-Grade Shampoo available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
       "phase": 3,
       "color": "#82a6bd",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-hotel-shampoo-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "500 ml": null,
         "5 L": null
@@ -1548,15 +1549,15 @@ window.SHINEXTRA = {
         "id": "hotel-shampoo",
         "name": "Hotel-Grade Shampoo",
         "category": "Personal care",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
+        "status": "Available on quotation",
+        "description": "Hotel-Grade Shampoo available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
         "planned_sizes": [
           "500 ml",
           "5 L"
         ],
         "planned_pack_format": "Pump / refill format",
         "asset": "assets/hotel-shampoo.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -1568,8 +1569,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to applicable manufacturing licence, testing and approved specification; quote only.",
+        "status": "Available on quotation",
+        "note": "Supply is subject to applicable licensing and final specification confirmation.",
         "quoteOnly": true
       },
       "backendSizes": [
@@ -1594,13 +1595,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "Proposed indoor fragrance variant. Final alcohol-free formulation and fragrance must be verified.",
+      "description": "Non-alcoholic room freshener for indoor spaces. Formulation and fragrance are confirmed with your quotation.",
       "phase": 3,
       "color": "#4b9375",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-room-freshener-nonalcohol-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "Pack size to confirm": null
       },
@@ -1611,12 +1612,12 @@ window.SHINEXTRA = {
         "id": "room-freshener-nonalcohol",
         "name": "Room Freshener – Non-Alcoholic Regular",
         "category": "Home & surfaces",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "Proposed indoor fragrance variant. Final alcohol-free formulation and fragrance must be verified.",
+        "status": "Available on quotation",
+        "description": "Non-alcoholic room freshener for indoor spaces. Formulation and fragrance are confirmed with your quotation.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
         "asset": "assets/room-freshener-nonalcohol.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -1627,8 +1628,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [],
@@ -1650,13 +1651,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "Proposed premium indoor fragrance variant. Formulation, fragrance and claims subject to validation.",
+      "description": "Premium non-alcoholic room freshener. Formulation and fragrance are confirmed with your quotation.",
       "phase": 3,
       "color": "#4b9375",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-premium-freshener-nonalcohol-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "Pack size to confirm": null
       },
@@ -1667,12 +1668,12 @@ window.SHINEXTRA = {
         "id": "premium-freshener-nonalcohol",
         "name": "Room Freshener – Non-Alcoholic Premium",
         "category": "Home & surfaces",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "Proposed premium indoor fragrance variant. Formulation, fragrance and claims subject to validation.",
+        "status": "Available on quotation",
+        "description": "Premium non-alcoholic room freshener. Formulation and fragrance are confirmed with your quotation.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
         "asset": "assets/premium-freshener-nonalcohol.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -1683,8 +1684,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to final specification and availability; quote only.",
+        "status": "Available on quotation",
+        "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
       "backendSizes": [],
@@ -1706,13 +1707,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
+      "description": "High-Grade Shower Gel available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
       "phase": 3,
       "color": "#4b9375",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-bodywash-premium-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "Pack size to confirm": null
       },
@@ -1723,12 +1724,12 @@ window.SHINEXTRA = {
         "id": "bodywash-premium",
         "name": "High-Grade Shower Gel",
         "category": "Personal care",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
+        "status": "Available on quotation",
+        "description": "High-Grade Shower Gel available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
         "asset": "assets/bodywash-premium.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -1739,8 +1740,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to applicable manufacturing licence, testing and approved specification; quote only.",
+        "status": "Available on quotation",
+        "note": "Supply is subject to applicable licensing and final specification confirmation.",
         "quoteOnly": true
       },
       "backendSizes": [],
@@ -1762,13 +1763,13 @@ window.SHINEXTRA = {
         "1 L",
         "5 L"
       ],
-      "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
+      "description": "High-Grade Shampoo available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
       "phase": 3,
       "color": "#4b9375",
-      "status": "Quotation enquiry",
+      "status": "Available on quotation",
       "price": null,
       "image": "assets/pack-shampoo-premium-500ml.webp",
-      "development": "Concentrate-listed family; final specification, product validation and availability to confirm.",
+      "development": "Available on quotation — final specification confirmed with your quote.",
       "mrpBySize": {
         "Pack size to confirm": null
       },
@@ -1779,12 +1780,12 @@ window.SHINEXTRA = {
         "id": "shampoo-premium",
         "name": "High-Grade Shampoo",
         "category": "Personal care",
-        "status": "Supplier-listed product family – quotation only",
-        "description": "Supplier-listed personal care concentrate family; manufacture and supply require applicable licensing, product validation and approved specifications.",
+        "status": "Available on quotation",
+        "description": "High-Grade Shampoo available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
         "asset": "assets/shampoo-premium.webp",
-        "asset_note": "User-provided packaging concept; artwork, pack dimensions, net quantity, formula and label claims require final validation before supply.",
+        "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
         "price": null,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
@@ -1795,8 +1796,8 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Supplier-listed concentrate family",
-        "note": "Subject to applicable manufacturing licence, testing and approved specification; quote only.",
+        "status": "Available on quotation",
+        "note": "Supply is subject to applicable licensing and final specification confirmation.",
         "quoteOnly": true
       },
       "backendSizes": [],
@@ -1808,5 +1809,10 @@ window.SHINEXTRA = {
       }
     }
   ],
-  "pricingNote": "Quotation only. Actual supplier inputs, specification, pack, freight and applicable tax must be confirmed before pricing or order acceptance."
+  "pricingNote": "Price on quotation — share quantity and city for best rates. Final specification, pack, freight and applicable tax are confirmed in your quotation before order acceptance.",
+  "payment": {
+    "enabled": false,
+    "gatewayApiUrl": "",
+    "provider": "upi-gateway"
+  }
 };
