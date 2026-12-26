@@ -1816,7 +1816,7 @@ window.SHINEXTRA = {
     "provider": "upi-gateway"
   },
   "supabase": {
-    "url": "",
-    "anonKey": ""
+    "url": "https://csklgnavasonxdubdnql.supabase.co",
+    "anonKey": "sb_publishable_xOkxRq0aCC_O6jcCUMtMGg_x8uMODn7"
   }
 };
