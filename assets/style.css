@@ -778,3 +778,23 @@ summary{font-weight:800}
 .order-product-title{font-family:Fraunces,Georgia,serif;font-size:34px;line-height:1.12;margin:0 0 6px;color:#0b3d2e}
 .order-more{font-weight:700;color:#0b3d2e;margin:0 0 14px}
 .order-preview,.order-confirm{border:1px solid rgba(184,134,11,.45);border-radius:18px;padding:22px;background:linear-gradient(180deg,#fffdf6,#fff)}
+
+/* Full audit 2026-12-27: overlap/overflow hardening (mobile) */
+html{overflow-x:hidden}
+img{height:auto}
+.sx-category{overflow:hidden}
+.sx-category-img{overflow:hidden}
+.sx-category-img img{max-height:100%}
+.sx-category-body{position:relative;z-index:1;background:#fff}
+.qty-stepper{flex-wrap:wrap;max-width:100%}
+.qty-stepper input{min-width:0}
+input,select,textarea{scroll-margin-top:96px}
+:focus-visible{outline:3px solid #b8860b;outline-offset:2px}
+@media(max-width:760px){
+  body{padding-bottom:76px}
+  .wa-float{bottom:calc(12px + env(safe-area-inset-bottom));max-width:calc(100vw - 24px)}
+  .quote-layout{padding-bottom:170px}
+  .consent{background:#f0f7ee;border:1px solid #cadcc8;border-radius:12px;padding:12px 14px;line-height:1.45}
+  .qty-stepper input{width:64px}
+  .basket-row{grid-template-columns:minmax(0,1fr) auto}
+}
