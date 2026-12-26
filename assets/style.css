@@ -772,3 +772,9 @@ summary{font-weight:800}
 .quote-summary .qty-stepper input{width:46px;min-width:0;text-align:center}
 .quote-summary .qty-btn{min-width:36px;width:36px;height:42px;padding:0;flex:none}
 .quote-summary .cart-field select{width:100%;min-width:0}
+
+/* Product-name order preview / confirmation */
+.order-eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:800;color:#b8860b;margin:0 0 6px}
+.order-product-title{font-family:Fraunces,Georgia,serif;font-size:34px;line-height:1.12;margin:0 0 6px;color:#0b3d2e}
+.order-more{font-weight:700;color:#0b3d2e;margin:0 0 14px}
+.order-preview,.order-confirm{border:1px solid rgba(184,134,11,.45);border-radius:18px;padding:22px;background:linear-gradient(180deg,#fffdf6,#fff)}
