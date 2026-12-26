@@ -1,7 +1,7 @@
 -- ShineXtra Admin Dashboard — Supabase setup (Phase A)
 -- Kaise chalaye: Supabase Dashboard -> SQL Editor -> ye pura file paste karke Run.
--- PEHLE neeche 'ADMIN_EMAIL_YAHAN_LIKHO@example.com' ko apne dashboard login
--- email se badal dein (sirf ek jagah hai, policies section mein).
+-- Admin login email shinextra.india@gmail.com pehle se set hai —
+-- bina kuch badle pura file paste karke Run kar dein.
 
 create extension if not exists pgcrypto;
 
@@ -70,13 +70,13 @@ create policy "website can create new orders"
 drop policy if exists "admin can read orders" on public.orders;
 create policy "admin can read orders"
   on public.orders for select to authenticated
-  using ((auth.jwt() ->> 'email') = 'ADMIN_EMAIL_YAHAN_LIKHO@example.com');
+  using ((auth.jwt() ->> 'email') = 'shinextra.india@gmail.com');
 
 drop policy if exists "admin can update orders" on public.orders;
 create policy "admin can update orders"
   on public.orders for update to authenticated
-  using ((auth.jwt() ->> 'email') = 'ADMIN_EMAIL_YAHAN_LIKHO@example.com')
-  with check ((auth.jwt() ->> 'email') = 'ADMIN_EMAIL_YAHAN_LIKHO@example.com');
+  using ((auth.jwt() ->> 'email') = 'shinextra.india@gmail.com')
+  with check ((auth.jwt() ->> 'email') = 'shinextra.india@gmail.com');
 
 -- Note: customer tracking ke liye anon SELECT jaan-boojh kar NAHI diya gaya
 -- (warna koi bhi saare customers ka data padh sakta). Tracking page abhi

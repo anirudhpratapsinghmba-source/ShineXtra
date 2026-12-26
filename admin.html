@@ -86,7 +86,7 @@ input,select,textarea{border:1px solid #B9CFC0;border-radius:10px;padding:11px 1
 <p class="muted" style="margin-top:18px">Naye orders apne aap har 30 second mein refresh hote hain. WhatsApp order wala raasta hamesha backup mein chalega.</p>
 </section>
 </main>
-<script src="data/catalog.js?v=dashboard-phase-a-20261227"></script>
+<script src="data/catalog.js?v=dashboard-connected-20261227"></script>
 <script>
 (function(){
 "use strict";
@@ -101,7 +101,7 @@ try{session=JSON.parse(localStorage.getItem("shinextra-admin-session")||"null")}
 function show(id){["setup-view","login-view","dash-view"].forEach(function(x){$(x).classList.toggle("hidden",x!==id)});$("top-actions").classList.toggle("hidden",id!=="dash-view")}
 function msg(html,cls){$("dash-msg").innerHTML=html?'<div class="'+(cls||"ok")+'">'+html+"</div>":""}
 function saveSession(s){session=s;try{s?localStorage.setItem("shinextra-admin-session",JSON.stringify(s)):localStorage.removeItem("shinextra-admin-session")}catch(e){}}
-function headers(auth){var h={"apikey":anon,"Content-Type":"application/json"};if(auth&&session&&session.access_token)h.Authorization="Bearer "+session.access_token;else h.Authorization="Bearer "+anon;return h}
+function headers(auth){var h={"apikey":anon,"Content-Type":"application/json"};if(auth&&session&&session.access_token)h.Authorization="Bearer "+session.access_token;return h}
 function api(path,opts){opts=opts||{};opts.headers=Object.assign(headers(true),opts.headers||{});return fetch(base+path,opts).then(function(r){
  if(r.status===401&&session&&session.refresh_token&&!opts._retried){return refresh().then(function(){opts._retried=true;return api(path,opts)})}
  return r.text().then(function(t){var data=null;try{data=t?JSON.parse(t):null}catch(e){}
