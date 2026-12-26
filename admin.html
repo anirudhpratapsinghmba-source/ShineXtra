@@ -1,1 +1,209 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Private quotation desk | ShineXtra</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;0,9..144,640;0,9..144,720;1,9..144,560;1,9..144,640&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/style.css"></head><body><main class="wrap" style="padding:56px 0;max-width:640px"><img src="assets/brand-logo.webp" alt="ShineXtra" style="width:180px"><div class="panel" style="margin-top:28px"><h1>Private quotation desk</h1><p>Authorized ShineXtra business account sign-in is required. Customer records are not part of this public catalogue.</p><a class="btn" href="https://shinextra-quotation-service.sacredmap16384.chatgpt.site/owner">Open secure owner desk</a><p style="margin-top:18px"><a href="index.html">Return to catalogue</a></p></div></main></body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>ShineXtra Admin Dashboard</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;0,9..144,640;1,9..144,560&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#0B3D2E;--forest2:#062A1F;--green:#146C4A;--gold:#C9A227;--gold2:#E7C766;--cream:#FAF6EC;--paper:#F7F9F6;--ink:#172C24;--muted:#52685E;--line:#DCE6DF;--red:#B3261E;--wa:#1FA855}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.12;margin:0 0 10px;color:var(--forest)}
+p{margin:0 0 12px;color:var(--muted)}button,input,select,textarea{font:inherit}
+.wrap{width:min(1180px,94%);margin:auto;padding:26px 0 60px}
+.top{background:linear-gradient(120deg,var(--forest2),var(--forest) 60%,#0E4A37);color:#fff;border-bottom:3px solid var(--gold)}
+.top .wrap{padding:22px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.top h1{color:#fff;font-size:clamp(1.7rem,4vw,2.6rem);margin:0}.top h1 em{color:var(--gold2)}
+.top p{color:#CFE3D6;margin:4px 0 0}.eyebrow{letter-spacing:.16em;font-size:.72rem;font-weight:800;text-transform:uppercase;color:var(--gold2)}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 10px 30px rgba(11,61,46,.07)}
+.center{max-width:560px;margin:44px auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--forest);color:#fff;border:1px solid var(--forest);border-radius:999px;font-weight:800;padding:11px 20px;cursor:pointer;min-height:46px;text-decoration:none}
+.btn:hover{background:var(--green)}.btn.gold{background:var(--gold);border-color:var(--gold);color:#241B02}
+.btn.outline{background:transparent;color:var(--forest);border-color:#9DB8A8}.btn.wa{background:var(--wa);border-color:var(--wa)}
+.btn.danger{background:transparent;color:var(--red);border-color:#E0B4B0}.btn.small{padding:7px 14px;min-height:38px;font-size:.88rem}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+label{display:grid;gap:6px;font-weight:700;font-size:.9rem;margin-bottom:14px}
+input,select,textarea{border:1px solid #B9CFC0;border-radius:10px;padding:11px 12px;background:#fff;color:var(--ink);width:100%}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0}
+.stat{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:14px;padding:16px}
+.stat b{display:block;font-size:1.9rem;color:var(--forest);font-family:Fraunces,Georgia,serif}.stat span{color:var(--muted);font-size:.85rem;font-weight:700}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0}
+.toolbar input{flex:1;min-width:200px}.chip{border:1px solid #9DB8A8;background:#fff;color:var(--forest);border-radius:999px;padding:8px 15px;font-weight:800;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--forest);color:#fff;border-color:var(--forest)}
+.orders{display:grid;gap:14px}.order{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;cursor:pointer;text-align:left;width:100%}
+.order:hover{border-color:var(--gold);box-shadow:0 8px 24px rgba(11,61,46,.09)}
+.order h3{font-size:1.45rem;margin:2px 0 4px}.order .meta{color:var(--muted);font-size:.92rem}
+.pill{display:inline-block;border-radius:999px;padding:3px 11px;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.p-new{background:#FCE8E6;color:var(--red)}.p-accepted{background:#FFF3CD;color:#7A5B00}.p-quotation_sent{background:#E2F2E4;color:#146C4A}
+.p-dispatched{background:#E1ECFB;color:#17457E}.p-delivered{background:var(--forest);color:#fff}.p-rejected{background:#EEE;color:#666}
+.detail{margin-top:20px}.detail h2{font-size:2rem}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.items{margin:0;padding-left:20px}.items li{margin:5px 0}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.total{font-size:1.25rem;font-weight:800;color:var(--forest)}
+.notice{background:var(--cream);border:1px solid #EAD9A8;border-radius:12px;padding:14px 16px;color:#5C4A08}
+.error{background:#FCE8E6;border:1px solid #E0B4B0;border-radius:12px;padding:12px 16px;color:var(--red);margin:12px 0}
+.ok{background:#E2F2E4;border:1px solid #A9D3B2;border-radius:12px;padding:12px 16px;color:#0E4A37;margin:12px 0}
+.empty{text-align:center;padding:44px 20px;border:1px dashed #B9CFC0;border-radius:16px;background:#fff}
+.muted{color:var(--muted);font-size:.9rem}.hidden{display:none!important}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}.order h3{font-size:1.25rem}}
+</style></head>
+<body>
+<header class="top"><div class="wrap">
+<div><div class="eyebrow">ShineXtra · Private</div><h1>Admin <em>Dashboard</em></h1><p>Orders dekho, accept karo, quotation bhejo — sab ek jagah.</p></div>
+<div id="top-actions" class="hidden"><button class="btn gold small" id="refresh-btn" type="button">↻ Refresh</button>
+<button class="btn outline small" id="logout-btn" type="button" style="color:#fff;border-color:#7FA893">Logout</button></div>
+</div></header>
+<main class="wrap">
+<section id="setup-view" class="card center hidden">
+<div class="eyebrow" style="color:var(--gold)">Ek chhota setup baaki hai</div>
+<h2>Dashboard taiyaar hai — bas order system jodna hai</h2>
+<p>Abhi orders WhatsApp par aa rahe hain, wo bilkul band nahi hoga. Dashboard chalu karne ke liye free Supabase account bana kar Project URL aur anon public key lagani hai.</p>
+<div class="notice"><strong>Password ya service_role key kabhi chat mein mat bhejna.</strong> Sirf Project URL + anon public key chahiye — setup guide mein step-by-step likha hai.</div>
+<p style="margin-top:16px"><a class="btn" href="index.html">Website par wapas jao</a></p>
+</section>
+
+<section id="login-view" class="card center hidden">
+<div class="eyebrow" style="color:var(--gold)">Sirf admin ke liye</div>
+<h2>Login karo</h2><p>Apna dashboard email aur password daalo.</p>
+<div id="login-error"></div>
+<form id="login-form"><label>Email<input id="login-email" type="email" autocomplete="username" required></label>
+<label>Password<input id="login-password" type="password" autocomplete="current-password" required></label>
+<button class="btn gold" id="login-btn" type="submit" style="width:100%">Dashboard kholo</button></form>
+</section>
+
+<section id="dash-view" class="hidden">
+<div class="stats">
+<div class="stat"><b id="stat-today">0</b><span>Aaj ke orders</span></div>
+<div class="stat"><b id="stat-new">0</b><span>Naye (pending)</span></div>
+<div class="stat"><b id="stat-accepted">0</b><span>Accepted</span></div>
+<div class="stat"><b id="stat-dispatched">0</b><span>Dispatched</span></div>
+</div>
+<div id="dash-msg"></div>
+<div class="toolbar" id="filters"></div>
+<div class="toolbar"><input id="search" type="search" placeholder="Product, customer, city ya mobile se dhundho…" aria-label="Orders search karo"></div>
+<div id="orders" class="orders"></div>
+<div id="detail"></div>
+<p class="muted" style="margin-top:18px">Naye orders apne aap har 30 second mein refresh hote hain. WhatsApp order wala raasta hamesha backup mein chalega.</p>
+</section>
+</main>
+<script src="data/catalog.js?v=dashboard-phase-a-20261227"></script>
+<script>
+(function(){
+"use strict";
+var cfg=(window.SHINEXTRA&&window.SHINEXTRA.supabase)||{};
+var base=String(cfg.url||"").replace(/\/+$/,""),anon=String(cfg.anonKey||"");
+var $=function(id){return document.getElementById(id)};
+var esc=function(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+var STATUSES=[["all","Sab"],["new","New"],["accepted","Accepted"],["quotation_sent","Quotation sent"],["dispatched","Dispatched"],["delivered","Delivered"],["rejected","Rejected"]];
+var LABEL={new:"New",accepted:"Accepted",quotation_sent:"Quotation sent",dispatched:"Dispatched",delivered:"Delivered",rejected:"Rejected"};
+var orders=[],filter="all",selectedId=null,session=null,pollTimer=null;
+try{session=JSON.parse(localStorage.getItem("shinextra-admin-session")||"null")}catch(e){session=null}
+function show(id){["setup-view","login-view","dash-view"].forEach(function(x){$(x).classList.toggle("hidden",x!==id)});$("top-actions").classList.toggle("hidden",id!=="dash-view")}
+function msg(html,cls){$("dash-msg").innerHTML=html?'<div class="'+(cls||"ok")+'">'+html+"</div>":""}
+function saveSession(s){session=s;try{s?localStorage.setItem("shinextra-admin-session",JSON.stringify(s)):localStorage.removeItem("shinextra-admin-session")}catch(e){}}
+function headers(auth){var h={"apikey":anon,"Content-Type":"application/json"};if(auth&&session&&session.access_token)h.Authorization="Bearer "+session.access_token;else h.Authorization="Bearer "+anon;return h}
+function api(path,opts){opts=opts||{};opts.headers=Object.assign(headers(true),opts.headers||{});return fetch(base+path,opts).then(function(r){
+ if(r.status===401&&session&&session.refresh_token&&!opts._retried){return refresh().then(function(){opts._retried=true;return api(path,opts)})}
+ return r.text().then(function(t){var data=null;try{data=t?JSON.parse(t):null}catch(e){}
+  if(!r.ok)throw new Error((data&&(data.message||data.msg||data.error_description||data.error))||("Request fail ("+r.status+")"));return data})})}
+function refresh(){return fetch(base+"/auth/v1/token?grant_type=refresh_token",{method:"POST",headers:headers(false),body:JSON.stringify({refresh_token:session.refresh_token})})
+ .then(function(r){if(!r.ok)throw new Error("Session khatm");return r.json()}).then(function(s){saveSession(s);return s})}
+function login(email,password){return fetch(base+"/auth/v1/token?grant_type=password",{method:"POST",headers:headers(false),body:JSON.stringify({email:email,password:password})})
+ .then(function(r){return r.json().catch(function(){return{}}).then(function(d){if(!r.ok)throw new Error(d.error_description||d.msg||d.message||"Login nahi hua — email/password check karo");return d})})
+ .then(function(s){saveSession(s);enterDash()})}
+function enterDash(){show("dash-view");renderFilters();loadOrders();clearInterval(pollTimer);pollTimer=setInterval(function(){loadOrders(true)},30000)}
+function loadOrders(silent){return api("/rest/v1/orders?select=*&order=created_at.desc&limit=200").then(function(rows){
+ orders=Array.isArray(rows)?rows:[];render();if(!silent)msg("");
+}).catch(function(e){if(!silent)msg("Orders load nahi hue: "+esc(e.message)+" — Refresh dabao, WhatsApp orders phir bhi aate rahenge.","error")})}
+function patchOrder(id,fields){fields.updated_at=new Date().toISOString();
+ return api("/rest/v1/orders?id=eq."+encodeURIComponent(id),{method:"PATCH",headers:{Prefer:"return=representation"},body:JSON.stringify(fields)})
+ .then(function(rows){var row=Array.isArray(rows)?rows[0]:null;
+  if(row){var i=orders.findIndex(function(o){return o.id===id});if(i>=0)orders[i]=row}
+  render();return row})}
+function istDay(d){return new Date(d).toLocaleDateString("en-CA",{timeZone:"Asia/Kolkata"})}
+function timeAgo(iso){var s=(Date.now()-new Date(iso).getTime())/1000;if(s<60)return"abhi abhi";if(s<3600)return Math.floor(s/60)+" minute pehle";
+ if(s<86400)return Math.floor(s/3600)+" ghante pehle";return new Date(iso).toLocaleString("en-IN",{timeZone:"Asia/Kolkata",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"})}
+function renderFilters(){$("filters").innerHTML=STATUSES.map(function(s){
+ return '<button type="button" class="chip" data-filter="'+s[0]+'" aria-pressed="'+(filter===s[0])+'">'+s[1]+"</button>"}).join("");
+ Array.prototype.forEach.call($("filters").querySelectorAll("[data-filter]"),function(b){b.onclick=function(){filter=b.dataset.filter;renderFilters();render()}})}
+function visible(){var q=$("search").value.trim().toLowerCase();
+ return orders.filter(function(o){if(filter!=="all"&&o.status!==filter)return false;
+  if(!q)return true;return [o.product_title,o.customer_name,o.city,o.phone,o.business].join(" ").toLowerCase().indexOf(q)>=0})}
+function render(){var today=istDay(new Date());
+ $("stat-today").textContent=orders.filter(function(o){return istDay(o.created_at)===today}).length;
+ $("stat-new").textContent=orders.filter(function(o){return o.status==="new"}).length;
+ $("stat-accepted").textContent=orders.filter(function(o){return o.status==="accepted"||o.status==="quotation_sent"}).length;
+ $("stat-dispatched").textContent=orders.filter(function(o){return o.status==="dispatched"}).length;
+ var list=visible();
+ $("orders").innerHTML=list.length?list.map(function(o){
+  return '<button type="button" class="order" data-order="'+esc(o.id)+'"><span class="pill p-'+esc(o.status)+'">'+esc(LABEL[o.status]||o.status)+'</span>'
+  +"<h3>"+esc(o.product_title||"ShineXtra order")+"</h3>"
+  +'<div class="meta">'+esc(o.customer_name||"")+(o.business?" · "+esc(o.business):"")+" · "+esc(o.city||"")+" · "+esc(timeAgo(o.created_at))+"</div></button>"}).join("")
+ :'<div class="empty"><h3>Yahan abhi koi order nahi</h3><p>Naya order aate hi yahan product naam ke saath dikhega.</p></div>';
+ Array.prototype.forEach.call($("orders").querySelectorAll("[data-order]"),function(b){b.onclick=function(){selectedId=b.dataset.order;renderDetail();$("detail").scrollIntoView({behavior:"smooth",block:"start"})}});
+ renderDetail()}
+function money(n){return "₹"+Number(n||0).toLocaleString("en-IN")}
+function waCustomer(o,text){var phone=String(o.phone||"").replace(/\D/g,"").slice(-10);
+ return "https://wa.me/91"+phone+"?text="+encodeURIComponent(text)}
+function itemLines(o){return (o.items||[]).map(function(i,n){return (n+1)+". "+i.name+" | "+i.size+" | Qty: "+i.qty})}
+function renderDetail(){var o=orders.find(function(x){return x.id===selectedId});
+ if(!o){$("detail").innerHTML="";return}
+ var price=o.quotation_price==null?"":o.quotation_price,delivery=o.delivery_charge==null?"":o.delivery_charge;
+ $("detail").innerHTML='<section class="card detail"><span class="pill p-'+esc(o.status)+'">'+esc(LABEL[o.status]||o.status)+"</span>"
+ +"<h2>"+esc(o.product_title||"ShineXtra order")+"</h2>"
+ +'<p class="muted">'+esc(timeAgo(o.created_at))+" · "+esc(o.buyer_type||"")+"</p>"
+ +'<div class="grid2"><div><h3>Products</h3><ul class="items">'
+ +(o.items||[]).map(function(i){return "<li><strong>"+esc(i.name)+"</strong> · "+esc(i.size)+" · Qty "+esc(i.qty)+"</li>"}).join("")+"</ul>"
+ +(o.notes?'<p><strong>Notes:</strong> '+esc(o.notes)+"</p>":"")+"</div>"
+ +"<div><h3>Customer</h3><p><strong>"+esc(o.customer_name||"")+"</strong>"+(o.business?"<br>"+esc(o.business):"")
+ +"<br>WhatsApp: +91 "+esc(String(o.phone||"").slice(-10))+(o.email?"<br>"+esc(o.email):"")
+ +"<br>"+esc(o.city||"")+(o.state?", "+esc(o.state):"")+" - "+esc(o.pin||"")
+ +(o.delivery_preference?"<br>Delivery: "+esc(o.delivery_preference):"")+"</p></div></div>"
+ +'<div class="actions">'
+ +(o.status==="new"?'<button class="btn gold" id="d-accept" type="button">✓ Accept order</button><button class="btn danger" id="d-reject" type="button">Reject</button>':"")
+ +(o.status==="quotation_sent"||o.status==="accepted"?'<button class="btn" id="d-dispatch" type="button">Mark dispatched</button>':"")
+ +(o.status==="dispatched"?'<button class="btn" id="d-deliver" type="button">Mark delivered</button>':"")
+ +"</div>"
+ +'<h3>Quotation bhejo</h3><div class="grid2"><label>Product price (₹)<input id="d-price" type="number" min="0" step="1" value="'+esc(price)+'" placeholder="e.g. 650"></label>'
+ +'<label>Delivery charge (₹)<input id="d-delivery" type="number" min="0" step="1" value="'+esc(delivery)+'" placeholder="0"></label></div>'
+ +'<label>Note (optional)<input id="d-note" type="text" value="'+esc(o.quotation_note||"")+'" placeholder="e.g. GST invoice ke saath"></label>'
+ +'<p class="total" id="d-total"></p>'
+ +'<div class="actions"><a class="btn wa" id="d-wa-quote" href="#" target="_blank" rel="noopener">WhatsApp par quotation bhejo</a>'
+ +'<a class="btn outline" id="d-wa-status" href="#" target="_blank" rel="noopener">Status update bhejo</a></div>'
+ +'<p class="muted">WhatsApp khulega, message taiyaar milega — sirf Send dabana hai.</p></section>';
+ function totals(){var p=Number($("d-price").value||0),d=Number($("d-delivery").value||0);
+  $("d-total").textContent=p>0?"Total: "+money(p+d)+" (price "+money(p)+" + delivery "+money(d)+")":"Price bharte hi total yahan dikhega";
+  var lines=["*ShineXtra Quotation — "+(o.product_title||"ShineXtra order")+"*",""].concat(itemLines(o))
+   .concat(["","Price: "+money(p),"Delivery: "+money(d),"*Total: "+money(p+d)+"*"]);
+  var note=$("d-note").value.trim();if(note)lines.push(note);
+  lines.push("","Quotation confirm karne ke liye isi WhatsApp par reply kar dijiye. Confirm hone par payment link bhej denge. — ShineXtra, Haridwar");
+  $("d-wa-quote").href=waCustomer(o,lines.join("\n"));
+  var statusText={new:"aapka order mil gaya hai, hum jald quotation bhej denge",accepted:"aapka order accept ho gaya hai, quotation jald bhej rahe hain",
+   quotation_sent:"aapka quotation bhej diya hai, confirm kar dijiye",dispatched:"aapka order dispatch ho gaya hai",
+   delivered:"aapka order deliver ho gaya hai, dhanyavaad!",rejected:"is order par hum abhi supply nahi kar payenge, maafi chahte hain"}[o.status]||"aapke order ka update hai";
+  $("d-wa-status").href=waCustomer(o,"Hello "+(o.customer_name||"")+", ShineXtra se update: *"+(o.product_title||"ShineXtra order")+"* — "+statusText+". — ShineXtra, Haridwar");
+  return{p:p,d:d,note:note}}
+ ["d-price","d-delivery","d-note"].forEach(function(id){$(id).addEventListener("input",totals)});totals();
+ function act(fields,okText){patchOrder(o.id,fields).then(function(){msg(okText)}).catch(function(e){msg("Save nahi hua: "+esc(e.message),"error")})}
+ var b;
+ if(b=$("d-accept"))b.onclick=function(){act({status:"accepted",accepted_at:new Date().toISOString()},"Order accept ho gaya ✓ Ab quotation price bhar ke WhatsApp par bhejo.")};
+ if(b=$("d-reject"))b.onclick=function(){if(confirm("Ye order reject kar dein?"))act({status:"rejected"},"Order reject kar diya.")};
+ if(b=$("d-dispatch"))b.onclick=function(){act({status:"dispatched",dispatched_at:new Date().toISOString()},"Dispatched mark ho gaya ✓ Customer ko status update bhej do.")};
+ if(b=$("d-deliver"))b.onclick=function(){act({status:"delivered",delivered_at:new Date().toISOString()},"Delivered mark ho gaya ✓")};
+ $("d-wa-quote").addEventListener("click",function(){var t=totals();if(t.p<=0){msg("Pehle quotation price bharo, phir bhejo.","error");return}
+  patchOrder(o.id,{status:"quotation_sent",quotation_price:t.p,delivery_charge:t.d,quotation_note:t.note||null,quotation_sent_at:new Date().toISOString()})
+  .then(function(){msg("Quotation save ho gaya ✓ WhatsApp mein Send dabana mat bhoolna.")})
+  .catch(function(e){msg("Quotation save nahi hua: "+esc(e.message),"error")})})}
+$("search").addEventListener("input",render);
+$("refresh-btn").onclick=function(){loadOrders().then(function(){msg("Orders refresh ho gaye ✓")})};
+$("logout-btn").onclick=function(){clearInterval(pollTimer);saveSession(null);orders=[];selectedId=null;show("login-view")};
+$("login-form").addEventListener("submit",function(ev){ev.preventDefault();$("login-error").innerHTML="";
+ $("login-btn").disabled=true;$("login-btn").textContent="Login ho raha hai…";
+ login($("login-email").value.trim(),$("login-password").value)
+ .catch(function(e){$("login-error").innerHTML='<div class="error">'+esc(e.message)+"</div>"})
+ .then(function(){$("login-btn").disabled=false;$("login-btn").textContent="Dashboard kholo"})});
+if(!base||!anon){show("setup-view")}
+else if(session&&session.access_token){enterDash()}
+else{show("login-view")}
+})();
+</script></body></html>

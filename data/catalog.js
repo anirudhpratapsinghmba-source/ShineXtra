@@ -1,4 +1,4 @@
-// ShineXtra catalogue/config. Payment gateway: secret keys must live on the backend server only, never in this GitHub Pages frontend. The Pay button stays disabled until payment.gatewayApiUrl is set and backend payment verification/webhook is live.
+// ShineXtra catalogue/config. Payment gateway: secret keys must live on the backend server only, never in this GitHub Pages frontend. The Pay button stays disabled until payment.gatewayApiUrl is set and backend payment verification/webhook is live. Supabase: only Project URL + anon public key here (RLS-protected); service_role key and passwords must NEVER be added.
 window.SHINEXTRA = {
   "brand": "ShineXtra",
   "tagline": "Har Safai Mein Extra Shine",
@@ -1814,5 +1814,9 @@ window.SHINEXTRA = {
     "enabled": false,
     "gatewayApiUrl": "",
     "provider": "upi-gateway"
+  },
+  "supabase": {
+    "url": "",
+    "anonKey": ""
   }
 };
