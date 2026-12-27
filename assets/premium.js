@@ -6,7 +6,7 @@ const toast=m=>{let t=document.querySelector(".sx-toast");if(!t){t=document.crea
 const base=location.pathname.includes("/products/")?"../":"";
 /* offer bar honest */
 const bar=document.createElement("div");bar.className="sx-offerbar";
-bar.innerHTML='Bulk & institutional orders par written quotation &nbsp;·&nbsp; Cash on Delivery available &nbsp;·&nbsp; <a href="https://wa.me/'+WA+'?text='+encodeURIComponent("Namaste ShineXtra, mujhe quotation chahiye")+'" target="_blank" rel="noopener">WhatsApp par quotation lein</a>';
+bar.innerHTML='Bulk & institutional orders par written quotation &nbsp;·&nbsp; <a href="https://wa.me/'+WA+'?text='+encodeURIComponent("Namaste ShineXtra, mujhe quotation chahiye")+'" target="_blank" rel="noopener">WhatsApp par quotation lein</a>';
 document.body.prepend(bar);
 /* reveal */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("sx-in");io.unobserve(e.target)}}),{threshold:.12});
