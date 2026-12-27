@@ -1,7 +1,7 @@
 // ShineXtra catalogue/config. Payment gateway: secret keys must live on the backend server only, never in this GitHub Pages frontend. The Pay button stays disabled until payment.gatewayApiUrl is set and backend payment verification/webhook is live. Supabase: only Project URL + anon public key here (RLS-protected); service_role key and passwords must NEVER be added.
 window.SHINEXTRA = {
   "brand": "ShineXtra",
-  "tagline": "Har Safai Mein Extra Shine",
+  "tagline": "Extra Shine in Every Clean",
   "location": "Haridwar, Uttarakhand, India",
   "email": "shinextra.india@gmail.com",
   "whatsapp": "917983558954",
@@ -15,7 +15,7 @@ window.SHINEXTRA = {
   "institutionalText": "Planning cleaning supply for hotels, schools, hospitals, offices, factories, ashrams or car-care businesses? Tell us your requirements. Suitability and availability will be confirmed before supply.",
   "dealerText": "We welcome expressions of interest from retailers, wholesalers and distributors. Territory, pricing, minimum order, payment and supply terms will be agreed separately.",
   "contactText": "Retail, institutional and dealership enquiries are welcome. Call or WhatsApp +91 79835 58954, email shinextra.india@gmail.com, or send the enquiry form.",
-  "footerText": "Cleaning essentials for homes, businesses and institutions — from Haridwar. Har Safai Mein Extra Shine.",
+  "footerText": "Cleaning essentials for homes, businesses and institutions — from Haridwar. Extra Shine in Every Clean.",
   "products": [
     {
       "id": "floor-cleaner",
@@ -34,7 +34,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 69,
       "image": "assets/pack-floor-cleaner-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 89,
         "500 ml": 120,
@@ -109,7 +109,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 79,
       "image": "assets/pack-toilet-cleaner-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 65,
         "500 ml": 120,
@@ -188,7 +188,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 59,
       "image": "assets/pack-white-phenyl-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 79,
         "500 ml": 89,
@@ -263,7 +263,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 89,
       "image": "assets/pack-dishwash-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 65,
         "500 ml": 120,
@@ -342,7 +342,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 119,
       "image": "assets/pack-handwash-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 129,
         "500 ml": 179,
@@ -421,7 +421,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 79,
       "image": "assets/pack-glass-cleaner-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 75,
         "500 ml": 120,
@@ -498,7 +498,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 99,
       "image": "assets/pack-multi-cleaner-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 99,
         "500 ml": 149,
@@ -577,7 +577,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 119,
       "image": "assets/pack-car-shampoo-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 119,
         "500 ml": 179,
@@ -654,7 +654,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 69,
       "image": "assets/pack-black-phenyl-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 89,
         "500 ml": 99,
@@ -731,7 +731,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 89,
       "image": "assets/pack-bathroom-cleaner-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 99,
         "500 ml": 120,
@@ -808,7 +808,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 79,
       "image": "assets/pack-kitchen-cleaner-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 99,
         "500 ml": 119,
@@ -885,7 +885,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 99,
       "image": "assets/pack-cotton-detergent-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 99,
         "500 ml": 149,
@@ -960,7 +960,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 99,
       "image": "assets/pack-wool-detergent-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 99,
         "500 ml": 149,
@@ -1037,7 +1037,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 99,
       "image": "assets/pack-baby-laundry-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 99,
         "500 ml": 149,
@@ -1112,7 +1112,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 69,
       "image": "assets/pack-fabric-whitener-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 89,
         "500 ml": 99,
@@ -1189,7 +1189,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 129,
       "image": "assets/pack-fabric-conditioner-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 129,
         "500 ml": 199,
@@ -1266,7 +1266,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 119,
       "image": "assets/pack-metal-cleaner-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 119,
         "500 ml": 179,
@@ -1343,7 +1343,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 59,
       "image": "assets/pack-windshield-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 79,
         "500 ml": 89,
@@ -1420,7 +1420,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 299,
       "image": "assets/pack-room-freshener-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 279,
         "500 ml": 449,
@@ -1495,7 +1495,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 349,
       "image": "assets/pack-premium-freshener-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 299,
         "500 ml": 499,
@@ -1570,7 +1570,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 79,
       "image": "assets/pack-industrial-cleaner-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 99,
         "500 ml": 119,
@@ -1645,7 +1645,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 119,
       "image": "assets/pack-hotel-bodywash-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 119,
         "500 ml": 179,
@@ -1720,7 +1720,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 119,
       "image": "assets/pack-hotel-shampoo-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 119,
         "500 ml": 179,
@@ -1795,7 +1795,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 229,
       "image": "assets/pack-room-freshener-nonalcohol-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 229,
         "500 ml": 349,
@@ -1863,7 +1863,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 279,
       "image": "assets/pack-premium-freshener-nonalcohol-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 249,
         "500 ml": 399,
@@ -1931,7 +1931,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 119,
       "image": "assets/pack-bodywash-premium-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 119,
         "500 ml": 179,
@@ -1999,7 +1999,7 @@ window.SHINEXTRA = {
       "status": "Ready to order",
       "price": 119,
       "image": "assets/pack-shampoo-premium-500ml.webp",
-      "development": "Bulk / institutional quantity par special quotation milega.",
+      "development": "Special quotations are available for bulk / institutional quantities.",
       "mrpBySize": {
         "250 ml": 119,
         "500 ml": 179,

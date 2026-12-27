@@ -1,7 +1,7 @@
 -- ShineXtra Admin Dashboard — Supabase setup (Phase A)
--- Kaise chalaye: Supabase Dashboard -> SQL Editor -> ye pura file paste karke Run.
--- Admin login email shinextra.india@gmail.com pehle se set hai —
--- bina kuch badle pura file paste karke Run kar dein.
+-- How to run: Supabase Dashboard -> SQL Editor -> paste this entire file and click Run.
+-- The admin login email shinextra.india@gmail.com is already set —
+-- paste the entire file and click Run without changing anything.
 
 create extension if not exists pgcrypto;
 
@@ -51,8 +51,8 @@ create trigger orders_set_updated_at
   before update on public.orders
   for each row execute function public.set_orders_updated_at();
 
--- Security: RLS ON. Website (anon) sirf naya order INSERT kar sakti hai,
--- orders padh/update/delete bilkul nahi kar sakti.
+-- Security: RLS ON. The website (anon) can only INSERT a new order,
+-- it cannot read, update or delete orders at all.
 alter table public.orders enable row level security;
 
 revoke all on public.orders from anon;
@@ -65,8 +65,8 @@ create policy "website can create new orders"
   on public.orders for insert to anon
   with check (status = 'new' and quotation_price is null and delivery_charge is null);
 
--- Sirf admin email wala login orders dekh aur update kar sakta hai.
--- >>> YAHAN apna dashboard login email likhein <<<
+-- Only the admin-email login can view and update orders.
+-- >>> ENTER your dashboard login email HERE <<<
 drop policy if exists "admin can read orders" on public.orders;
 create policy "admin can read orders"
   on public.orders for select to authenticated
@@ -78,10 +78,10 @@ create policy "admin can update orders"
   using ((auth.jwt() ->> 'email') = 'shinextra.india@gmail.com')
   with check ((auth.jwt() ->> 'email') = 'shinextra.india@gmail.com');
 
--- Note: customer tracking ke liye anon SELECT jaan-boojh kar NAHI diya gaya
--- (warna koi bhi saare customers ka data padh sakta). Tracking page abhi
--- device par saved order + WhatsApp status se chalta hai. Live tracking
--- Phase B mein ek safe RPC (product + mobile match) se aayega.
+-- Note: anon SELECT is deliberately NOT granted for customer tracking
+-- (otherwise anyone could read all customer data). The tracking page currently
+-- works from the order saved on the device + WhatsApp status. Live tracking
+-- will come in Phase B through a safe RPC (product + mobile match).
 
 -- Phase B migration (run once): payment method + address + safe tracking RPC
 alter table public.orders add column if not exists payment_method text
