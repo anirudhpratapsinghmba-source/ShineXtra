@@ -1,7 +1,7 @@
 // ShineXtra catalogue/config. Payment gateway: secret keys must live on the backend server only, never in this GitHub Pages frontend. The Pay button stays disabled until payment.gatewayApiUrl is set and backend payment verification/webhook is live. Supabase: only Project URL + anon public key here (RLS-protected); service_role key and passwords must NEVER be added.
 window.SHINEXTRA = {
   "brand": "ShineXtra",
-  "tagline": "Extra Shine in Every Clean",
+  "tagline": "Har Safai Mein Extra Shine",
   "location": "Haridwar, Uttarakhand, India",
   "email": "shinextra.india@gmail.com",
   "whatsapp": "917983558954",
@@ -15,7 +15,7 @@ window.SHINEXTRA = {
   "institutionalText": "Planning cleaning supply for hotels, schools, hospitals, offices, factories, ashrams or car-care businesses? Tell us your requirements. Suitability and availability will be confirmed before supply.",
   "dealerText": "We welcome expressions of interest from retailers, wholesalers and distributors. Territory, pricing, minimum order, payment and supply terms will be agreed separately.",
   "contactText": "Retail, institutional and dealership enquiries are welcome. Call or WhatsApp +91 79835 58954, email shinextra.india@gmail.com, or send the enquiry form.",
-  "footerText": "Cleaning essentials for homes, businesses and institutions — from Haridwar. Extra Shine in Every Clean.",
+  "footerText": "Cleaning essentials for homes, businesses and institutions — from Haridwar. Har Safai Mein Extra Shine.",
   "products": [
     {
       "id": "floor-cleaner",
