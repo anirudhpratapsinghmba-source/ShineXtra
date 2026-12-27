@@ -1,4 +1,4 @@
-# ShineXtra — Extra Shine in Every Clean
+# ShineXtra — Har Safai Mein Extra Shine
 
 A responsive, pre-launch quotation storefront for 27 cleaning-product families. The public catalogue is not a stock or price guarantee.
 
