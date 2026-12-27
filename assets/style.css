@@ -798,3 +798,17 @@ input,select,textarea{scroll-margin-top:96px}
   .qty-stepper input{width:64px}
   .basket-row{grid-template-columns:minmax(0,1fr) auto}
 }
+
+/* Amazon-style order flow */
+.pay-methods{display:grid;gap:12px;margin:12px 0}
+.pay-card{display:flex;gap:12px;align-items:flex-start;border:2px solid #DCE6DF;border-radius:14px;padding:16px;cursor:pointer;background:#fff}
+.pay-card:has(input:checked){border-color:#0B3D2E;background:#F2F8F3;box-shadow:0 6px 18px rgba(11,61,46,.10)}
+.pay-card input{width:22px;height:22px;margin-top:2px;accent-color:#0B3D2E}
+.pay-card strong{display:block;font-size:1.05rem;color:#0B3D2E}
+.pay-card small{display:block;color:#52685E;margin-top:4px;line-height:1.45}
+.confirm-items{display:grid;gap:12px;margin:16px 0}
+.confirm-item{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid #DCE6DF;border-radius:14px;padding:12px}
+.confirm-item img{width:72px;height:72px;object-fit:cover;border-radius:10px}
+.confirm-meta{background:#FAF6EC;border:1px solid #EAD9A8;border-radius:14px;padding:14px 16px;margin:12px 0}
+.confirm-steps{background:#F2F8F3;border-radius:14px;padding:14px 18px;margin:12px 0}
+@media print{header,footer,.wa-float,.sticky-cta{display:none!important}.order-confirm{box-shadow:none}}
