@@ -31,23 +31,27 @@ window.SHINEXTRA = {
       "description": "Hard-surface cleaner for washable surfaces. Surface suitability is confirmed in your quotation before supply.",
       "phase": 1,
       "color": "#168c6b",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 69,
       "image": "assets/pack-floor-cleaner-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "1 L": null,
-        "5 L": null
+        "250 ml": 89,
+        "500 ml": 120,
+        "1 L": 199,
+        "5 L": 699
       },
       "discountBySize": {
-        "1 L": 0,
-        "5 L": 0
+        "250 ml": 33.71,
+        "500 ml": 42.5,
+        "1 L": 40.2,
+        "5 L": 42.92
       },
       "spec": {
         "id": "floor-cleaner",
         "name": "Hard Surface Cleaner",
         "category": "Home & surfaces",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Hard-surface cleaner for washable surfaces. Surface suitability is confirmed in your quotation before supply.",
         "planned_sizes": [
           "1 L",
@@ -56,7 +60,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Pour bottle / bulk container",
         "asset": "assets/floor-cleaner.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 69,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -67,7 +71,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -80,6 +84,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-floor-cleaner-500ml.webp",
         "1 L": "assets/pack-floor-cleaner-1l.webp",
         "5 L": "assets/pack-floor-cleaner-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 59,
+        "500 ml": 69,
+        "1 L": 119,
+        "5 L": 399
       }
     },
     {
@@ -96,27 +106,27 @@ window.SHINEXTRA = {
       "description": "For routine cleaning of compatible toilet bowls.",
       "phase": 1,
       "color": "#245ca9",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 79,
       "image": "assets/pack-toilet-cleaner-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "250 ml": null,
-        "500 ml": null,
-        "1 L": null,
-        "5 L": null
+        "250 ml": 65,
+        "500 ml": 120,
+        "1 L": 220,
+        "5 L": 799
       },
       "discountBySize": {
-        "250 ml": 0,
-        "500 ml": 0,
-        "1 L": 0,
-        "5 L": 0
+        "250 ml": 24.62,
+        "500 ml": 34.17,
+        "1 L": 41.36,
+        "5 L": 43.8
       },
       "spec": {
         "id": "toilet-cleaner",
         "name": "Toilet Bowl Cleaner",
         "category": "Home & surfaces",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "For routine cleaning of compatible toilet bowls.",
         "planned_sizes": [
           "250 ml",
@@ -127,7 +137,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Toilet-cleaner bottle / bulk format",
         "asset": "assets/toilet-cleaner.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 79,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -138,7 +148,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -153,6 +163,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-toilet-cleaner-500ml.webp",
         "1 L": "assets/pack-toilet-cleaner-1l.webp",
         "5 L": "assets/pack-toilet-cleaner-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 49,
+        "500 ml": 79,
+        "1 L": 129,
+        "5 L": 449
       }
     },
     {
@@ -169,23 +185,27 @@ window.SHINEXTRA = {
       "description": "A traditional white floor-cleaning liquid for suitable washable surfaces.",
       "phase": 1,
       "color": "#52a39a",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 59,
       "image": "assets/pack-white-phenyl-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "1 L": null,
-        "5 L": null
+        "250 ml": 79,
+        "500 ml": 89,
+        "1 L": 120,
+        "5 L": 349
       },
       "discountBySize": {
-        "1 L": 0,
-        "5 L": 0
+        "250 ml": 37.97,
+        "500 ml": 33.71,
+        "1 L": 34.17,
+        "5 L": 20.06
       },
       "spec": {
         "id": "white-phenyl",
         "name": "White Phenyl Floor Cleaner",
         "category": "Home & surfaces",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "A traditional white floor-cleaning liquid for suitable washable surfaces.",
         "planned_sizes": [
           "1 L",
@@ -194,7 +214,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/white-phenyl.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 59,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -205,7 +225,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -218,6 +238,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-white-phenyl-500ml.webp",
         "1 L": "assets/pack-white-phenyl-1l.webp",
         "5 L": "assets/pack-white-phenyl-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 49,
+        "500 ml": 59,
+        "1 L": 79,
+        "5 L": 279
       }
     },
     {
@@ -234,27 +260,27 @@ window.SHINEXTRA = {
       "description": "Dishwash gel for kitchen cleaning. Fragrance and final specification are confirmed in your quotation.",
       "phase": 1,
       "color": "#b5a226",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 89,
       "image": "assets/pack-dishwash-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "250 ml": null,
-        "500 ml": null,
-        "1 L": null,
-        "5 L": null
+        "250 ml": 65,
+        "500 ml": 120,
+        "1 L": 249,
+        "5 L": 899
       },
       "discountBySize": {
-        "250 ml": 0,
-        "500 ml": 0,
-        "1 L": 0,
-        "5 L": 0
+        "250 ml": 24.62,
+        "500 ml": 25.83,
+        "1 L": 32.13,
+        "5 L": 22.25
       },
       "spec": {
         "id": "dishwash",
         "name": "Dishwash Gel",
         "category": "Kitchen",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Dishwash gel for kitchen cleaning. Fragrance and final specification are confirmed in your quotation.",
         "planned_sizes": [
           "250 ml",
@@ -265,7 +291,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/dishwash.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 89,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -276,7 +302,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -291,6 +317,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-dishwash-500ml.webp",
         "1 L": "assets/pack-dishwash-1l.webp",
         "5 L": "assets/pack-dishwash-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 49,
+        "500 ml": 89,
+        "1 L": 169,
+        "5 L": 699
       }
     },
     {
@@ -307,27 +339,27 @@ window.SHINEXTRA = {
       "description": "Liquid Handwash available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
       "phase": 1,
       "color": "#ba7193",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 119,
       "image": "assets/pack-handwash-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "250 ml": null,
-        "500 ml": null,
-        "1 L": null,
-        "5 L": null
+        "250 ml": 129,
+        "500 ml": 179,
+        "1 L": 279,
+        "5 L": 1079
       },
       "discountBySize": {
-        "250 ml": 0,
-        "500 ml": 0,
-        "1 L": 0,
-        "5 L": 0
+        "250 ml": 31.01,
+        "500 ml": 33.52,
+        "1 L": 35.84,
+        "5 L": 35.22
       },
       "spec": {
         "id": "handwash",
         "name": "Liquid Handwash",
         "category": "Personal care",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Liquid Handwash available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
         "planned_sizes": [
           "250 ml",
@@ -338,7 +370,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Pump / refill format",
         "asset": "assets/handwash.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 119,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -349,7 +381,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Supply is subject to applicable licensing and final specification confirmation.",
         "quoteOnly": true
       },
@@ -364,6 +396,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-handwash-500ml.webp",
         "1 L": "assets/pack-handwash-1l.webp",
         "5 L": "assets/pack-handwash-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 89,
+        "500 ml": 119,
+        "1 L": 179,
+        "5 L": 699
       }
     },
     {
@@ -380,25 +418,27 @@ window.SHINEXTRA = {
       "description": "For cleaning compatible glass and mirrors.",
       "phase": 1,
       "color": "#239ec9",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 79,
       "image": "assets/pack-glass-cleaner-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "250 ml": null,
-        "500 ml": null,
-        "5 L": null
+        "250 ml": 75,
+        "500 ml": 120,
+        "1 L": 129,
+        "5 L": 399
       },
       "discountBySize": {
-        "250 ml": 0,
-        "500 ml": 0,
-        "5 L": 0
+        "250 ml": 34.67,
+        "500 ml": 34.17,
+        "1 L": 31.01,
+        "5 L": 42.61
       },
       "spec": {
         "id": "glass-cleaner",
         "name": "Crystal Glass Cleaner",
         "category": "Home & surfaces",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "For cleaning compatible glass and mirrors.",
         "planned_sizes": [
           "250 ml",
@@ -408,7 +448,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Trigger spray / refill format",
         "asset": "assets/glass-cleaner.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 79,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -419,7 +459,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -433,6 +473,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-glass-cleaner-500ml.webp",
         "1 L": "assets/pack-glass-cleaner-1l.webp",
         "5 L": "assets/pack-glass-cleaner-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 49,
+        "500 ml": 79,
+        "1 L": 89,
+        "5 L": 229
       }
     },
     {
@@ -449,27 +495,27 @@ window.SHINEXTRA = {
       "description": "For routine cleaning of compatible washable surfaces.",
       "phase": 1,
       "color": "#558e48",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 99,
       "image": "assets/pack-multi-cleaner-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "500 ml": null,
-        "800 ml": null,
-        "1 L": null,
-        "5 L": null
+        "250 ml": 99,
+        "500 ml": 149,
+        "1 L": 229,
+        "5 L": 799
       },
       "discountBySize": {
-        "500 ml": 0,
-        "800 ml": 0,
-        "1 L": 0,
-        "5 L": 0
+        "250 ml": 30.3,
+        "500 ml": 33.56,
+        "1 L": 34.93,
+        "5 L": 25.03
       },
       "spec": {
         "id": "multi-cleaner",
         "name": "Non-Acidic Multipurpose Cleaner",
         "category": "Home & surfaces",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "For routine cleaning of compatible washable surfaces.",
         "planned_sizes": [
           "500 ml",
@@ -480,7 +526,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Trigger spray / refill format",
         "asset": "assets/multi-cleaner.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 99,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -491,7 +537,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -506,6 +552,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-multi-cleaner-500ml.webp",
         "1 L": "assets/pack-multi-cleaner-1l.webp",
         "5 L": "assets/pack-multi-cleaner-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 69,
+        "500 ml": 99,
+        "1 L": 149,
+        "5 L": 599
       }
     },
     {
@@ -522,25 +574,27 @@ window.SHINEXTRA = {
       "description": "For routine exterior washing of compatible automotive finishes.",
       "phase": 1,
       "color": "#426cc0",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 119,
       "image": "assets/pack-car-shampoo-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "500 ml": null,
-        "1 L": null,
-        "5 L": null
+        "250 ml": 119,
+        "500 ml": 179,
+        "1 L": 249,
+        "5 L": 999
       },
       "discountBySize": {
-        "500 ml": 0,
-        "1 L": 0,
-        "5 L": 0
+        "250 ml": 33.61,
+        "500 ml": 33.52,
+        "1 L": 32.13,
+        "5 L": 30.03
       },
       "spec": {
         "id": "car-shampoo",
         "name": "Auto Shine Car Shampoo",
         "category": "Automobile",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "For routine exterior washing of compatible automotive finishes.",
         "planned_sizes": [
           "500 ml",
@@ -550,7 +604,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/car-shampoo.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 119,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -561,7 +615,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -575,6 +629,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-car-shampoo-500ml.webp",
         "1 L": "assets/pack-car-shampoo-1l.webp",
         "5 L": "assets/pack-car-shampoo-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 79,
+        "500 ml": 119,
+        "1 L": 169,
+        "5 L": 699
       }
     },
     {
@@ -591,25 +651,27 @@ window.SHINEXTRA = {
       "description": "Traditional black phenyl cleaner. Compatibility and precautions are confirmed with your quotation.",
       "phase": 2,
       "color": "#62554d",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 69,
       "image": "assets/pack-black-phenyl-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "450 ml": null,
-        "1 L": null,
-        "5 L": null
+        "250 ml": 89,
+        "500 ml": 99,
+        "1 L": 149,
+        "5 L": 599
       },
       "discountBySize": {
-        "450 ml": 0,
-        "1 L": 0,
-        "5 L": 0
+        "250 ml": 33.71,
+        "500 ml": 30.3,
+        "1 L": 33.56,
+        "5 L": 41.74
       },
       "spec": {
         "id": "black-phenyl",
         "name": "Black Phenyl Floor Cleaner",
         "category": "Home & surfaces",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Traditional black phenyl cleaner. Compatibility and precautions are confirmed with your quotation.",
         "planned_sizes": [
           "450 ml",
@@ -619,7 +681,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/black-phenyl.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 69,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -630,7 +692,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -644,6 +706,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-black-phenyl-500ml.webp",
         "1 L": "assets/pack-black-phenyl-1l.webp",
         "5 L": "assets/pack-black-phenyl-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 59,
+        "500 ml": 69,
+        "1 L": 99,
+        "5 L": 349
       }
     },
     {
@@ -660,25 +728,27 @@ window.SHINEXTRA = {
       "description": "For compatible bathroom surfaces and tiles.",
       "phase": 2,
       "color": "#7566b5",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 89,
       "image": "assets/pack-bathroom-cleaner-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "500 ml": null,
-        "1 L": null,
-        "5 L": null
+        "250 ml": 99,
+        "500 ml": 120,
+        "1 L": 199,
+        "5 L": 879
       },
       "discountBySize": {
-        "500 ml": 0,
-        "1 L": 0,
-        "5 L": 0
+        "250 ml": 30.3,
+        "500 ml": 25.83,
+        "1 L": 35.18,
+        "5 L": 43.23
       },
       "spec": {
         "id": "bathroom-cleaner",
         "name": "Bathroom & Tile Cleaner",
         "category": "Home & surfaces",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "For compatible bathroom surfaces and tiles.",
         "planned_sizes": [
           "500 ml",
@@ -688,7 +758,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Trigger spray / refill format",
         "asset": "assets/bathroom-cleaner.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 89,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -699,7 +769,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -713,6 +783,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-bathroom-cleaner-500ml.webp",
         "1 L": "assets/pack-bathroom-cleaner-1l.webp",
         "5 L": "assets/pack-bathroom-cleaner-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 69,
+        "500 ml": 89,
+        "1 L": 129,
+        "5 L": 499
       }
     },
     {
@@ -729,25 +805,27 @@ window.SHINEXTRA = {
       "description": "For routine cleaning of compatible kitchen surfaces.",
       "phase": 2,
       "color": "#e09836",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 79,
       "image": "assets/pack-kitchen-cleaner-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "500 ml": null,
-        "1 L": null,
-        "5 L": null
+        "250 ml": 99,
+        "500 ml": 119,
+        "1 L": 179,
+        "5 L": 699
       },
       "discountBySize": {
-        "500 ml": 0,
-        "1 L": 0,
-        "5 L": 0
+        "250 ml": 30.3,
+        "500 ml": 33.61,
+        "1 L": 33.52,
+        "5 L": 35.77
       },
       "spec": {
         "id": "kitchen-cleaner",
         "name": "Kitchen Surface Cleaner",
         "category": "Kitchen",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "For routine cleaning of compatible kitchen surfaces.",
         "planned_sizes": [
           "500 ml",
@@ -757,7 +835,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Trigger spray / refill format",
         "asset": "assets/kitchen-cleaner.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 79,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -768,7 +846,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -782,6 +860,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-kitchen-cleaner-500ml.webp",
         "1 L": "assets/pack-kitchen-cleaner-1l.webp",
         "5 L": "assets/pack-kitchen-cleaner-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 69,
+        "500 ml": 79,
+        "1 L": 119,
+        "5 L": 449
       }
     },
     {
@@ -798,23 +882,27 @@ window.SHINEXTRA = {
       "description": "For compatible cotton and polyester laundry.",
       "phase": 2,
       "color": "#4c78cb",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 99,
       "image": "assets/pack-cotton-detergent-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "1 L": null,
-        "5 L": null
+        "250 ml": 99,
+        "500 ml": 149,
+        "1 L": 189,
+        "5 L": 999
       },
       "discountBySize": {
-        "1 L": 0,
-        "5 L": 0
+        "250 ml": 30.3,
+        "500 ml": 33.56,
+        "1 L": 26.46,
+        "5 L": 45.05
       },
       "spec": {
         "id": "cotton-detergent",
         "name": "Cotton Liquid Detergent",
         "category": "Laundry",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "For compatible cotton and polyester laundry.",
         "planned_sizes": [
           "1 L",
@@ -823,7 +911,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/cotton-detergent.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 99,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -834,7 +922,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -847,6 +935,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-cotton-detergent-500ml.webp",
         "1 L": "assets/pack-cotton-detergent-1l.webp",
         "5 L": "assets/pack-cotton-detergent-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 69,
+        "500 ml": 99,
+        "1 L": 139,
+        "5 L": 549
       }
     },
     {
@@ -863,25 +957,27 @@ window.SHINEXTRA = {
       "description": "For compatible wool and delicate fabrics; follow garment care labels.",
       "phase": 2,
       "color": "#9f76b6",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 99,
       "image": "assets/pack-wool-detergent-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "500 ml": null,
-        "1 L": null,
-        "5 L": null
+        "250 ml": 99,
+        "500 ml": 149,
+        "1 L": 189,
+        "5 L": 999
       },
       "discountBySize": {
-        "500 ml": 0,
-        "1 L": 0,
-        "5 L": 0
+        "250 ml": 30.3,
+        "500 ml": 33.56,
+        "1 L": 26.46,
+        "5 L": 45.05
       },
       "spec": {
         "id": "wool-detergent",
         "name": "Woollen Liquid Detergent",
         "category": "Laundry",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "For compatible wool and delicate fabrics; follow garment care labels.",
         "planned_sizes": [
           "500 ml",
@@ -891,7 +987,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/wool-detergent.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 99,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -902,7 +998,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -916,6 +1012,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-wool-detergent-500ml.webp",
         "1 L": "assets/pack-wool-detergent-1l.webp",
         "5 L": "assets/pack-wool-detergent-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 69,
+        "500 ml": 99,
+        "1 L": 139,
+        "5 L": 549
       }
     },
     {
@@ -932,23 +1034,27 @@ window.SHINEXTRA = {
       "description": "Liquid detergent for baby laundry. Suitability and final specification are confirmed in your quotation before supply.",
       "phase": 3,
       "color": "#dc9c9d",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 99,
       "image": "assets/pack-baby-laundry-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "500 ml": null,
-        "1 L": null
+        "250 ml": 99,
+        "500 ml": 149,
+        "1 L": 229,
+        "5 L": 899
       },
       "discountBySize": {
-        "500 ml": 0,
-        "1 L": 0
+        "250 ml": 30.3,
+        "500 ml": 33.56,
+        "1 L": 34.93,
+        "5 L": 33.37
       },
       "spec": {
         "id": "baby-laundry",
         "name": "Liquid Detergent – Baby Laundry",
         "category": "Laundry",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Liquid detergent for baby laundry. Suitability and final specification are confirmed in your quotation before supply.",
         "planned_sizes": [
           "500 ml",
@@ -957,7 +1063,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/baby-laundry.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 99,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -968,7 +1074,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -981,6 +1087,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-baby-laundry-500ml.webp",
         "1 L": "assets/pack-baby-laundry-1l.webp",
         "5 L": "assets/pack-baby-laundry-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 69,
+        "500 ml": 99,
+        "1 L": 149,
+        "5 L": 599
       }
     },
     {
@@ -997,25 +1109,27 @@ window.SHINEXTRA = {
       "description": "Whitening laundry aid for suitable fabrics. Final specification is confirmed with your quotation.",
       "phase": 2,
       "color": "#80a0bc",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 69,
       "image": "assets/pack-fabric-whitener-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "250 ml": null,
-        "500 ml": null,
-        "1 L": null
+        "250 ml": 89,
+        "500 ml": 99,
+        "1 L": 149,
+        "5 L": 499
       },
       "discountBySize": {
-        "250 ml": 0,
-        "500 ml": 0,
-        "1 L": 0
+        "250 ml": 33.71,
+        "500 ml": 30.3,
+        "1 L": 33.56,
+        "5 L": 30.06
       },
       "spec": {
         "id": "fabric-whitener",
         "name": "Fabric Whitener",
         "category": "Laundry",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Whitening laundry aid for suitable fabrics. Final specification is confirmed with your quotation.",
         "planned_sizes": [
           "250 ml",
@@ -1025,7 +1139,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/fabric-whitener.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 69,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -1036,7 +1150,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -1050,6 +1164,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-fabric-whitener-500ml.webp",
         "1 L": "assets/pack-fabric-whitener-1l.webp",
         "5 L": "assets/pack-fabric-whitener-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 59,
+        "500 ml": 69,
+        "1 L": 99,
+        "5 L": 349
       }
     },
     {
@@ -1066,25 +1186,27 @@ window.SHINEXTRA = {
       "description": "Rinse-cycle fabric care product. Final specification is confirmed with your quotation.",
       "phase": 2,
       "color": "#a57cb5",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 129,
       "image": "assets/pack-fabric-conditioner-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "500 ml": null,
-        "1 L": null,
-        "5 L": null
+        "250 ml": 129,
+        "500 ml": 199,
+        "1 L": 349,
+        "5 L": 1499
       },
       "discountBySize": {
-        "500 ml": 0,
-        "1 L": 0,
-        "5 L": 0
+        "250 ml": 31.01,
+        "500 ml": 35.18,
+        "1 L": 34.38,
+        "5 L": 40.03
       },
       "spec": {
         "id": "fabric-conditioner",
         "name": "Fabric Conditioner",
         "category": "Laundry",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Rinse-cycle fabric care product. Final specification is confirmed with your quotation.",
         "planned_sizes": [
           "500 ml",
@@ -1094,7 +1216,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/fabric-conditioner.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 129,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -1105,7 +1227,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -1119,6 +1241,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-fabric-conditioner-500ml.webp",
         "1 L": "assets/pack-fabric-conditioner-1l.webp",
         "5 L": "assets/pack-fabric-conditioner-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 89,
+        "500 ml": 129,
+        "1 L": 229,
+        "5 L": 899
       }
     },
     {
@@ -1135,25 +1263,27 @@ window.SHINEXTRA = {
       "description": "Metal cleaner for selected compatible metal surfaces. Surface compatibility is confirmed in your quotation before use.",
       "phase": 2,
       "color": "#7d8991",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 119,
       "image": "assets/pack-metal-cleaner-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "500 ml": null,
-        "1 L": null,
-        "5 L": null
+        "250 ml": 119,
+        "500 ml": 179,
+        "1 L": 299,
+        "5 L": 1199
       },
       "discountBySize": {
-        "500 ml": 0,
-        "1 L": 0,
-        "5 L": 0
+        "250 ml": 33.61,
+        "500 ml": 33.52,
+        "1 L": 33.44,
+        "5 L": 33.36
       },
       "spec": {
         "id": "metal-cleaner",
         "name": "Metal Cleaner",
         "category": "Industrial & institutional",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Metal cleaner for selected compatible metal surfaces. Surface compatibility is confirmed in your quotation before use.",
         "planned_sizes": [
           "500 ml",
@@ -1163,7 +1293,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Bottle / bulk format",
         "asset": "assets/metal-cleaner.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 119,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -1174,7 +1304,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -1188,6 +1318,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-metal-cleaner-500ml.webp",
         "1 L": "assets/pack-metal-cleaner-1l.webp",
         "5 L": "assets/pack-metal-cleaner-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 79,
+        "500 ml": 119,
+        "1 L": 199,
+        "5 L": 799
       }
     },
     {
@@ -1204,25 +1340,27 @@ window.SHINEXTRA = {
       "description": "Windshield cleaner for compatible automotive glass. Suitability is confirmed with your quotation.",
       "phase": 2,
       "color": "#388db6",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 59,
       "image": "assets/pack-windshield-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "500 ml": null,
-        "1 L": null,
-        "5 L": null
+        "250 ml": 79,
+        "500 ml": 89,
+        "1 L": 99,
+        "5 L": 349
       },
       "discountBySize": {
-        "500 ml": 0,
-        "1 L": 0,
-        "5 L": 0
+        "250 ml": 37.97,
+        "500 ml": 33.71,
+        "1 L": 30.3,
+        "5 L": 34.38
       },
       "spec": {
         "id": "windshield",
         "name": "Windshield Cleaner",
         "category": "Automobile",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Windshield cleaner for compatible automotive glass. Suitability is confirmed with your quotation.",
         "planned_sizes": [
           "500 ml",
@@ -1232,7 +1370,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Trigger spray / refill format",
         "asset": "assets/windshield.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 59,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -1243,7 +1381,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -1257,6 +1395,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-windshield-500ml.webp",
         "1 L": "assets/pack-windshield-1l.webp",
         "5 L": "assets/pack-windshield-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 49,
+        "500 ml": 59,
+        "1 L": 69,
+        "5 L": 229
       }
     },
     {
@@ -1273,23 +1417,27 @@ window.SHINEXTRA = {
       "description": "Room freshener for indoor spaces. Fragrance and final specification are confirmed with your quotation.",
       "phase": 2,
       "color": "#9f78bf",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 299,
       "image": "assets/pack-room-freshener-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "250 ml": null,
-        "500 ml": null
+        "250 ml": 279,
+        "500 ml": 449,
+        "1 L": 799,
+        "5 L": 2999
       },
       "discountBySize": {
-        "250 ml": 0,
-        "500 ml": 0
+        "250 ml": 35.84,
+        "500 ml": 33.41,
+        "1 L": 37.55,
+        "5 L": 30.01
       },
       "spec": {
         "id": "room-freshener",
         "name": "Room Freshener – Alcoholic Regular",
         "category": "Home & surfaces",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Room freshener for indoor spaces. Fragrance and final specification are confirmed with your quotation.",
         "planned_sizes": [
           "250 ml",
@@ -1298,7 +1446,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Trigger spray / refill format",
         "asset": "assets/room-freshener.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 299,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -1309,7 +1457,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -1322,6 +1470,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-room-freshener-500ml.webp",
         "1 L": "assets/pack-room-freshener-1l.webp",
         "5 L": "assets/pack-room-freshener-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 179,
+        "500 ml": 299,
+        "1 L": 499,
+        "5 L": 2099
       }
     },
     {
@@ -1338,23 +1492,27 @@ window.SHINEXTRA = {
       "description": "Premium room freshener for indoor spaces. Fragrance and final specification are confirmed with your quotation.",
       "phase": 3,
       "color": "#b48c45",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 349,
       "image": "assets/pack-premium-freshener-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "250 ml": null,
-        "500 ml": null
+        "250 ml": 299,
+        "500 ml": 499,
+        "1 L": 799,
+        "5 L": 3299
       },
       "discountBySize": {
-        "250 ml": 0,
-        "500 ml": 0
+        "250 ml": 33.44,
+        "500 ml": 30.06,
+        "1 L": 31.29,
+        "5 L": 30.31
       },
       "spec": {
         "id": "premium-freshener",
         "name": "Room Freshener – Alcoholic Premium",
         "category": "Home & surfaces",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Premium room freshener for indoor spaces. Fragrance and final specification are confirmed with your quotation.",
         "planned_sizes": [
           "250 ml",
@@ -1363,7 +1521,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Trigger spray / refill format",
         "asset": "assets/premium-freshener.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 349,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -1374,7 +1532,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -1387,6 +1545,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-premium-freshener-500ml.webp",
         "1 L": "assets/pack-premium-freshener-1l.webp",
         "5 L": "assets/pack-premium-freshener-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 199,
+        "500 ml": 349,
+        "1 L": 549,
+        "5 L": 2299
       }
     },
     {
@@ -1403,23 +1567,27 @@ window.SHINEXTRA = {
       "description": "Industrial cleaner for evaluated commercial cleaning applications. Suitability is confirmed before supply.",
       "phase": 2,
       "color": "#3d6269",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 79,
       "image": "assets/pack-industrial-cleaner-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "5 L": null,
-        "20 L": null
+        "250 ml": 99,
+        "500 ml": 119,
+        "1 L": 179,
+        "5 L": 699
       },
       "discountBySize": {
-        "5 L": 0,
-        "20 L": 0
+        "250 ml": 30.3,
+        "500 ml": 33.61,
+        "1 L": 33.52,
+        "5 L": 35.77
       },
       "spec": {
         "id": "industrial-cleaner",
         "name": "Industrial Master Cleaner IPHP10",
         "category": "Industrial & institutional",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Industrial cleaner for evaluated commercial cleaning applications. Suitability is confirmed before supply.",
         "planned_sizes": [
           "5 L",
@@ -1428,7 +1596,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Bulk container",
         "asset": "assets/industrial-cleaner.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 79,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -1439,7 +1607,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -1452,6 +1620,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-industrial-cleaner-500ml.webp",
         "1 L": "assets/pack-industrial-cleaner-1l.webp",
         "5 L": "assets/pack-industrial-cleaner-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 69,
+        "500 ml": 79,
+        "1 L": 119,
+        "5 L": 449
       }
     },
     {
@@ -1468,23 +1642,27 @@ window.SHINEXTRA = {
       "description": "Hotel-Grade Shower Gel available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
       "phase": 3,
       "color": "#81a68e",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 119,
       "image": "assets/pack-hotel-bodywash-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "500 ml": null,
-        "5 L": null
+        "250 ml": 119,
+        "500 ml": 179,
+        "1 L": 249,
+        "5 L": 999
       },
       "discountBySize": {
-        "500 ml": 0,
-        "5 L": 0
+        "250 ml": 33.61,
+        "500 ml": 33.52,
+        "1 L": 32.13,
+        "5 L": 30.03
       },
       "spec": {
         "id": "hotel-bodywash",
         "name": "Hotel-Grade Shower Gel",
         "category": "Personal care",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Hotel-Grade Shower Gel available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
         "planned_sizes": [
           "500 ml",
@@ -1493,7 +1671,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Pump / refill format",
         "asset": "assets/hotel-bodywash.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 119,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -1504,7 +1682,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Supply is subject to applicable licensing and final specification confirmation.",
         "quoteOnly": true
       },
@@ -1517,6 +1695,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-hotel-bodywash-500ml.webp",
         "1 L": "assets/pack-hotel-bodywash-1l.webp",
         "5 L": "assets/pack-hotel-bodywash-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 79,
+        "500 ml": 119,
+        "1 L": 169,
+        "5 L": 699
       }
     },
     {
@@ -1533,23 +1717,27 @@ window.SHINEXTRA = {
       "description": "Hotel-Grade Shampoo available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
       "phase": 3,
       "color": "#82a6bd",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 119,
       "image": "assets/pack-hotel-shampoo-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "500 ml": null,
-        "5 L": null
+        "250 ml": 119,
+        "500 ml": 179,
+        "1 L": 249,
+        "5 L": 999
       },
       "discountBySize": {
-        "500 ml": 0,
-        "5 L": 0
+        "250 ml": 33.61,
+        "500 ml": 33.52,
+        "1 L": 32.13,
+        "5 L": 30.03
       },
       "spec": {
         "id": "hotel-shampoo",
         "name": "Hotel-Grade Shampoo",
         "category": "Personal care",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Hotel-Grade Shampoo available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
         "planned_sizes": [
           "500 ml",
@@ -1558,7 +1746,7 @@ window.SHINEXTRA = {
         "planned_pack_format": "Pump / refill format",
         "asset": "assets/hotel-shampoo.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 119,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Intended use and target surface or material",
@@ -1569,7 +1757,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Supply is subject to applicable licensing and final specification confirmation.",
         "quoteOnly": true
       },
@@ -1582,6 +1770,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-hotel-shampoo-500ml.webp",
         "1 L": "assets/pack-hotel-shampoo-1l.webp",
         "5 L": "assets/pack-hotel-shampoo-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 79,
+        "500 ml": 119,
+        "1 L": 169,
+        "5 L": 699
       }
     },
     {
@@ -1598,27 +1792,33 @@ window.SHINEXTRA = {
       "description": "Non-alcoholic room freshener for indoor spaces. Formulation and fragrance are confirmed with your quotation.",
       "phase": 3,
       "color": "#4b9375",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 229,
       "image": "assets/pack-room-freshener-nonalcohol-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "Pack size to confirm": null
+        "250 ml": 229,
+        "500 ml": 349,
+        "1 L": 599,
+        "5 L": 2199
       },
       "discountBySize": {
-        "Pack size to confirm": 0
+        "250 ml": 34.93,
+        "500 ml": 34.38,
+        "1 L": 33.39,
+        "5 L": 31.83
       },
       "spec": {
         "id": "room-freshener-nonalcohol",
         "name": "Room Freshener – Non-Alcoholic Regular",
         "category": "Home & surfaces",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Non-alcoholic room freshener for indoor spaces. Formulation and fragrance are confirmed with your quotation.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
         "asset": "assets/room-freshener-nonalcohol.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 229,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Grade, intended use and compatibility",
@@ -1628,7 +1828,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -1638,6 +1838,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-room-freshener-nonalcohol-500ml.webp",
         "1 L": "assets/pack-room-freshener-nonalcohol-1l.webp",
         "5 L": "assets/pack-room-freshener-nonalcohol-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 149,
+        "500 ml": 229,
+        "1 L": 399,
+        "5 L": 1499
       }
     },
     {
@@ -1654,27 +1860,33 @@ window.SHINEXTRA = {
       "description": "Premium non-alcoholic room freshener. Formulation and fragrance are confirmed with your quotation.",
       "phase": 3,
       "color": "#4b9375",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 279,
       "image": "assets/pack-premium-freshener-nonalcohol-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "Pack size to confirm": null
+        "250 ml": 249,
+        "500 ml": 399,
+        "1 L": 799,
+        "5 L": 2799
       },
       "discountBySize": {
-        "Pack size to confirm": 0
+        "250 ml": 32.13,
+        "500 ml": 30.08,
+        "1 L": 37.55,
+        "5 L": 32.15
       },
       "spec": {
         "id": "premium-freshener-nonalcohol",
         "name": "Room Freshener – Non-Alcoholic Premium",
         "category": "Home & surfaces",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "Premium non-alcoholic room freshener. Formulation and fragrance are confirmed with your quotation.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
         "asset": "assets/premium-freshener-nonalcohol.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 279,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Grade, intended use and compatibility",
@@ -1684,7 +1896,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Final specification, pack and suitability are confirmed in your quotation before supply.",
         "quoteOnly": true
       },
@@ -1694,6 +1906,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-premium-freshener-nonalcohol-500ml.webp",
         "1 L": "assets/pack-premium-freshener-nonalcohol-1l.webp",
         "5 L": "assets/pack-premium-freshener-nonalcohol-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 169,
+        "500 ml": 279,
+        "1 L": 499,
+        "5 L": 1899
       }
     },
     {
@@ -1710,27 +1928,33 @@ window.SHINEXTRA = {
       "description": "High-Grade Shower Gel available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
       "phase": 3,
       "color": "#4b9375",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 119,
       "image": "assets/pack-bodywash-premium-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "Pack size to confirm": null
+        "250 ml": 119,
+        "500 ml": 179,
+        "1 L": 279,
+        "5 L": 1199
       },
       "discountBySize": {
-        "Pack size to confirm": 0
+        "250 ml": 33.61,
+        "500 ml": 33.52,
+        "1 L": 35.84,
+        "5 L": 33.36
       },
       "spec": {
         "id": "bodywash-premium",
         "name": "High-Grade Shower Gel",
         "category": "Personal care",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "High-Grade Shower Gel available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
         "asset": "assets/bodywash-premium.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 119,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Grade, intended use and compatibility",
@@ -1740,7 +1964,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Supply is subject to applicable licensing and final specification confirmation.",
         "quoteOnly": true
       },
@@ -1750,6 +1974,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-bodywash-premium-500ml.webp",
         "1 L": "assets/pack-bodywash-premium-1l.webp",
         "5 L": "assets/pack-bodywash-premium-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 79,
+        "500 ml": 119,
+        "1 L": 179,
+        "5 L": 799
       }
     },
     {
@@ -1766,27 +1996,33 @@ window.SHINEXTRA = {
       "description": "High-Grade Shampoo available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
       "phase": 3,
       "color": "#4b9375",
-      "status": "Available on quotation",
-      "price": null,
+      "status": "Ready to order",
+      "price": 119,
       "image": "assets/pack-shampoo-premium-500ml.webp",
-      "development": "Available on quotation — final specification confirmed with your quote.",
+      "development": "Bulk / institutional quantity par special quotation milega.",
       "mrpBySize": {
-        "Pack size to confirm": null
+        "250 ml": 119,
+        "500 ml": 179,
+        "1 L": 279,
+        "5 L": 1199
       },
       "discountBySize": {
-        "Pack size to confirm": 0
+        "250 ml": 33.61,
+        "500 ml": 33.52,
+        "1 L": 35.84,
+        "5 L": 33.36
       },
       "spec": {
         "id": "shampoo-premium",
         "name": "High-Grade Shampoo",
         "category": "Personal care",
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "description": "High-Grade Shampoo available on quotation. Supply is subject to applicable licensing and final specification confirmation.",
         "planned_sizes": [],
         "planned_pack_format": "To be confirmed",
         "asset": "assets/shampoo-premium.webp",
         "asset_note": "Pack images are illustrative; final pack and label are confirmed with your quotation.",
-        "price": null,
+        "price": 119,
         "availability": "Subject to actual supplier availability, validated finished-product specifications and applicable compliance.",
         "spec_confirmation": [
           "Grade, intended use and compatibility",
@@ -1796,7 +2032,7 @@ window.SHINEXTRA = {
         ]
       },
       "supplierMatch": {
-        "status": "Available on quotation",
+        "status": "Ready to order",
         "note": "Supply is subject to applicable licensing and final specification confirmation.",
         "quoteOnly": true
       },
@@ -1806,6 +2042,12 @@ window.SHINEXTRA = {
         "500 ml": "assets/pack-shampoo-premium-500ml.webp",
         "1 L": "assets/pack-shampoo-premium-1l.webp",
         "5 L": "assets/pack-shampoo-premium-5l.webp"
+      },
+      "priceBySize": {
+        "250 ml": 79,
+        "500 ml": 119,
+        "1 L": 179,
+        "5 L": 799
       }
     }
   ],
