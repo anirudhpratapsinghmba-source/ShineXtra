@@ -34,7 +34,7 @@ input,select,textarea{border:1px solid #B9CFC0;border-radius:10px;padding:11px 1
 .order:hover{border-color:var(--gold);box-shadow:0 8px 24px rgba(11,61,46,.09)}
 .order h3{font-size:1.45rem;margin:2px 0 4px}.order .meta{color:var(--muted);font-size:.92rem}
 .pill{display:inline-block;border-radius:999px;padding:3px 11px;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
-.p-new{background:#FCE8E6;color:var(--red)}.p-accepted{background:#FFF3CD;color:#7A5B00}.p-quotation_sent{background:#E2F2E4;color:#146C4A}
+.p-new{background:#FCE8E6;color:var(--red)}.p-cod{background:#0B3D2E;color:#E7C766;margin-left:6px}.p-pay{background:#E1ECFB;color:#17457E;margin-left:6px}.p-accepted{background:#FFF3CD;color:#7A5B00}.p-quotation_sent{background:#E2F2E4;color:#146C4A}
 .p-dispatched{background:#E1ECFB;color:#17457E}.p-delivered{background:var(--forest);color:#fff}.p-rejected{background:#EEE;color:#666}
 .detail{margin-top:20px}.detail h2{font-size:2rem}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .items{margin:0;padding-left:20px}.items li{margin:5px 0}
@@ -86,7 +86,7 @@ input,select,textarea{border:1px solid #B9CFC0;border-radius:10px;padding:11px 1
 <p class="muted" style="margin-top:18px">Naye orders apne aap har 30 second mein refresh hote hain. WhatsApp order wala raasta hamesha backup mein chalega.</p>
 </section>
 </main>
-<script src="data/catalog.js?v=full-audit-20261227"></script>
+<script src="data/catalog.js?v=order-flow-cod-20261227"></script>
 <script>
 (function(){
 "use strict";
@@ -136,13 +136,13 @@ function render(){var today=istDay(new Date());
  $("stat-dispatched").textContent=orders.filter(function(o){return o.status==="dispatched"}).length;
  var list=visible();
  $("orders").innerHTML=list.length?list.map(function(o){
-  return '<button type="button" class="order" data-order="'+esc(o.id)+'"><span class="pill p-'+esc(o.status)+'">'+esc(LABEL[o.status]||o.status)+'</span>'
+  return '<button type="button" class="order" data-order="'+esc(o.id)+'"><span class="pill p-'+esc(o.status)+'">'+esc(LABEL[o.status]||o.status)+'</span>'+payBadge(o)
   +"<h3>"+esc(o.product_title||"ShineXtra order")+"</h3>"
   +'<div class="meta">'+esc(o.customer_name||"")+(o.business?" · "+esc(o.business):"")+" · "+esc(o.city||"")+" · "+esc(timeAgo(o.created_at))+"</div></button>"}).join("")
  :'<div class="empty"><h3>Yahan abhi koi order nahi</h3><p>Naya order aate hi yahan product naam ke saath dikhega.</p></div>';
  Array.prototype.forEach.call($("orders").querySelectorAll("[data-order]"),function(b){b.onclick=function(){selectedId=b.dataset.order;renderDetail();$("detail").scrollIntoView({behavior:"smooth",block:"start"})}});
  renderDetail()}
-function money(n){return "₹"+Number(n||0).toLocaleString("en-IN")}
+function payBadge(o){var m=o.payment_method||((o.message||"").match(/Payment method: ([^\n—]+)/)||[])[1]||"";if(!m)return"";var cod=/cod|cash/i.test(m);return ' <span class="pill '+(cod?"p-cod":"p-pay")+'">'+(cod?"💵 COD":esc(m.trim()))+"</span>"} function money(n){return "₹"+Number(n||0).toLocaleString("en-IN")}
 function waCustomer(o,text){var phone=String(o.phone||"").replace(/\D/g,"").slice(-10);
  return "https://wa.me/91"+phone+"?text="+encodeURIComponent(text)}
 function itemLines(o){return (o.items||[]).map(function(i,n){return (n+1)+". "+i.name+" | "+i.size+" | Qty: "+i.qty})}
@@ -150,7 +150,7 @@ function renderDetail(){var o=orders.find(function(x){return x.id===selectedId})
  if(!o){$("detail").innerHTML="";return}
  var price=o.quotation_price==null?"":o.quotation_price,delivery=o.delivery_charge==null?"":o.delivery_charge;
  $("detail").innerHTML='<section class="card detail"><span class="pill p-'+esc(o.status)+'">'+esc(LABEL[o.status]||o.status)+"</span>"
- +"<h2>"+esc(o.product_title||"ShineXtra order")+"</h2>"
+ +"<h2>"+esc(o.product_title||"ShineXtra order")+"</h2>"+payBadge(o)
  +'<p class="muted">'+esc(timeAgo(o.created_at))+" · "+esc(o.buyer_type||"")+"</p>"
  +'<div class="grid2"><div><h3>Products</h3><ul class="items">'
  +(o.items||[]).map(function(i){return "<li><strong>"+esc(i.name)+"</strong> · "+esc(i.size)+" · Qty "+esc(i.qty)+"</li>"}).join("")+"</ul>"
@@ -158,7 +158,7 @@ function renderDetail(){var o=orders.find(function(x){return x.id===selectedId})
  +"<div><h3>Customer</h3><p><strong>"+esc(o.customer_name||"")+"</strong>"+(o.business?"<br>"+esc(o.business):"")
  +"<br>WhatsApp: +91 "+esc(String(o.phone||"").slice(-10))+(o.email?"<br>"+esc(o.email):"")
  +"<br>"+esc(o.city||"")+(o.state?", "+esc(o.state):"")+" - "+esc(o.pin||"")
- +(o.delivery_preference?"<br>Delivery: "+esc(o.delivery_preference):"")+"</p></div></div>"
+ +(o.address?"<br>Address: "+esc(o.address):"")+(o.delivery_preference?"<br>Delivery: "+esc(o.delivery_preference):"")+"</p></div></div>"
  +'<div class="actions">'
  +(o.status==="new"?'<button class="btn gold" id="d-accept" type="button">✓ Accept order</button><button class="btn danger" id="d-reject" type="button">Reject</button>':"")
  +(o.status==="quotation_sent"||o.status==="accepted"?'<button class="btn" id="d-dispatch" type="button">Mark dispatched</button>':"")

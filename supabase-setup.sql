@@ -82,3 +82,21 @@ create policy "admin can update orders"
 -- (warna koi bhi saare customers ka data padh sakta). Tracking page abhi
 -- device par saved order + WhatsApp status se chalta hai. Live tracking
 -- Phase B mein ek safe RPC (product + mobile match) se aayega.
+
+-- Phase B migration (run once): payment method + address + safe tracking RPC
+alter table public.orders add column if not exists payment_method text
+  check (payment_method is null or payment_method in ('cod','online_link','upi_bank'));
+alter table public.orders add column if not exists address text
+  check (address is null or char_length(address) <= 400);
+
+create or replace function public.order_status_lookup(p_phone text, p_product text default '')
+returns table(product_title text, items jsonb, status text, payment_method text, created_at timestamptz)
+language sql security definer set search_path = public as $$
+  select o.product_title, o.items, o.status, o.payment_method, o.created_at
+  from public.orders o
+  where o.phone = p_phone
+    and (coalesce(p_product,'') = '' or o.product_title ilike '%' || p_product || '%')
+  order by o.created_at desc limit 1;
+$$;
+revoke all on function public.order_status_lookup(text,text) from public;
+grant execute on function public.order_status_lookup(text,text) to anon;
