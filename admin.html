@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>ShineXtra Admin Dashboard</title>
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="assets/logo.svg?v=english-only-20261227f" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;0,9..144,640;1,9..144,560&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -49,44 +49,44 @@ input,select,textarea{border:1px solid #B9CFC0;border-radius:10px;padding:11px 1
 </style></head>
 <body>
 <header class="top"><div class="wrap">
-<div><div class="eyebrow">ShineXtra · Private</div><h1>Admin <em>Dashboard</em></h1><p>Orders dekho, accept karo, quotation bhejo — sab ek jagah.</p></div>
+<div><div class="eyebrow">ShineXtra · Private</div><h1>Admin <em>Dashboard</em></h1><p>View orders, accept them and send quotations — all in one place.</p></div>
 <div id="top-actions" class="hidden"><button class="btn gold small" id="refresh-btn" type="button">↻ Refresh</button>
 <button class="btn outline small" id="logout-btn" type="button" style="color:#fff;border-color:#7FA893">Logout</button></div>
 </div></header>
 <main class="wrap">
 <section id="setup-view" class="card center hidden">
-<div class="eyebrow" style="color:var(--gold)">Ek chhota setup baaki hai</div>
-<h2>Dashboard taiyaar hai — bas order system jodna hai</h2>
-<p>Abhi orders WhatsApp par aa rahe hain, wo bilkul band nahi hoga. Dashboard chalu karne ke liye free Supabase account bana kar Project URL aur anon public key lagani hai.</p>
-<div class="notice"><strong>Password ya service_role key kabhi chat mein mat bhejna.</strong> Sirf Project URL + anon public key chahiye — setup guide mein step-by-step likha hai.</div>
-<p style="margin-top:16px"><a class="btn" href="index.html">Website par wapas jao</a></p>
+<div class="eyebrow" style="color:var(--gold)">One small setup step remains</div>
+<h2>The dashboard is ready — just connect the order system</h2>
+<p>Orders are currently coming in on WhatsApp, and that will continue as before. To activate the dashboard, create a free Supabase account and add the Project URL and anon public key.</p>
+<div class="notice"><strong>Never send your password or service_role key in chat.</strong> Only the Project URL + anon public key are needed — the setup guide explains this step by step.</div>
+<p style="margin-top:16px"><a class="btn" href="index.html">Back to website</a></p>
 </section>
 
 <section id="login-view" class="card center hidden">
-<div class="eyebrow" style="color:var(--gold)">Sirf admin ke liye</div>
-<h2>Login karo</h2><p>Apna dashboard email aur password daalo.</p>
+<div class="eyebrow" style="color:var(--gold)">Admin only</div>
+<h2>Log in</h2><p>Enter your dashboard email and password.</p>
 <div id="login-error"></div>
 <form id="login-form"><label>Email<input id="login-email" type="email" autocomplete="username" required></label>
 <label>Password<input id="login-password" type="password" autocomplete="current-password" required></label>
-<button class="btn gold" id="login-btn" type="submit" style="width:100%">Dashboard kholo</button></form>
+<button class="btn gold" id="login-btn" type="submit" style="width:100%">Open dashboard</button></form>
 </section>
 
 <section id="dash-view" class="hidden">
 <div class="stats">
-<div class="stat"><b id="stat-today">0</b><span>Aaj ke orders</span></div>
-<div class="stat"><b id="stat-new">0</b><span>Naye (pending)</span></div>
+<div class="stat"><b id="stat-today">0</b><span>Today's orders</span></div>
+<div class="stat"><b id="stat-new">0</b><span>New (pending)</span></div>
 <div class="stat"><b id="stat-accepted">0</b><span>Accepted</span></div>
 <div class="stat"><b id="stat-dispatched">0</b><span>Dispatched</span></div>
 </div>
 <div id="dash-msg"></div>
 <div class="toolbar" id="filters"></div>
-<div class="toolbar"><input id="search" type="search" placeholder="Product, customer, city ya mobile se dhundho…" aria-label="Orders search karo"></div>
+<div class="toolbar"><input id="search" type="search" placeholder="Search by product, customer, city or mobile…" aria-label="Search orders"></div>
 <div id="orders" class="orders"></div>
 <div id="detail"></div>
-<p class="muted" style="margin-top:18px">Naye orders apne aap har 30 second mein refresh hote hain. WhatsApp order wala raasta hamesha backup mein chalega.</p>
+<p class="muted" style="margin-top:18px">New orders refresh automatically every 30 seconds. WhatsApp ordering will always remain available as a backup.</p>
 </section>
 </main>
-<script src="data/catalog.js?v=real-prices-20261227"></script>
+<script src="data/catalog.js?v=english-only-20261227f"></script>
 <script>
 (function(){
 "use strict";
@@ -94,7 +94,7 @@ var cfg=(window.SHINEXTRA&&window.SHINEXTRA.supabase)||{};
 var base=String(cfg.url||"").replace(/\/+$/,""),anon=String(cfg.anonKey||"");
 var $=function(id){return document.getElementById(id)};
 var esc=function(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
-var STATUSES=[["all","Sab"],["new","New"],["accepted","Accepted"],["quotation_sent","Quotation sent"],["dispatched","Dispatched"],["delivered","Delivered"],["rejected","Rejected"]];
+var STATUSES=[["all","All"],["new","New"],["accepted","Accepted"],["quotation_sent","Quotation sent"],["dispatched","Dispatched"],["delivered","Delivered"],["rejected","Rejected"]];
 var LABEL={new:"New",accepted:"Accepted",quotation_sent:"Quotation sent",dispatched:"Dispatched",delivered:"Delivered",rejected:"Rejected"};
 var orders=[],filter="all",selectedId=null,session=null,pollTimer=null;
 try{session=JSON.parse(localStorage.getItem("shinextra-admin-session")||"null")}catch(e){session=null}
@@ -105,24 +105,24 @@ function headers(auth){var h={"apikey":anon,"Content-Type":"application/json"};i
 function api(path,opts){opts=opts||{};opts.headers=Object.assign(headers(true),opts.headers||{});return fetch(base+path,opts).then(function(r){
  if(r.status===401&&session&&session.refresh_token&&!opts._retried){return refresh().then(function(){opts._retried=true;return api(path,opts)})}
  return r.text().then(function(t){var data=null;try{data=t?JSON.parse(t):null}catch(e){}
-  if(!r.ok)throw new Error((data&&(data.message||data.msg||data.error_description||data.error))||("Request fail ("+r.status+")"));return data})})}
+  if(!r.ok)throw new Error((data&&(data.message||data.msg||data.error_description||data.error))||("Request failed ("+r.status+")"));return data})})}
 function refresh(){return fetch(base+"/auth/v1/token?grant_type=refresh_token",{method:"POST",headers:headers(false),body:JSON.stringify({refresh_token:session.refresh_token})})
- .then(function(r){if(!r.ok)throw new Error("Session khatm");return r.json()}).then(function(s){saveSession(s);return s})}
+ .then(function(r){if(!r.ok)throw new Error("Session expired");return r.json()}).then(function(s){saveSession(s);return s})}
 function login(email,password){return fetch(base+"/auth/v1/token?grant_type=password",{method:"POST",headers:headers(false),body:JSON.stringify({email:email,password:password})})
- .then(function(r){return r.json().catch(function(){return{}}).then(function(d){if(!r.ok)throw new Error(d.error_description||d.msg||d.message||"Login nahi hua — email/password check karo");return d})})
+ .then(function(r){return r.json().catch(function(){return{}}).then(function(d){if(!r.ok)throw new Error(d.error_description||d.msg||d.message||"Login failed — please check your email/password");return d})})
  .then(function(s){saveSession(s);enterDash()})}
 function enterDash(){show("dash-view");renderFilters();loadOrders();clearInterval(pollTimer);pollTimer=setInterval(function(){loadOrders(true)},30000)}
 function loadOrders(silent){return api("/rest/v1/orders?select=*&order=created_at.desc&limit=200").then(function(rows){
  orders=Array.isArray(rows)?rows:[];render();if(!silent)msg("");
-}).catch(function(e){if(!silent)msg("Orders load nahi hue: "+esc(e.message)+" — Refresh dabao, WhatsApp orders phir bhi aate rahenge.","error")})}
+}).catch(function(e){if(!silent)msg("Orders could not be loaded: "+esc(e.message)+" — tap Refresh; WhatsApp orders will keep coming in.","error")})}
 function patchOrder(id,fields){fields.updated_at=new Date().toISOString();
  return api("/rest/v1/orders?id=eq."+encodeURIComponent(id),{method:"PATCH",headers:{Prefer:"return=representation"},body:JSON.stringify(fields)})
  .then(function(rows){var row=Array.isArray(rows)?rows[0]:null;
   if(row){var i=orders.findIndex(function(o){return o.id===id});if(i>=0)orders[i]=row}
   render();return row})}
 function istDay(d){return new Date(d).toLocaleDateString("en-CA",{timeZone:"Asia/Kolkata"})}
-function timeAgo(iso){var s=(Date.now()-new Date(iso).getTime())/1000;if(s<60)return"abhi abhi";if(s<3600)return Math.floor(s/60)+" minute pehle";
- if(s<86400)return Math.floor(s/3600)+" ghante pehle";return new Date(iso).toLocaleString("en-IN",{timeZone:"Asia/Kolkata",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"})}
+function timeAgo(iso){var s=(Date.now()-new Date(iso).getTime())/1000;if(s<60)return"just now";if(s<3600)return Math.floor(s/60)+" min ago";
+ if(s<86400)return Math.floor(s/3600)+" hrs ago";return new Date(iso).toLocaleString("en-IN",{timeZone:"Asia/Kolkata",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"})}
 function renderFilters(){$("filters").innerHTML=STATUSES.map(function(s){
  return '<button type="button" class="chip" data-filter="'+s[0]+'" aria-pressed="'+(filter===s[0])+'">'+s[1]+"</button>"}).join("");
  Array.prototype.forEach.call($("filters").querySelectorAll("[data-filter]"),function(b){b.onclick=function(){filter=b.dataset.filter;renderFilters();render()}})}
@@ -139,7 +139,7 @@ function render(){var today=istDay(new Date());
   return '<button type="button" class="order" data-order="'+esc(o.id)+'"><span class="pill p-'+esc(o.status)+'">'+esc(LABEL[o.status]||o.status)+'</span>'+payBadge(o)
   +"<h3>"+esc(o.product_title||"ShineXtra order")+"</h3>"
   +'<div class="meta">'+esc(o.customer_name||"")+(o.business?" · "+esc(o.business):"")+" · "+esc(o.city||"")+" · "+esc(timeAgo(o.created_at))+"</div></button>"}).join("")
- :'<div class="empty"><h3>Yahan abhi koi order nahi</h3><p>Naya order aate hi yahan product naam ke saath dikhega.</p></div>';
+ :'<div class="empty"><h3>No orders here yet</h3><p>New orders will appear here with the product name as soon as they arrive.</p></div>';
  Array.prototype.forEach.call($("orders").querySelectorAll("[data-order]"),function(b){b.onclick=function(){selectedId=b.dataset.order;renderDetail();$("detail").scrollIntoView({behavior:"smooth",block:"start"})}});
  renderDetail()}
 function payBadge(o){var m=o.payment_method||((o.message||"").match(/Payment method: ([^\n—]+)/)||[])[1]||"";if(!m)return"";var cod=/cod|cash/i.test(m);return ' <span class="pill '+(cod?"p-cod":"p-pay")+'">'+(cod?"💵 COD":esc(m.trim()))+"</span>"} function money(n){return "₹"+Number(n||0).toLocaleString("en-IN")}
@@ -164,44 +164,44 @@ function renderDetail(){var o=orders.find(function(x){return x.id===selectedId})
  +(o.status==="quotation_sent"||o.status==="accepted"?'<button class="btn" id="d-dispatch" type="button">Mark dispatched</button>':"")
  +(o.status==="dispatched"?'<button class="btn" id="d-deliver" type="button">Mark delivered</button>':"")
  +"</div>"
- +'<h3>Quotation bhejo</h3><div class="grid2"><label>Product price (₹)<input id="d-price" type="number" min="0" step="1" value="'+esc(price)+'" placeholder="e.g. 650"></label>'
+ +'<h3>Send quotation</h3><div class="grid2"><label>Product price (₹)<input id="d-price" type="number" min="0" step="1" value="'+esc(price)+'" placeholder="e.g. 650"></label>'
  +'<label>Delivery charge (₹)<input id="d-delivery" type="number" min="0" step="1" value="'+esc(delivery)+'" placeholder="0"></label></div>'
- +'<label>Note (optional)<input id="d-note" type="text" value="'+esc(o.quotation_note||"")+'" placeholder="e.g. GST invoice ke saath"></label>'
+ +'<label>Note (optional)<input id="d-note" type="text" value="'+esc(o.quotation_note||"")+'" placeholder="e.g. with GST invoice"></label>'
  +'<p class="total" id="d-total"></p>'
- +'<div class="actions"><a class="btn wa" id="d-wa-quote" href="#" target="_blank" rel="noopener">WhatsApp par quotation bhejo</a>'
- +'<a class="btn outline" id="d-wa-status" href="#" target="_blank" rel="noopener">Status update bhejo</a></div>'
- +'<p class="muted">WhatsApp khulega, message taiyaar milega — sirf Send dabana hai.</p></section>';
+ +'<div class="actions"><a class="btn wa" id="d-wa-quote" href="#" target="_blank" rel="noopener">Send quotation on WhatsApp</a>'
+ +'<a class="btn outline" id="d-wa-status" href="#" target="_blank" rel="noopener">Send status update</a></div>'
+ +'<p class="muted">WhatsApp will open with the message ready — just tap Send.</p></section>';
  function totals(){var p=Number($("d-price").value||0),d=Number($("d-delivery").value||0);
-  $("d-total").textContent=p>0?"Total: "+money(p+d)+" (price "+money(p)+" + delivery "+money(d)+")":"Price bharte hi total yahan dikhega";
+  $("d-total").textContent=p>0?"Total: "+money(p+d)+" (price "+money(p)+" + delivery "+money(d)+")":"The total will appear here as soon as you enter the price";
   var lines=["*ShineXtra Quotation — "+(o.product_title||"ShineXtra order")+"*",""].concat(itemLines(o))
    .concat(["","Price: "+money(p),"Delivery: "+money(d),"*Total: "+money(p+d)+"*"]);
   var note=$("d-note").value.trim();if(note)lines.push(note);
-  lines.push("","Quotation confirm karne ke liye isi WhatsApp par reply kar dijiye. Confirm hone par payment link bhej denge. — ShineXtra, Haridwar");
+  lines.push("","Please reply on this WhatsApp chat to confirm the quotation. Once confirmed, we will send you the payment link. — ShineXtra, Haridwar");
   $("d-wa-quote").href=waCustomer(o,lines.join("\n"));
-  var statusText={new:"aapka order mil gaya hai, hum jald quotation bhej denge",accepted:"aapka order accept ho gaya hai, quotation jald bhej rahe hain",
-   quotation_sent:"aapka quotation bhej diya hai, confirm kar dijiye",dispatched:"aapka order dispatch ho gaya hai",
-   delivered:"aapka order deliver ho gaya hai, dhanyavaad!",rejected:"is order par hum abhi supply nahi kar payenge, maafi chahte hain"}[o.status]||"aapke order ka update hai";
-  $("d-wa-status").href=waCustomer(o,"Hello "+(o.customer_name||"")+", ShineXtra se update: *"+(o.product_title||"ShineXtra order")+"* — "+statusText+". — ShineXtra, Haridwar");
+  var statusText={new:"we have received your order and will send your quotation shortly",accepted:"your order has been accepted and we are sending your quotation shortly",
+   quotation_sent:"your quotation has been sent; please confirm it",dispatched:"your order has been dispatched",
+   delivered:"your order has been delivered. Thank you!",rejected:"we are unable to supply this order at the moment; we apologise for the inconvenience"}[o.status]||"here is an update on your order";
+  $("d-wa-status").href=waCustomer(o,"Hello "+(o.customer_name||"")+", update from ShineXtra: *"+(o.product_title||"ShineXtra order")+"* — "+statusText+". — ShineXtra, Haridwar");
   return{p:p,d:d,note:note}}
  ["d-price","d-delivery","d-note"].forEach(function(id){$(id).addEventListener("input",totals)});totals();
- function act(fields,okText){patchOrder(o.id,fields).then(function(){msg(okText)}).catch(function(e){msg("Save nahi hua: "+esc(e.message),"error")})}
+ function act(fields,okText){patchOrder(o.id,fields).then(function(){msg(okText)}).catch(function(e){msg("Could not save: "+esc(e.message),"error")})}
  var b;
- if(b=$("d-accept"))b.onclick=function(){act({status:"accepted",accepted_at:new Date().toISOString()},"Order accept ho gaya ✓ Ab quotation price bhar ke WhatsApp par bhejo.")};
- if(b=$("d-reject"))b.onclick=function(){if(confirm("Ye order reject kar dein?"))act({status:"rejected"},"Order reject kar diya.")};
- if(b=$("d-dispatch"))b.onclick=function(){act({status:"dispatched",dispatched_at:new Date().toISOString()},"Dispatched mark ho gaya ✓ Customer ko status update bhej do.")};
- if(b=$("d-deliver"))b.onclick=function(){act({status:"delivered",delivered_at:new Date().toISOString()},"Delivered mark ho gaya ✓")};
- $("d-wa-quote").addEventListener("click",function(){var t=totals();if(t.p<=0){msg("Pehle quotation price bharo, phir bhejo.","error");return}
+ if(b=$("d-accept"))b.onclick=function(){act({status:"accepted",accepted_at:new Date().toISOString()},"Order accepted ✓ Now enter the quotation price and send it on WhatsApp.")};
+ if(b=$("d-reject"))b.onclick=function(){if(confirm("Reject this order?"))act({status:"rejected"},"Order rejected.")};
+ if(b=$("d-dispatch"))b.onclick=function(){act({status:"dispatched",dispatched_at:new Date().toISOString()},"Marked as dispatched ✓ Send the customer a status update.")};
+ if(b=$("d-deliver"))b.onclick=function(){act({status:"delivered",delivered_at:new Date().toISOString()},"Marked as delivered ✓")};
+ $("d-wa-quote").addEventListener("click",function(){var t=totals();if(t.p<=0){msg("Enter the quotation price first, then send.","error");return}
   patchOrder(o.id,{status:"quotation_sent",quotation_price:t.p,delivery_charge:t.d,quotation_note:t.note||null,quotation_sent_at:new Date().toISOString()})
-  .then(function(){msg("Quotation save ho gaya ✓ WhatsApp mein Send dabana mat bhoolna.")})
-  .catch(function(e){msg("Quotation save nahi hua: "+esc(e.message),"error")})})}
+  .then(function(){msg("Quotation saved ✓ Do not forget to tap Send in WhatsApp.")})
+  .catch(function(e){msg("Quotation could not be saved: "+esc(e.message),"error")})})}
 $("search").addEventListener("input",render);
-$("refresh-btn").onclick=function(){loadOrders().then(function(){msg("Orders refresh ho gaye ✓")})};
+$("refresh-btn").onclick=function(){loadOrders().then(function(){msg("Orders refreshed ✓")})};
 $("logout-btn").onclick=function(){clearInterval(pollTimer);saveSession(null);orders=[];selectedId=null;show("login-view")};
 $("login-form").addEventListener("submit",function(ev){ev.preventDefault();$("login-error").innerHTML="";
- $("login-btn").disabled=true;$("login-btn").textContent="Login ho raha hai…";
+ $("login-btn").disabled=true;$("login-btn").textContent="Logging in…";
  login($("login-email").value.trim(),$("login-password").value)
  .catch(function(e){$("login-error").innerHTML='<div class="error">'+esc(e.message)+"</div>"})
- .then(function(){$("login-btn").disabled=false;$("login-btn").textContent="Dashboard kholo"})});
+ .then(function(){$("login-btn").disabled=false;$("login-btn").textContent="Open dashboard"})});
 if(!base||!anon){show("setup-view")}
 else if(session&&session.access_token){enterDash()}
 else{show("login-view")}
